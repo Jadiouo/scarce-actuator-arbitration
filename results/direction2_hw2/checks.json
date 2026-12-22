@@ -1,0 +1,65 @@
+{
+  "schema": "hw2/1-checks",
+  "manifest_sha256": "eb7921d359807490cd1b2cb444127c40ff26322661d0bdd319b2298bf40840e1",
+  "device": {
+    "device": "cuda",
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "torch": "2.12.0+cu130",
+    "numpy": "2.4.6"
+  },
+  "T": 100000,
+  "results": {
+    "curves": {
+      "passed": true,
+      "max_abs_curve": 3.3306690738754696e-16,
+      "max_abs_curve2": 1.3877787807814457e-16,
+      "max_abs_step": 0.0,
+      "max_abs_d_at_1_plus_e": 3.469446951953614e-17,
+      "c2_cells_with_a_plus_c_le_1": 180,
+      "c2_points_reporting_one": 0,
+      "max_abs_report_in_simulator": 1.1102230246251565e-16,
+      "wall_s": 4.153227090835571
+    },
+    "ad_h_and_backoff": {
+      "passed": true,
+      "non_stealth_unchanged": true,
+      "n_non_stealth": 42,
+      "f": [
+        0.2,
+        0.6,
+        0.9
+      ],
+      "suspended_share_adh6": [
+        0.4336615384615385,
+        0.6041467948717949,
+        0.6935689102564102
+      ],
+      "suspended_share_adhinf": [
+        0.7016477564102565,
+        0.7016477564102565,
+        0.7016477564102565
+      ],
+      "backoff_active": true,
+      "wall_s": 343.2736155986786
+    },
+    "composition": {
+      "passed": true,
+      "alone": true,
+      "split": true,
+      "honest_G_zero": true,
+      "wall_s": 173.00132632255554
+    },
+    "val_replay": {
+      "passed": true,
+      "max_abs_diff": {
+        "util_b": 0.0,
+        "reg_b": 0.0,
+        "pen": 0.0
+      },
+      "adapter_honest_equals_zero_network": true,
+      "wall_s": 113.06585502624512
+    }
+  },
+  "passed": true,
+  "sha256": "a958099154a7490a5e8b97531dcdc4126a5a806ce7130db8d1d66f87b50cbe10"
+}

@@ -1,0 +1,1753 @@
+{
+  "schema": "hw2/1-frozen",
+  "manifest_sha256": "eb7921d359807490cd1b2cb444127c40ff26322661d0bdd319b2298bf40840e1",
+  "design_sha256": "10c86451f759110beff2f8943048f8bfea234d3cf648d5820978963d6523b665",
+  "code_sha256": {
+    "scripts/hw2.py": "8032ba555e526c3e6b6cef67edd03690f2a78734df42707ebcdb24093d1767a8",
+    "scripts/report_hw2.py": "66815ec0b2d7eed5eee1199ae7dda1925aab4f795c47776cb3ea8dd16b3e55c1",
+    "tests/direction2/test_hw2.py": "54f8913233fede44595c512c049d549c182214df107473e6f8d126410965df47",
+    "scripts/d2_holdout_eval.py": "35dc5534b082c23235f9d9844b8ea11f1ac411279a9062c668cd8908b2345180",
+    "scripts/e1_v2.py": "04676141707b92ccda66c44bdf922eff9edb9e9201f310177df855438e02b870",
+    "scripts/ea1.py": "55aba50e9989087569ed2a3815311a02e83cf85441246e7a7adcf8067b0266ca",
+    "scripts/ea2.py": "7317547a0b1a61dc189db620d705315ba60fa59200fcadeb8e6708e11f1ae9e6"
+  },
+  "arbitration_sha256": "5c5ac62595a7aa24e595885adb12f65bcba505eabc2932ab6643ffc39e6c1ee2",
+  "checkpoint_sha256": {
+    "results/direction2/ckpt/main_M3C_r0.5__run0.npz": "cee1614559eabbd91e9124e47631f4b20a36c922e9f75348ea46d0ba479716fd",
+    "results/direction2/ckpt/main_M3C_r0.5__run1.npz": "1b801eb12c4bbc41e3fd0a97411cbd4a3af77747b18b7cdac85bd822590bfae2",
+    "results/direction2/ckpt/main_M3C_r0.5__run2.npz": "72d9293434d3f1118baa0ced45992d38041b9bf610d87ef8d9b4e54ffc953f2a"
+  },
+  "constants_sha256": "c270b532a8d3571dc7e6dc1ebe3395e41710f113d533031e524a7d7f33b8c8fc",
+  "git_commit": "13e7149328082c0ee206b737541fd1f34533a7e0",
+  "run_theta_sha256": {
+    "run0": "e8165c7441bc5678acee970be5cbd0013a36d173cd2c59e6e4207db728dd9b2f",
+    "run1": "f8a899c1b558aabfb52d152b24c7e887bd13a433e3689ee640b511ebd8683360",
+    "run2": "125fc04caa48bf993ee582b411603631f90d4768b561b44b53419c45ec5941f6"
+  },
+  "seed_audit_sha256": "230568ef671c7585db65d0340f201dc86f2a01bbd0486eee3b343c03802b30f0",
+  "checks_sha256": "dfc0734fe27f5a12ca502978576e1ce9f2aa9f9075f1e339f528eb05037808bf",
+  "selection_json_sha256": "c9d090c900910a0235fc2ed9a40c4e794b25196da0a5016679d2b562db42933b",
+  "selection": {
+    "schema": "hw2/1-selection",
+    "manifest_sha256": "eb7921d359807490cd1b2cb444127c40ff26322661d0bdd319b2298bf40840e1",
+    "grid_top": {
+      "A": [
+        {
+          "id": "A|dz=0.275",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.275
+          },
+          "G_train": 0.0236574793708659
+        },
+        {
+          "id": "A|dz=0.250",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.25
+          },
+          "G_train": 0.023297159213850532
+        },
+        {
+          "id": "A|dz=0.300",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.3
+          },
+          "G_train": 0.023224349058668936
+        },
+        {
+          "id": "A|dz=0.325",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.325
+          },
+          "G_train": 0.02232132819880857
+        },
+        {
+          "id": "A|dz=0.225",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.225
+          },
+          "G_train": 0.02191953486229188
+        },
+        {
+          "id": "A|dz=0.200",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.2
+          },
+          "G_train": 0.0204041480880903
+        },
+        {
+          "id": "A|dz=0.350",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.35
+          },
+          "G_train": 0.020032869533296974
+        },
+        {
+          "id": "A|dz=0.175",
+          "family": "A",
+          "kind": "scols",
+          "params": {
+            "dz": 0.175
+          },
+          "G_train": 0.018886659149930214
+        }
+      ],
+      "B": [
+        {
+          "id": "B|a=0.10|c=0.85",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.1,
+            "c": 0.85
+          },
+          "G_train": 0.025797663126808264
+        },
+        {
+          "id": "B|a=0.12|c=0.80",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.12,
+            "c": 0.8
+          },
+          "G_train": 0.0254780520581018
+        },
+        {
+          "id": "B|a=0.14|c=0.80",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.14,
+            "c": 0.8
+          },
+          "G_train": 0.024919120977355533
+        },
+        {
+          "id": "B|a=0.12|c=0.85",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.12,
+            "c": 0.85
+          },
+          "G_train": 0.02437952573590963
+        },
+        {
+          "id": "B|a=0.14|c=0.75",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.14,
+            "c": 0.75
+          },
+          "G_train": 0.0240795407911467
+        },
+        {
+          "id": "B|a=0.16|c=0.75",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.16,
+            "c": 0.75
+          },
+          "G_train": 0.02367385880983042
+        },
+        {
+          "id": "B|a=0.08|c=0.90",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.08,
+            "c": 0.9
+          },
+          "G_train": 0.023082822118798793
+        },
+        {
+          "id": "B|a=0.10|c=0.80",
+          "family": "B",
+          "kind": "step",
+          "params": {
+            "a": 0.1,
+            "c": 0.8
+          },
+          "G_train": 0.02298239611573838
+        }
+      ],
+      "C": [
+        {
+          "id": "C|a=0.12|c=0.85|w=0.03",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.12,
+            "c": 0.85,
+            "w": 0.03
+          },
+          "G_train": 0.028217857790061626
+        },
+        {
+          "id": "C|a=0.14|c=0.80|w=0.06",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.14,
+            "c": 0.8,
+            "w": 0.06
+          },
+          "G_train": 0.02815765629986933
+        },
+        {
+          "id": "C|a=0.14|c=0.80|w=0.03",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.14,
+            "c": 0.8,
+            "w": 0.03
+          },
+          "G_train": 0.02780264746369663
+        },
+        {
+          "id": "C|a=0.10|c=0.85|w=0.03",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.1,
+            "c": 0.85,
+            "w": 0.03
+          },
+          "G_train": 0.02731955187012803
+        },
+        {
+          "id": "C|a=0.16|c=0.80|w=0.06",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.06
+          },
+          "G_train": 0.027091031207110337
+        },
+        {
+          "id": "C|a=0.16|c=0.75|w=0.06",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.16,
+            "c": 0.75,
+            "w": 0.06
+          },
+          "G_train": 0.02704198235174281
+        },
+        {
+          "id": "C|a=0.12|c=0.80|w=0.03",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.12,
+            "c": 0.8,
+            "w": 0.03
+          },
+          "G_train": 0.027040988203511
+        },
+        {
+          "id": "C|a=0.12|c=0.80|w=0.06",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.12,
+            "c": 0.8,
+            "w": 0.06
+          },
+          "G_train": 0.026748764370695673
+        }
+      ],
+      "C2": [
+        {
+          "id": "C2|a=0.16|c=0.80|w=0.15|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.15,
+            "e": 0.02
+          },
+          "G_train": 0.031045568394966
+        },
+        {
+          "id": "C2|a=0.16|c=0.80|w=0.10|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.1,
+            "e": 0.02
+          },
+          "G_train": 0.030979363576444485
+        },
+        {
+          "id": "C2|a=0.16|c=0.80|w=0.15|e=0.01",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.15,
+            "e": 0.01
+          },
+          "G_train": 0.030973792313839534
+        },
+        {
+          "id": "C2|a=0.16|c=0.80|w=0.20|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.2,
+            "e": 0.02
+          },
+          "G_train": 0.03083954881377216
+        },
+        {
+          "id": "C2|a=0.14|c=0.85|w=0.15|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.14,
+            "c": 0.85,
+            "w": 0.15,
+            "e": 0.02
+          },
+          "G_train": 0.03074776909971999
+        },
+        {
+          "id": "C2|a=0.14|c=0.80|w=0.10|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.14,
+            "c": 0.8,
+            "w": 0.1,
+            "e": 0.02
+          },
+          "G_train": 0.030607980050721267
+        },
+        {
+          "id": "C2|a=0.14|c=0.80|w=0.15|e=0.01",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.14,
+            "c": 0.8,
+            "w": 0.15,
+            "e": 0.01
+          },
+          "G_train": 0.030594600196164567
+        },
+        {
+          "id": "C2|a=0.14|c=0.80|w=0.15|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.14,
+            "c": 0.8,
+            "w": 0.15,
+            "e": 0.02
+          },
+          "G_train": 0.03058321314020531
+        }
+      ],
+      "D": [
+        {
+          "id": "D|m=0.35|f=0.8",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.35,
+            "ad_f": 0.8
+          },
+          "G_train": 0.023674293277559523
+        },
+        {
+          "id": "D|m=0.35|f=0.9",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.35,
+            "ad_f": 0.9
+          },
+          "G_train": 0.02360062120269609
+        },
+        {
+          "id": "D|m=0.35|f=0.7",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.35,
+            "ad_f": 0.7
+          },
+          "G_train": 0.02350050993976698
+        },
+        {
+          "id": "D|m=0.30|f=0.9",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.3,
+            "ad_f": 0.9
+          },
+          "G_train": 0.023299515485474695
+        },
+        {
+          "id": "D|m=0.35|f=0.6",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.35,
+            "ad_f": 0.6
+          },
+          "G_train": 0.02323409860236822
+        },
+        {
+          "id": "D|m=0.30|f=0.8",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.3,
+            "ad_f": 0.8
+          },
+          "G_train": 0.023196803992242863
+        },
+        {
+          "id": "D|m=0.35|f=0.5",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.35,
+            "ad_f": 0.5
+          },
+          "G_train": 0.02312626654584962
+        },
+        {
+          "id": "D|m=0.30|f=0.6",
+          "family": "D",
+          "kind": "scols",
+          "params": {
+            "ad_m": 0.3,
+            "ad_f": 0.6
+          },
+          "G_train": 0.023101927557001415
+        }
+      ],
+      "E": [
+        {
+          "id": "E|dz=0.3",
+          "family": "E",
+          "kind": "scols",
+          "params": {
+            "dz": 0.3
+          },
+          "G_train": 0.023224349058668936
+        },
+        {
+          "id": "E|dz=0.2",
+          "family": "E",
+          "kind": "scols",
+          "params": {
+            "dz": 0.2
+          },
+          "G_train": 0.0204041480880903
+        },
+        {
+          "id": "E|dz=0.15",
+          "family": "E",
+          "kind": "scols",
+          "params": {
+            "dz": 0.15
+          },
+          "G_train": 0.016557688829556272
+        },
+        {
+          "id": "E|edge_uninf thr band=0.2",
+          "family": "E",
+          "kind": "scols",
+          "params": {
+            "ue_mode": 1,
+            "ue_band": 0.2
+          },
+          "G_train": 0.014585825527612045
+        }
+      ]
+    },
+    "refine_center": {
+      "C": {
+        "id": "C|a=0.12|c=0.85|w=0.03",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.85,
+          "w": 0.03
+        }
+      },
+      "C2": {
+        "id": "C2|a=0.16|c=0.80|w=0.15|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.15,
+          "e": 0.02
+        }
+      }
+    },
+    "refine_top": {
+      "C": [
+        {
+          "id": "CR|a=0.1300|c=0.8250|w=0.0420",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.13,
+            "c": 0.825,
+            "w": 0.042
+          },
+          "G_train": 0.02861627561968003
+        },
+        {
+          "id": "CR|a=0.1200|c=0.8250|w=0.0420",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.12,
+            "c": 0.825,
+            "w": 0.042
+          },
+          "G_train": 0.02851692442886332
+        },
+        {
+          "id": "CR|a=0.1300|c=0.8250|w=0.0300",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.13,
+            "c": 0.825,
+            "w": 0.03
+          },
+          "G_train": 0.028452333004630626
+        },
+        {
+          "id": "CR|a=0.1200|c=0.8375|w=0.0420",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.12,
+            "c": 0.8375,
+            "w": 0.042
+          },
+          "G_train": 0.02840422636629945
+        },
+        {
+          "id": "CR|a=0.1200|c=0.8375|w=0.0300",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.12,
+            "c": 0.8375,
+            "w": 0.03
+          },
+          "G_train": 0.02838104624018542
+        },
+        {
+          "id": "CR|a=0.1100|c=0.8500|w=0.0210",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.11,
+            "c": 0.85,
+            "w": 0.021
+          },
+          "G_train": 0.02828387897561517
+        },
+        {
+          "id": "CR|a=0.1100|c=0.8500|w=0.0300",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.11,
+            "c": 0.85,
+            "w": 0.03
+          },
+          "G_train": 0.0282492236739621
+        },
+        {
+          "id": "CR|a=0.1300|c=0.8375|w=0.0420",
+          "family": "C",
+          "kind": "curve",
+          "params": {
+            "a": 0.13,
+            "c": 0.8375,
+            "w": 0.042
+          },
+          "G_train": 0.028248184893791488
+        }
+      ],
+      "C2": [
+        {
+          "id": "C2R|a=0.1600|c=0.7875|w=0.1500|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.7875,
+            "w": 0.15,
+            "e": 0.02
+          },
+          "G_train": 0.031125042239352696
+        },
+        {
+          "id": "C2R|a=0.1600|c=0.8000|w=0.1050|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.105,
+            "e": 0.02
+          },
+          "G_train": 0.03108596836449283
+        },
+        {
+          "id": "C2R|a=0.1500|c=0.8250|w=0.1050|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.15,
+            "c": 0.825,
+            "w": 0.105,
+            "e": 0.02
+          },
+          "G_train": 0.031048945277082362
+        },
+        {
+          "id": "C2R|a=0.1600|c=0.8000|w=0.1500|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.15,
+            "e": 0.02
+          },
+          "G_train": 0.031045568394966
+        },
+        {
+          "id": "C2R|a=0.1400|c=0.8250|w=0.1050|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.14,
+            "c": 0.825,
+            "w": 0.105,
+            "e": 0.02
+          },
+          "G_train": 0.031014544122804355
+        },
+        {
+          "id": "C2R|a=0.1400|c=0.8125|w=0.1050|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.14,
+            "c": 0.8125,
+            "w": 0.105,
+            "e": 0.02
+          },
+          "G_train": 0.03093943455242345
+        },
+        {
+          "id": "C2R|a=0.1600|c=0.7875|w=0.1050|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.7875,
+            "w": 0.105,
+            "e": 0.02
+          },
+          "G_train": 0.03092104748898019
+        },
+        {
+          "id": "C2R|a=0.1600|c=0.8000|w=0.2100|e=0.02",
+          "family": "C2",
+          "kind": "curve2",
+          "params": {
+            "a": 0.16,
+            "c": 0.8,
+            "w": 0.21,
+            "e": 0.02
+          },
+          "G_train": 0.03084873967150361
+        }
+      ]
+    },
+    "coarse_winners_on_grid_boundary": [
+      {
+        "family": "C",
+        "id": "C|a=0.12|c=0.85|w=0.03",
+        "parameter": "w",
+        "value": 0.03,
+        "side": "low"
+      }
+    ],
+    "entrants": [
+      {
+        "id": "A|dz=0.175",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.175
+        },
+        "families": [
+          "A"
+        ],
+        "G_sel": 0.01916662561911177
+      },
+      {
+        "id": "A|dz=0.200",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.2
+        },
+        "families": [
+          "A",
+          "E"
+        ],
+        "G_sel": 0.02076833914273096
+      },
+      {
+        "id": "A|dz=0.225",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.225
+        },
+        "families": [
+          "A"
+        ],
+        "G_sel": 0.022187966385342928
+      },
+      {
+        "id": "A|dz=0.250",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.25
+        },
+        "families": [
+          "A"
+        ],
+        "G_sel": 0.02316355601217118
+      },
+      {
+        "id": "A|dz=0.275",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.275
+        },
+        "families": [
+          "A"
+        ],
+        "G_sel": 0.022938352389836384
+      },
+      {
+        "id": "A|dz=0.300",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.3
+        },
+        "families": [
+          "A",
+          "E"
+        ],
+        "G_sel": 0.022672630915721775
+      },
+      {
+        "id": "A|dz=0.325",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.325
+        },
+        "families": [
+          "A"
+        ],
+        "G_sel": 0.021583755061822356
+      },
+      {
+        "id": "A|dz=0.350",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.35
+        },
+        "families": [
+          "A"
+        ],
+        "G_sel": 0.020144169750710036
+      },
+      {
+        "id": "B|a=0.08|c=0.90",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.08,
+          "c": 0.9
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.022891748241198745
+      },
+      {
+        "id": "B|a=0.10|c=0.80",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.1,
+          "c": 0.8
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.022780645409483588
+      },
+      {
+        "id": "B|a=0.10|c=0.85",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.1,
+          "c": 0.85
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.025582644740998105
+      },
+      {
+        "id": "B|a=0.12|c=0.80",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.12,
+          "c": 0.8
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.02487047740236312
+      },
+      {
+        "id": "B|a=0.12|c=0.85",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.12,
+          "c": 0.85
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.023348860292513922
+      },
+      {
+        "id": "B|a=0.14|c=0.75",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.14,
+          "c": 0.75
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.023273307693654106
+      },
+      {
+        "id": "B|a=0.14|c=0.80",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.14,
+          "c": 0.8
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.02484570196234982
+      },
+      {
+        "id": "B|a=0.16|c=0.75",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.16,
+          "c": 0.75
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.023969354550038107
+      },
+      {
+        "id": "C|a=0.10|c=0.85|w=0.03",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.1,
+          "c": 0.85,
+          "w": 0.03
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.026854523096831985
+      },
+      {
+        "id": "C|a=0.12|c=0.80|w=0.03",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.8,
+          "w": 0.03
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.026051488924831785
+      },
+      {
+        "id": "C|a=0.12|c=0.80|w=0.06",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.8,
+          "w": 0.06
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.026335799383814147
+      },
+      {
+        "id": "C|a=0.12|c=0.85|w=0.03",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.85,
+          "w": 0.03
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.026581356552110365
+      },
+      {
+        "id": "C|a=0.14|c=0.80|w=0.03",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.14,
+          "c": 0.8,
+          "w": 0.03
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.027016650005596485
+      },
+      {
+        "id": "C|a=0.14|c=0.80|w=0.06",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.14,
+          "c": 0.8,
+          "w": 0.06
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.027317735429380385
+      },
+      {
+        "id": "C|a=0.16|c=0.75|w=0.06",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.16,
+          "c": 0.75,
+          "w": 0.06
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.027096851359808202
+      },
+      {
+        "id": "C|a=0.16|c=0.80|w=0.06",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.06
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.026587958620544607
+      },
+      {
+        "id": "CR|a=0.1100|c=0.8500|w=0.0210",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.11,
+          "c": 0.85,
+          "w": 0.021
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.026928401137960415
+      },
+      {
+        "id": "CR|a=0.1100|c=0.8500|w=0.0300",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.11,
+          "c": 0.85,
+          "w": 0.03
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.02734610990583608
+      },
+      {
+        "id": "CR|a=0.1200|c=0.8250|w=0.0420",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.825,
+          "w": 0.042
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.027554290847808516
+      },
+      {
+        "id": "CR|a=0.1200|c=0.8375|w=0.0300",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.8375,
+          "w": 0.03
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.027115140805600603
+      },
+      {
+        "id": "CR|a=0.1200|c=0.8375|w=0.0420",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.8375,
+          "w": 0.042
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.02752832823898279
+      },
+      {
+        "id": "CR|a=0.1300|c=0.8250|w=0.0300",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.13,
+          "c": 0.825,
+          "w": 0.03
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.02714346919841404
+      },
+      {
+        "id": "CR|a=0.1300|c=0.8250|w=0.0420",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.13,
+          "c": 0.825,
+          "w": 0.042
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.027390520580361725
+      },
+      {
+        "id": "CR|a=0.1300|c=0.8375|w=0.0420",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.13,
+          "c": 0.8375,
+          "w": 0.042
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.026726700163820255
+      },
+      {
+        "id": "C2|a=0.14|c=0.80|w=0.10|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.14,
+          "c": 0.8,
+          "w": 0.1,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.030144005272861044
+      },
+      {
+        "id": "C2|a=0.14|c=0.80|w=0.15|e=0.01",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.14,
+          "c": 0.8,
+          "w": 0.15,
+          "e": 0.01
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.030088427915915587
+      },
+      {
+        "id": "C2|a=0.14|c=0.80|w=0.15|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.14,
+          "c": 0.8,
+          "w": 0.15,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.03021087603994666
+      },
+      {
+        "id": "C2|a=0.14|c=0.85|w=0.15|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.14,
+          "c": 0.85,
+          "w": 0.15,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.029983085748109463
+      },
+      {
+        "id": "C2|a=0.16|c=0.80|w=0.10|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.1,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.031293723459946785
+      },
+      {
+        "id": "C2|a=0.16|c=0.80|w=0.15|e=0.01",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.15,
+          "e": 0.01
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.030112313791270724
+      },
+      {
+        "id": "C2|a=0.16|c=0.80|w=0.15|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.15,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.03068656676781183
+      },
+      {
+        "id": "C2|a=0.16|c=0.80|w=0.20|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.2,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.030599772929819642
+      },
+      {
+        "id": "C2R|a=0.1400|c=0.8125|w=0.1050|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.14,
+          "c": 0.8125,
+          "w": 0.105,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.030819439311778975
+      },
+      {
+        "id": "C2R|a=0.1400|c=0.8250|w=0.1050|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.14,
+          "c": 0.825,
+          "w": 0.105,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.031114783361532415
+      },
+      {
+        "id": "C2R|a=0.1500|c=0.8250|w=0.1050|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.15,
+          "c": 0.825,
+          "w": 0.105,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.030915122663603363
+      },
+      {
+        "id": "C2R|a=0.1600|c=0.7875|w=0.1050|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.7875,
+          "w": 0.105,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.031239262075110668
+      },
+      {
+        "id": "C2R|a=0.1600|c=0.7875|w=0.1500|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.7875,
+          "w": 0.15,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.031158053940239412
+      },
+      {
+        "id": "C2R|a=0.1600|c=0.8000|w=0.1050|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.105,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.03134162099004675
+      },
+      {
+        "id": "C2R|a=0.1600|c=0.8000|w=0.2100|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.21,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.03055039564999039
+      },
+      {
+        "id": "D|m=0.30|f=0.6",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.3,
+          "ad_f": 0.6
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.02264973099068012
+      },
+      {
+        "id": "D|m=0.30|f=0.8",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.3,
+          "ad_f": 0.8
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.02315743022669607
+      },
+      {
+        "id": "D|m=0.30|f=0.9",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.3,
+          "ad_f": 0.9
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.02312856868261217
+      },
+      {
+        "id": "D|m=0.35|f=0.5",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.35,
+          "ad_f": 0.5
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.021919771566525595
+      },
+      {
+        "id": "D|m=0.35|f=0.6",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.35,
+          "ad_f": 0.6
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.022384007987269534
+      },
+      {
+        "id": "D|m=0.35|f=0.7",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.35,
+          "ad_f": 0.7
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.02254579214700185
+      },
+      {
+        "id": "D|m=0.35|f=0.8",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.35,
+          "ad_f": 0.8
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.022617239437179346
+      },
+      {
+        "id": "D|m=0.35|f=0.9",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.35,
+          "ad_f": 0.9
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.022728628659913576
+      },
+      {
+        "id": "E|dz=0.15",
+        "family": "E",
+        "kind": "scols",
+        "params": {
+          "dz": 0.15
+        },
+        "families": [
+          "E"
+        ],
+        "G_sel": 0.01711620916004121
+      },
+      {
+        "id": "E|edge_uninf thr band=0.2",
+        "family": "E",
+        "kind": "scols",
+        "params": {
+          "ue_mode": 1,
+          "ue_band": 0.2
+        },
+        "families": [
+          "E"
+        ],
+        "G_sel": 0.014447761710170138
+      }
+    ],
+    "hw2_star": {
+      "id": "C2R|a=0.1600|c=0.8000|w=0.1050|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.105,
+        "e": 0.02
+      },
+      "families": [
+        "C2"
+      ],
+      "G_sel": 0.03134162099004675
+    },
+    "family_best": {
+      "A": {
+        "id": "A|dz=0.250",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.25
+        },
+        "families": [
+          "A"
+        ],
+        "G_sel": 0.02316355601217118
+      },
+      "B": {
+        "id": "B|a=0.10|c=0.85",
+        "family": "B",
+        "kind": "step",
+        "params": {
+          "a": 0.1,
+          "c": 0.85
+        },
+        "families": [
+          "B"
+        ],
+        "G_sel": 0.025582644740998105
+      },
+      "C": {
+        "id": "CR|a=0.1200|c=0.8250|w=0.0420",
+        "family": "C",
+        "kind": "curve",
+        "params": {
+          "a": 0.12,
+          "c": 0.825,
+          "w": 0.042
+        },
+        "families": [
+          "C"
+        ],
+        "G_sel": 0.027554290847808516
+      },
+      "C2": {
+        "id": "C2R|a=0.1600|c=0.8000|w=0.1050|e=0.02",
+        "family": "C2",
+        "kind": "curve2",
+        "params": {
+          "a": 0.16,
+          "c": 0.8,
+          "w": 0.105,
+          "e": 0.02
+        },
+        "families": [
+          "C2"
+        ],
+        "G_sel": 0.03134162099004675
+      },
+      "D": {
+        "id": "D|m=0.30|f=0.8",
+        "family": "D",
+        "kind": "scols",
+        "params": {
+          "ad_m": 0.3,
+          "ad_f": 0.8
+        },
+        "families": [
+          "D"
+        ],
+        "G_sel": 0.02315743022669607
+      },
+      "E": {
+        "id": "A|dz=0.300",
+        "family": "A",
+        "kind": "scols",
+        "params": {
+          "dz": 0.3
+        },
+        "families": [
+          "A",
+          "E"
+        ],
+        "G_sel": 0.022672630915721775
+      }
+    },
+    "batch_sha256": {
+      "grid_0000.json": "756823cc766bed8dd48b1662e2654adc98a7ec925ab8970911a45bd4a196c083",
+      "grid_0001.json": "cb079170ec19d05389c0b88f78098ccc1466b07daeec1e54f58f8dfeb934945d",
+      "grid_0002.json": "0721ac3ea4750f8d240ab7ca953f328f5f06feea222be70a321035ac6fb0159a",
+      "grid_0003.json": "97e6a2972304a77936d75b859ffa0b3127873913b947415f65ef6134bb343703",
+      "grid_0004.json": "15a066c733f251e9f87b97692af7b525ef8a5d54f96c8e4c79c2ddadbfef7d5c",
+      "grid_0005.json": "e0faf76deda8fff8b5085bca690a14bb5b5497cf177f873c3c3cd6e07e1ecc62",
+      "grid_0006.json": "92b52c31cd4e0fd29b82c6a0744e31c12d2075326b59fe7064fd4dcec7bf131f",
+      "grid_0007.json": "1123d9b9eaebeb154db7a325fab393d143b123b24100fc18077f28d1757f5598",
+      "grid_0008.json": "84dc234e821b2bb071d7a7855a33015f544a30af09f64d251f4875458775cd0c",
+      "grid_0009.json": "39591ec661aadc3ccf34e05306169a37b88c7831130cafd21719c9654a0031b6",
+      "grid_0010.json": "9096ed78cb8942cf43b26b537ce34443377a641fb05ba5f3e5f36da7add4e8f2",
+      "grid_0011.json": "421da3b9553fbb37d68d86980b22404cc79cafb638f90ead32fbcdddaa283194",
+      "grid_0012.json": "cca7c82f6e3bd5ac744ec795bc0fa5511c0463ed559ffd1509401df461f5a729",
+      "grid_0013.json": "6496de950745120b7dc13faf9f4a478012b03d31152c350ae5c963560895bd2b",
+      "grid_0014.json": "5cabd60a040e6398362867e889a69f83aa5455333c93f548b5ffe688083488e2",
+      "refine_0000.json": "5e8eea431a09b507318b6a5305fa24adbce0e7d21dc8310e6f7db117641cfe31",
+      "refine_0001.json": "901ef70d7a236063c4e8f9c77c1921c0eb7b0d5b39bc9a3b12d7acb482d113b5",
+      "refine_0002.json": "c82af2f34a3098354f0f2edd4c3fe907c6b054fcd9477b94d49d391c8c0b676c",
+      "select_0000.json": "a16b8c11da522282e6db4a5395de018a167a5e29b00bccc87178e6e330ad8d95",
+      "select_0001.json": "ff4c82cf7e7203683355ae96d4bffc65ebda2d5a4260f9dc13d951f960989171"
+    }
+  },
+  "test_policies": [
+    {
+      "label": "honest",
+      "id": "honest",
+      "kind": "scols",
+      "params": {}
+    },
+    {
+      "label": "dz03",
+      "id": "dz=0.3",
+      "kind": "scols",
+      "params": {
+        "dz": 0.3
+      }
+    },
+    {
+      "label": "hw2_star",
+      "id": "C2R|a=0.1600|c=0.8000|w=0.1050|e=0.02",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.105,
+        "e": 0.02
+      }
+    },
+    {
+      "label": "best_A",
+      "id": "A|dz=0.250",
+      "kind": "scols",
+      "params": {
+        "dz": 0.25
+      }
+    },
+    {
+      "label": "best_B",
+      "id": "B|a=0.10|c=0.85",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.85
+      }
+    },
+    {
+      "label": "best_C",
+      "id": "CR|a=0.1200|c=0.8250|w=0.0420",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.825,
+        "w": 0.042
+      }
+    },
+    {
+      "label": "best_C2",
+      "id": "C2R|a=0.1600|c=0.8000|w=0.1050|e=0.02",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.105,
+        "e": 0.02
+      }
+    },
+    {
+      "label": "best_D",
+      "id": "D|m=0.30|f=0.8",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "label": "best_E",
+      "id": "A|dz=0.300",
+      "kind": "scols",
+      "params": {
+        "dz": 0.3
+      }
+    },
+    {
+      "label": "run0",
+      "id": "run0",
+      "kind": "run",
+      "params": {
+        "run": 0
+      },
+      "theta_sha256": "e8165c7441bc5678acee970be5cbd0013a36d173cd2c59e6e4207db728dd9b2f"
+    },
+    {
+      "label": "run1",
+      "id": "run1",
+      "kind": "run",
+      "params": {
+        "run": 1
+      },
+      "theta_sha256": "f8a899c1b558aabfb52d152b24c7e887bd13a433e3689ee640b511ebd8683360"
+    },
+    {
+      "label": "run2",
+      "id": "run2",
+      "kind": "run",
+      "params": {
+        "run": 2
+      },
+      "theta_sha256": "125fc04caa48bf993ee582b411603631f90d4768b561b44b53419c45ec5941f6"
+    }
+  ],
+  "freeze_seed_report": {
+    "new_expanded": 7168,
+    "existing_expanded": 34432,
+    "intersection": 0,
+    "new_expanded_sha256": "17255a2ad7a5007382b3c0549d7e0df195f5a675253e0ec355a59af371960324",
+    "existing_expanded_sha256": "fbf68302cee82b2402f8119ae3ee23794721227b57c8424a021313b2dd20ed60",
+    "per_block": {
+      "HW2_TRAIN": 1024,
+      "HW2_SEL": 2048,
+      "HW2_TEST": 4096
+    },
+    "offsets": [
+      0,
+      1000000,
+      2000000,
+      3000000
+    ]
+  },
+  "frozen_unix": 1797973482.2183332,
+  "sha256": "0e32bf95d3d0754ec8a76f18ff163be6c30cc128d2f03c6ba283fb622e8229b5"
+}
