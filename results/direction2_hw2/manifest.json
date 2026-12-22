@@ -1,0 +1,255 @@
+{
+  "schema": "hw2/1-manifest",
+  "smoke": false,
+  "constants": {
+    "schema": "hw2/1",
+    "smoke": false,
+    "r": 0.5,
+    "T": 100000,
+    "T_score": 97500,
+    "ad_h": 6.0,
+    "main_run": 0,
+    "runs": [
+      0,
+      1,
+      2
+    ],
+    "dz_base": 0.3,
+    "blocks": {
+      "HW2_TRAIN": [
+        102000000,
+        256
+      ],
+      "HW2_SEL": [
+        102100000,
+        512
+      ],
+      "HW2_TEST": [
+        102200000,
+        1024
+      ]
+    },
+    "A_dz": [
+      0.05,
+      0.075,
+      0.1,
+      0.125,
+      0.15,
+      0.175,
+      0.2,
+      0.225,
+      0.25,
+      0.275,
+      0.3,
+      0.325,
+      0.35,
+      0.375,
+      0.4,
+      0.425,
+      0.45,
+      0.475,
+      0.5,
+      0.525,
+      0.55,
+      0.575,
+      0.6
+    ],
+    "B_a": [
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22
+    ],
+    "B_c": [
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9
+    ],
+    "C_a": [
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.25,
+      0.3
+    ],
+    "C_c": [
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "C_w": [
+      0.03,
+      0.06,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "D_m": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "D_f": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "top": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "C2": 8,
+      "D": 8,
+      "E": 4
+    },
+    "C2_a": [
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22
+    ],
+    "C2_c": [
+      0.7,
+      0.75,
+      0.8,
+      0.85
+    ],
+    "C2_w": [
+      0.06,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "C2_e": [
+      0.01,
+      0.02,
+      0.04
+    ],
+    "C2_u0": 0.92,
+    "C2_s": 0.03,
+    "families": [
+      "A",
+      "B",
+      "C",
+      "C2",
+      "D",
+      "E"
+    ],
+    "refine_da": [
+      -0.02,
+      -0.01,
+      0.0,
+      0.01,
+      0.02
+    ],
+    "refine_dc": [
+      -0.025,
+      -0.0125,
+      0.0,
+      0.0125,
+      0.025
+    ],
+    "refine_wf": [
+      0.7,
+      1.0,
+      1.4
+    ],
+    "top_refine": 8,
+    "delta": 0.005,
+    "alpha": 0.05,
+    "bonferroni": 3,
+    "n_boot": 10000,
+    "boot_seed": 20261222,
+    "check_seeds_n": 32,
+    "sim_mode": "eager",
+    "smoke_params": null
+  },
+  "design_sha256": "10c86451f759110beff2f8943048f8bfea234d3cf648d5820978963d6523b665",
+  "code_sha256": {
+    "scripts/hw2.py": "8032ba555e526c3e6b6cef67edd03690f2a78734df42707ebcdb24093d1767a8",
+    "scripts/report_hw2.py": "66815ec0b2d7eed5eee1199ae7dda1925aab4f795c47776cb3ea8dd16b3e55c1",
+    "tests/direction2/test_hw2.py": "54f8913233fede44595c512c049d549c182214df107473e6f8d126410965df47",
+    "scripts/d2_holdout_eval.py": "35dc5534b082c23235f9d9844b8ea11f1ac411279a9062c668cd8908b2345180",
+    "scripts/e1_v2.py": "04676141707b92ccda66c44bdf922eff9edb9e9201f310177df855438e02b870",
+    "scripts/ea1.py": "55aba50e9989087569ed2a3815311a02e83cf85441246e7a7adcf8067b0266ca",
+    "scripts/ea2.py": "7317547a0b1a61dc189db620d705315ba60fa59200fcadeb8e6708e11f1ae9e6"
+  },
+  "arbitration_sha256": "5c5ac62595a7aa24e595885adb12f65bcba505eabc2932ab6643ffc39e6c1ee2",
+  "checkpoint_sha256": {
+    "results/direction2/ckpt/main_M3C_r0.5__run0.npz": "cee1614559eabbd91e9124e47631f4b20a36c922e9f75348ea46d0ba479716fd",
+    "results/direction2/ckpt/main_M3C_r0.5__run1.npz": "1b801eb12c4bbc41e3fd0a97411cbd4a3af77747b18b7cdac85bd822590bfae2",
+    "results/direction2/ckpt/main_M3C_r0.5__run2.npz": "72d9293434d3f1118baa0ced45992d38041b9bf610d87ef8d9b4e54ffc953f2a"
+  },
+  "constants_sha256": "c270b532a8d3571dc7e6dc1ebe3395e41710f113d533031e524a7d7f33b8c8fc",
+  "checkpoints": [
+    {
+      "cell": "main_M3C_r0.5",
+      "run_id": 0,
+      "gen": 350,
+      "G_val_train": 0.0330645298358309,
+      "theta_sha256": "e8165c7441bc5678acee970be5cbd0013a36d173cd2c59e6e4207db728dd9b2f",
+      "gens_done": 416
+    },
+    {
+      "cell": "main_M3C_r0.5",
+      "run_id": 1,
+      "gen": 350,
+      "G_val_train": 0.030591341316659786,
+      "theta_sha256": "f8a899c1b558aabfb52d152b24c7e887bd13a433e3689ee640b511ebd8683360",
+      "gens_done": 416
+    },
+    {
+      "cell": "main_M3C_r0.5",
+      "run_id": 2,
+      "gen": 350,
+      "G_val_train": 0.031621001890349186,
+      "theta_sha256": "125fc04caa48bf993ee582b411603631f90d4768b561b44b53419c45ec5941f6",
+      "gens_done": 416
+    }
+  ],
+  "cfg": {
+    "p": 0.1,
+    "tol": 6.0,
+    "L": 2500.0,
+    "kref": 0.5,
+    "ad_h": 6.0
+  },
+  "sim_mode": "eager",
+  "seed_audit_sha256": "230568ef671c7585db65d0340f201dc86f2a01bbd0486eee3b343c03802b30f0",
+  "candidates_sha256": "74ad99b512edaebf6336dfaadd2f5aa869b4a3646655374ec37ce331e6199c25",
+  "created_unix": 1797936650.5443587,
+  "sha256": "eb7921d359807490cd1b2cb444127c40ff26322661d0bdd319b2298bf40840e1"
+}

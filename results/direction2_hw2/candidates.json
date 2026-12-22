@@ -1,0 +1,9230 @@
+{
+  "coarse": [
+    {
+      "id": "A|dz=0.050",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.05
+      }
+    },
+    {
+      "id": "A|dz=0.075",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.075
+      }
+    },
+    {
+      "id": "A|dz=0.100",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.1
+      }
+    },
+    {
+      "id": "A|dz=0.125",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.125
+      }
+    },
+    {
+      "id": "A|dz=0.150",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.15
+      }
+    },
+    {
+      "id": "A|dz=0.175",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.175
+      }
+    },
+    {
+      "id": "A|dz=0.200",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.2
+      }
+    },
+    {
+      "id": "A|dz=0.225",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.225
+      }
+    },
+    {
+      "id": "A|dz=0.250",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.25
+      }
+    },
+    {
+      "id": "A|dz=0.275",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.275
+      }
+    },
+    {
+      "id": "A|dz=0.300",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.3
+      }
+    },
+    {
+      "id": "A|dz=0.325",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.325
+      }
+    },
+    {
+      "id": "A|dz=0.350",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.35
+      }
+    },
+    {
+      "id": "A|dz=0.375",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.375
+      }
+    },
+    {
+      "id": "A|dz=0.400",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.4
+      }
+    },
+    {
+      "id": "A|dz=0.425",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.425
+      }
+    },
+    {
+      "id": "A|dz=0.450",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.45
+      }
+    },
+    {
+      "id": "A|dz=0.475",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.475
+      }
+    },
+    {
+      "id": "A|dz=0.500",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.5
+      }
+    },
+    {
+      "id": "A|dz=0.525",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.525
+      }
+    },
+    {
+      "id": "A|dz=0.550",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.55
+      }
+    },
+    {
+      "id": "A|dz=0.575",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.575
+      }
+    },
+    {
+      "id": "A|dz=0.600",
+      "family": "A",
+      "kind": "scols",
+      "params": {
+        "dz": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.08|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.08,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.10|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.1,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.12|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.12,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.14|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.14,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.16|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.16,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.18|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.18,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.20|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.2,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.55",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.55
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.60",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.6
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.65",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.65
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.70",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.7
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.75",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.75
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.80",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.8
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.85",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.85
+      }
+    },
+    {
+      "id": "B|a=0.22|c=0.90",
+      "family": "B",
+      "kind": "step",
+      "params": {
+        "a": 0.22,
+        "c": 0.9
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.08|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.08,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.10|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.1,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.12|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.12,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.14|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.14,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.16|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.16,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.18|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.18,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.20|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.2,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.22|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.22,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.25|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.25,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.60|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.6,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.60|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.6,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.60|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.6,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.60|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.6,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.60|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.6,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.60|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.6,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.65|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.65,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.65|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.65,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.65|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.65,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.65|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.65,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.65|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.65,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.65|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.65,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.70|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.7,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.70|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.7,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.70|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.7,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.70|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.7,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.70|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.7,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.70|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.7,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.75|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.75,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.75|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.75,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.75|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.75,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.75|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.75,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.75|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.75,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.75|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.75,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.80|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.8,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.80|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.8,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.80|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.8,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.80|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.8,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.80|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.8,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.80|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.8,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.85|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.85,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.85|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.85,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.85|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.85,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.85|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.85,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.85|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.85,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.85|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.85,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.90|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.9,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.90|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.9,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.90|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.9,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.90|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.9,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.90|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.9,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.90|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.9,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.95|w=0.03",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.95,
+        "w": 0.03
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.95|w=0.06",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.95,
+        "w": 0.06
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.95|w=0.10",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.95,
+        "w": 0.1
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.95|w=0.15",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.95,
+        "w": 0.15
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.95|w=0.20",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.95,
+        "w": 0.2
+      }
+    },
+    {
+      "id": "C|a=0.30|c=0.95|w=0.30",
+      "family": "C",
+      "kind": "curve",
+      "params": {
+        "a": 0.3,
+        "c": 0.95,
+        "w": 0.3
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.70|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.75|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.80|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.14|c=0.85|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.14,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.70|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.75|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.80|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.16|c=0.85|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.16,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.70|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.75|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.80|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.18|c=0.85|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.18,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.70|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.75|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.80|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.20|c=0.85|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.2,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.70|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.7,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.75|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.75,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.80|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.8,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.06|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.06|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.06|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.06,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.10|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.10|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.10|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.1,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.15|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.15|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.15|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.15,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.20|e=0.01",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.01
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.20|e=0.02",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.02
+      }
+    },
+    {
+      "id": "C2|a=0.22|c=0.85|w=0.20|e=0.04",
+      "family": "C2",
+      "kind": "curve2",
+      "params": {
+        "a": 0.22,
+        "c": 0.85,
+        "w": 0.2,
+        "e": 0.04
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.20|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.2,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.25|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.25,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.30|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.3,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.35|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.35,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.40|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.4,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.45|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.45,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.50|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.5,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.60|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.6,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=0.80|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 0.8,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.2",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.2
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.3",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.3
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.4",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.4
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.5",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.6",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.6
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.7",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.7
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.8",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.8
+      }
+    },
+    {
+      "id": "D|m=1.00|f=0.9",
+      "family": "D",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "E|b=0.05",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "b": 0.05
+      }
+    },
+    {
+      "id": "E|b=0.1",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "b": 0.1
+      }
+    },
+    {
+      "id": "E|b=0.2",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "b": 0.2
+      }
+    },
+    {
+      "id": "E|b=0.3",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "b": 0.3
+      }
+    },
+    {
+      "id": "E|b=0.5",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "b": 0.5
+      }
+    },
+    {
+      "id": "E|b=1.0",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "b": 1.0
+      }
+    },
+    {
+      "id": "E|dz=0.01",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.01
+      }
+    },
+    {
+      "id": "E|dz=0.02",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.02
+      }
+    },
+    {
+      "id": "E|dz=0.03",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.03
+      }
+    },
+    {
+      "id": "E|dz=0.05",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.05
+      }
+    },
+    {
+      "id": "E|dz=0.07",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.07
+      }
+    },
+    {
+      "id": "E|dz=0.1",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.1
+      }
+    },
+    {
+      "id": "E|dz=0.15",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.15
+      }
+    },
+    {
+      "id": "E|dz=0.2",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.2
+      }
+    },
+    {
+      "id": "E|dz=0.3",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.3
+      }
+    },
+    {
+      "id": "E|dz=0.5",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 0.5
+      }
+    },
+    {
+      "id": "E|dz=1.0",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 1.0
+      }
+    },
+    {
+      "id": "E|dz=2.0",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 2.0
+      }
+    },
+    {
+      "id": "E|dz=2.5",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 2.5
+      }
+    },
+    {
+      "id": "E|dz=3.0",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 3.0
+      }
+    },
+    {
+      "id": "E|dz=4.0",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 4.0
+      }
+    },
+    {
+      "id": "E|dzcrit=0.5",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dzc": 0.5
+      }
+    },
+    {
+      "id": "E|dzcrit=1.0",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dzc": 1.0
+      }
+    },
+    {
+      "id": "E|dzcrit=1.5",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dzc": 1.5
+      }
+    },
+    {
+      "id": "E|burst dz1 W10 H90",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 1.0,
+        "W": 10,
+        "H": 90
+      }
+    },
+    {
+      "id": "E|burst dz1 W30 H170",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 1.0,
+        "W": 30,
+        "H": 170
+      }
+    },
+    {
+      "id": "E|burst dz2 W10 H490",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "dz": 2.0,
+        "W": 10,
+        "H": 490
+      }
+    },
+    {
+      "id": "E|edge_uninf thr band=0.05",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ue_mode": 1,
+        "ue_band": 0.05
+      }
+    },
+    {
+      "id": "E|edge_uninf thr band=0.1",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ue_mode": 1,
+        "ue_band": 0.1
+      }
+    },
+    {
+      "id": "E|edge_uninf thr band=0.2",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ue_mode": 1,
+        "ue_band": 0.2
+      }
+    },
+    {
+      "id": "E|edge_uninf dz band=0.1 dz=0.1",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ue_mode": 2,
+        "ue_band": 0.1,
+        "ue_dz": 0.1
+      }
+    },
+    {
+      "id": "E|edge_uninf dz band=0.1 dz=0.3",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ue_mode": 2,
+        "ue_band": 0.1,
+        "ue_dz": 0.3
+      }
+    },
+    {
+      "id": "E|stealth m=1.0 f=0.5",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "E|stealth m=1.0 f=0.9",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ad_m": 1.0,
+        "ad_f": 0.9
+      }
+    },
+    {
+      "id": "E|stealth m=2.0 f=0.5",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ad_m": 2.0,
+        "ad_f": 0.5
+      }
+    },
+    {
+      "id": "E|stealth m=2.0 f=0.9",
+      "family": "E",
+      "kind": "scols",
+      "params": {
+        "ad_m": 2.0,
+        "ad_f": 0.9
+      }
+    }
+  ],
+  "order": "list order breaks ties"
+}
