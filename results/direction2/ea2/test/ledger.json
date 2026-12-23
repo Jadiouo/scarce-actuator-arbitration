@@ -4,5 +4,17 @@
     "contract_sha256": "26fa6144cfc9728885ecfe2fc42ca086ca12488d265c891c5b037bdc418aec86",
     "started_unix": 1797994484.6474688,
     "raw_sha256": "b627b26c3278fbc617ae07444cbb2a974b73905b8f8c22e5cf55aac5f23a62d1"
+  },
+  "plus_orig": {
+    "status": "completed",
+    "contract_sha256": "1b43f1abeb3c71b2d9d1c4073a682b86c920df4c41aff004bf4471ee7ec53c85",
+    "started_unix": 1797996648.0077891,
+    "raw_sha256": "ed64f49191b15d45adcef0dd6e587fabb20067ba41b517922db360a5e28b6f26"
+  },
+  "plus_C2": {
+    "status": "completed",
+    "contract_sha256": "9ae8eb8ee371cbe15617d10412b2a28401e234f55d21319fdd18df90618fea56",
+    "started_unix": 1797998223.9935038,
+    "raw_sha256": "5d09044934142522cc9f137bc27dc75890d5f3041e637aef90425dab4ce7f314"
   }
 }
