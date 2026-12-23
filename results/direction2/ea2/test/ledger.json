@@ -16,5 +16,23 @@
     "contract_sha256": "9ae8eb8ee371cbe15617d10412b2a28401e234f55d21319fdd18df90618fea56",
     "started_unix": 1797998223.9935038,
     "raw_sha256": "5d09044934142522cc9f137bc27dc75890d5f3041e637aef90425dab4ce7f314"
+  },
+  "aux_C2": {
+    "status": "completed",
+    "contract_sha256": "2dca5016d44e945d8e7ef68c5f191814fb1deeff8495f74f30af4be6d07be71f",
+    "started_unix": 1798000593.396912,
+    "raw_sha256": "d8c96c7bc5fd7b84184293fb007a37f46802c3c4b372b6174fb8df38c3ab85c4"
+  },
+  "sec_orig": {
+    "status": "completed",
+    "contract_sha256": "7a07cbfa00b1d67126bc1176f5705f456c9354bbdb8e05cb42f7569c68d6f9e9",
+    "started_unix": 1798002076.6032772,
+    "raw_sha256": "ed338484716683bd7b74fe1e7d202c4146791897ab67f6c5bd3fd306061e2919"
+  },
+  "sec_C2": {
+    "status": "completed",
+    "contract_sha256": "81d33b3bd633a791ce80c381da8afd210dfe9f27e0db5fc24e69ea09abaed885",
+    "started_unix": 1798003851.288561,
+    "raw_sha256": "16299233f64c42bd7668d6b92192e76a0a5dc97bb4fc6d9cc0a07e6eebeff1fd"
   }
 }
