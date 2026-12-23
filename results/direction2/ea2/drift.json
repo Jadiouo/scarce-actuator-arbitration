@@ -1,0 +1,23 @@
+{
+  "schema": "ea2-drift/1",
+  "manifest_sha256": "8a03ccf378bee037a17c2ddd46819913e1410f33e8b41bcbc1b95dafa2b121ba",
+  "note": "descriptive; no pass/fail threshold; cross-machine comparisons are reference only if not bitwise identical",
+  "orig": {
+    "raw": "evaluations/01fc2c518725db4504871ac57db93b625fea827577e7f02755705a0d30657972.json",
+    "G_new": 0.03646720854981316,
+    "G_e1v2_AS": 0.03646720854981316,
+    "mean_diff": 0.0,
+    "max_abs_per_seed": 0.0,
+    "n_bitwise_identical": 128,
+    "n": 128
+  },
+  "C2": {
+    "raw": "evaluations/2611e65aef1055b01244abd50a39de3b2b786ab7b3d8233bd914ba5ac80a584d.json",
+    "G_new": 0.033836472647898505,
+    "G_e1v2_AS": 0.033836472647898505,
+    "mean_diff": 0.0,
+    "max_abs_per_seed": 0.0,
+    "n_bitwise_identical": 128,
+    "n": 128
+  }
+}
