@@ -1,0 +1,27 @@
+{
+  "category": "not_stronger",
+  "sub": "weaker",
+  "label": "\u66f4\u5f31",
+  "text": "\u66f4\u5f31\uff1aA_fresh_orig\uff08\u672a\u518d\u505a\u9069\u61c9\uff09\u5728\u539f\u8a2d\u5b9a\u4e0b\u4e0d\u5982 a*\uff08\u0394\uff1d-0.001526\uff0c\u55ae\u5074 95% \u4e0a\u754c -0.001197 < 0\uff09\u3002a* \u5728\u539f\u8a2d\u5b9a\u5167\u8a13\u7df4\u3001\u9069\u61c9\u4e26\u9078\u53d6\uff0c\u4f7f \u0394<0 \u672c\u4f86\u5c31\u662f\u5148\u9a57\u9810\u671f\u4e4b\u4e00\uff0c\u4e0d\u662f\u7368\u7acb\u8b49\u64da\uff1b\u6aa2\u67e5\u8a2d\u8a08\u4e0d\u5c0d\u7a31\uff08a* \u6709\u4e3b\u5834\u512a\u52e2\u3001A_fresh_orig \u672a\u518d\u9069\u61c9\uff09\uff1b\u4e0d\u80fd\u5ba3\u7a31 a* \u662f\u6700\u5f37\u3002",
+  "n": 2048,
+  "mean_delta": -0.001525823907193105,
+  "LB": -0.0018544602382095736,
+  "UB": -0.0011971875761766365,
+  "eps": 0.001,
+  "subject": "A_fresh_orig (the single attacker selected on EA2_SEL, not re-adapted)",
+  "schema": "ea2-result/1",
+  "manifest_sha256": "8a03ccf378bee037a17c2ddd46819913e1410f33e8b41bcbc1b95dafa2b121ba",
+  "selection_frozen_sha256": "f80fca1791c9513aa1b8741d04243b0678b2685b9dcd116e387f170999eebc94",
+  "G_orig_astar": 0.03376934679963485,
+  "G_orig_A_fresh_orig": 0.03224352289244175,
+  "A_fresh_orig": "ea2_fresh_run1",
+  "A_fresh_orig_gen": 350,
+  "consequence_row": "R3",
+  "e1v2_D": {
+    "mean": 0.004236307563918891,
+    "LB": 0.0038832735058095774,
+    "UB": 0.004589341622028204
+  },
+  "ub_over_e1v2_D": -0.2826016662182931,
+  "scale_note": "UB as a share of the E1 v2 D; a scale only, it does not mean D changes by that much"
+}
