@@ -80,3 +80,33 @@
 ## 6. 測試的盲點
 
 二分只測單調；「稽核亂數改變、觀測不變」只在零停權下測（本次另以精確遞迴含停權驗過濾波器）；`test_whole_flow` 的 report 與主程式共用 manifest 參數；smoke 閘門、啟動器、多 lane 建圖沒有測試。
+
+## 第二輪（2026-12-24，commit 95c6827，設計第 4 版）
+
+**結論：沒有必改項。** 沒有找到會讓結果或判定出錯、讓一次性項目重跑、或讓 TEST 得利外洩的問題。方法：讀現況程式與測試；另跑一個 CPU 小程式（`.scratch/rt2-review/reuse.py`）。沒有重跑 69 個測試，沒有碰 GPU。
+
+### 第一輪意見
+| 項目 | 狀態 |
+|---|---|
+| M1 lanes | 解決：manifest 寫死 1，smoke 不再試 3 lane |
+| M2 一次性測試 | 解決：GPU 演練、DS 預演、逐項 `check_limits`、`ledger-reset` |
+| M3 啟動器 | 解決 |
+| M4 主機名 | 解決：`ea2.environment()`，seed audit 只記內容雜湊 |
+| M5 閘門 | 解決：`passed`、兩項逐位元、code sha；smoke 開始時先刪舊檔 |
+| 建議 1、3、4、6 | 解決 |
+| 建議 2（二分邊界） | 改用文件寫明語意加 report 標旗標，可接受 |
+
+### 指定檢查項
+- (a) `ledger-reset`：只接受 `started` 且沒有 raw（raw 也不曾進 git）的項目，要授權旗標、`started_unix`，每項一次，同一 contract。有 raw 或 `completed` 的項目不能重設。
+- (b) `amendments.json`：`load_manifest` 檢查已 commit、雜湊成鏈、只限登記的程式檔；設計、輸入、模擬器不能修訂。缺口見建議 1。
+- (c) DS 預演：`rehearse_test` 只用 `boundary`（RT2_DS），直接呼叫 `simulate_mixed`，結果丟棄，不經 `Store`；只寫秒數。預演後 TEST 重用同一張 graph；以 emulated graph 驗過第二次呼叫（不同策略、seeds）對 eager 逐位元相同（mlp、direct、feas、ablate）。CUDA 上的重用沒有另外實測。
+- (d) 啟動器：`test`、`smoke`、`freeze` 跑一次就結束。可續跑模式的 CG 項中斷後，重試只會拋 `never silently repeat`，最多 4 次後停。`all` 不含 `test`。
+- (e) freeze 閘門與 smoke code sha：正確。
+- 設計第 4 版新增文字：與程式一致。
+
+### 建議（都不需要改已凍結的程式）
+1. `report` 不經 `load_manifest`（`rt2.py:1230` 與 `main` 的 `report` 分支；`report_rt2.py` 不比對 `code_sha256`、不驗 amendments 是否 commit）。凍結後改過 `report_rt2.py` 而沒登記，report 照跑。正式 report 前先在實驗機跑 `python3 -c "from scripts import rt2; rt2.load_manifest()"`。
+2. `ledger_aborted.json` 不會自動列進 `result.json`、`report.json`。設計 §8 要求揭露，若用過重設，結果文件要手動寫。
+3. 修訂後舊的 `evals/`、`chains/`、TEST raw 不失效，contract 也不記程式版本。若有修訂，要記下哪些輸出是哪一版產生的。
+4. 設計 §10「開跑前檢查全部列為凍結條件」：程式的 freeze 閘門只查兩項逐位元與 code sha，其餘靠啟動器先跑 CPU 測試。freeze 一律走啟動器即可。
+5. exit 75 的續跑沒有次數上限（E-A2 是 30）；目前看不出會空轉的路徑。

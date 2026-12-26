@@ -1,0 +1,461 @@
+{
+  "check_against_result_json": {
+    "mismatches": [],
+    "n_compared": 16,
+    "tolerance": 1e-09
+  },
+  "interval_types": {
+    "one_sided": "one-sided 95% t bounds (lo and hi are each a one-sided bound)",
+    "two_sided": "two-sided 95% t interval"
+  },
+  "note": "post hoc / inferred numbers are not registered, not corrected for multiplicity, not part of the verdict",
+  "quantities": {
+    "ablation.cstar": {
+      "definition": "best curve and its ablation (no under-reporting for u>.5): mean gain and the liar's suspended share",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "gain_ablated": -0.00031933050473185255,
+        "gain_change": -0.014699954723913835,
+        "gain_curve": 0.014380624219181981,
+        "suspended_ablated": 0.1631047388980263,
+        "suspended_ablated_pct": 16.31047388980263,
+        "suspended_change": 0.10129615542763157,
+        "suspended_curve": 0.06180858347039472,
+        "suspended_curve_pct": 6.1808583470394725
+      }
+    },
+    "ablation.orig": {
+      "definition": "best curve and its ablation (no under-reporting for u>.5): mean gain and the liar's suspended share",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "gain_ablated": 0.029106947062759982,
+        "gain_change": -0.001988217861239351,
+        "gain_curve": 0.031095164923999333,
+        "suspended_ablated": 0.1368002467105263,
+        "suspended_ablated_pct": 13.68002467105263,
+        "suspended_change": 0.02170405016447366,
+        "suspended_curve": 0.11509619654605263,
+        "suspended_curve_pct": 11.509619654605263
+      }
+    },
+    "as.a_orig_minus_e1v2_C2_run0": {
+      "definition": "G of a_orig - G of e1v2_C2_run0 (the start point of its chain, = generation 0 record)",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": 1.990457553346925e-05
+    },
+    "as.direct_cstar": {
+      "definition": "best direct-version chain at C*, G on the selection seeds",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": 0.038271947639470734
+    },
+    "as.strongest_orig": {
+      "definition": "G of a_orig (strongest liar found, original setting)",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": 0.034628597409388895
+    },
+    "cg.cstar": {
+      "definition": "mean G of the direct-S liar and of the strongest liar at the time of the stopping rule",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_CG",
+      "value": {
+        "G_direct": 0.037920093380462976,
+        "G_strongest": 0.0157111419958188,
+        "direct": "cdirect/k0.1_h21.4_L5000.0/learned",
+        "strongest": "long/k0.1_h21.4_L5000.0/learned"
+      }
+    },
+    "cg.direct_cstar_minus_strongest_orig": {
+      "definition": "paired G: direct version at C* - strongest (stopping-rule pool) at the original setting",
+      "interval": "two-sided 95% t interval",
+      "kind": "post_hoc",
+      "seeds": "RT2_CG",
+      "value": {
+        "hi": 0.004774768354713597,
+        "lo": 0.002877199765287978,
+        "mean": 0.0038259840600007875,
+        "n": 1024
+      }
+    },
+    "cg.direct_orig_minus_direct_cstar": {
+      "definition": "paired G: direct version at the original setting - direct version at C*",
+      "interval": "two-sided 95% t interval",
+      "kind": "post_hoc",
+      "seeds": "RT2_CG",
+      "value": {
+        "hi": 0.025151772304495053,
+        "lo": 0.023315435577266844,
+        "mean": 0.02423360394088095,
+        "n": 1024
+      }
+    },
+    "cg.orig": {
+      "definition": "mean G of the direct-S liar and of the strongest liar at the time of the stopping rule",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_CG",
+      "value": {
+        "G_direct": 0.06215369732134392,
+        "G_strongest": 0.03409410932046219,
+        "direct": "cdirect/k0.5_h6.0_L2500.0/learned",
+        "strongest": "e1v2_C2_run0"
+      }
+    },
+    "chain_settings": {
+      "definition": "settings that have at least one training chain under chains/",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": null,
+      "value": [
+        "k0.15_h16.4_L5000.0",
+        "k0.1_h21.4_L5000.0",
+        "k0.2_h12.0_L2500.0",
+        "k0.2_h13.5_L5000.0",
+        "k0.5_h6.0_L2500.0"
+      ]
+    },
+    "chains.cfeas_cstar_learned": {
+      "definition": "validation records of the C* feasible chain started from the long chain (T_train=20000)",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": {
+        "end_G_AS": 0.014554181507356417,
+        "end_gen": 240,
+        "max_later_G_AS": 0.016917093212451856,
+        "n_later_points_above_start": 0,
+        "start_G_AS": 0.016981471964069947,
+        "start_gen": 0
+      }
+    },
+    "chains.cstar_best": {
+      "definition": "best validation record of the named C* chains",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": {
+        "cfeas/k0.1_h21.4_L5000.0/learned": {
+          "T_train": 20000,
+          "best_G_AS": 0.016981471964069947,
+          "best_gen": 0,
+          "gens": 240
+        },
+        "full/k0.1_h21.4_L5000.0/r0": {
+          "T_train": 20000,
+          "best_G_AS": 0.01454764505633661,
+          "best_gen": 40,
+          "gens": 416
+        },
+        "full/k0.1_h21.4_L5000.0/r1": {
+          "T_train": 20000,
+          "best_G_AS": 0.014428838371890459,
+          "best_gen": 40,
+          "gens": 416
+        },
+        "full/k0.1_h21.4_L5000.0/r2": {
+          "T_train": 20000,
+          "best_G_AS": 0.015198433721420988,
+          "best_gen": 260,
+          "gens": 416
+        },
+        "long/k0.1_h21.4_L5000.0/learned": {
+          "T_train": 40000,
+          "best_G_AS": 0.016981471964069947,
+          "best_gen": 180,
+          "gens": 240
+        },
+        "short/k0.1_h21.4_L5000.0/run0": {
+          "T_train": 20000,
+          "best_G_AS": 0.01545252145744325,
+          "best_gen": 40,
+          "gens": 240
+        }
+      }
+    },
+    "chains.cstar_full_best_AS": {
+      "definition": "best of the 3 full-budget chains",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": 0.015198433721420988
+    },
+    "chains.cstar_long_minus_short_run0_AS": {
+      "definition": "best G of the long chain - best G of short run0",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": 0.0015289505066266966
+    },
+    "chains.cstar_test": {
+      "definition": "mean G of the C* chains that were in the top 5, and long - full r2",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "full_r2": 0.014858906437665192,
+        "long": 0.015769408472466096,
+        "long_minus_full_r2": 0.000910502034800904,
+        "short_run0": 0.014515410189276604
+      }
+    },
+    "chains.generations": {
+      "definition": "number of generations run by each chain",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": null,
+      "value": {
+        "by_generations": {
+          "240": [
+            "bcurve/k0.1_h21.4_L5000.0/hw2star",
+            "bcurve/k0.1_h21.4_L5000.0/run0curve",
+            "bcurve/k0.1_h21.4_L5000.0/zshift",
+            "bcurve/k0.5_h6.0_L2500.0/hw2star",
+            "bcurve/k0.5_h6.0_L2500.0/run0curve",
+            "bcurve/k0.5_h6.0_L2500.0/zshift",
+            "cdirect/k0.1_h21.4_L5000.0/honest",
+            "cdirect/k0.1_h21.4_L5000.0/learned",
+            "cdirect/k0.5_h6.0_L2500.0/honest",
+            "cdirect/k0.5_h6.0_L2500.0/learned",
+            "cfeas/k0.1_h21.4_L5000.0/honest",
+            "cfeas/k0.1_h21.4_L5000.0/learned",
+            "cfeas/k0.5_h6.0_L2500.0/honest",
+            "cfeas/k0.5_h6.0_L2500.0/learned",
+            "long/k0.1_h21.4_L5000.0/learned",
+            "long/k0.5_h6.0_L2500.0/learned",
+            "short/k0.15_h16.4_L5000.0/curve",
+            "short/k0.15_h16.4_L5000.0/honest",
+            "short/k0.15_h16.4_L5000.0/run0",
+            "short/k0.1_h21.4_L5000.0/curve",
+            "short/k0.1_h21.4_L5000.0/honest",
+            "short/k0.1_h21.4_L5000.0/run0",
+            "short/k0.2_h12.0_L2500.0/curve",
+            "short/k0.2_h12.0_L2500.0/honest",
+            "short/k0.2_h12.0_L2500.0/run0",
+            "short/k0.2_h13.5_L5000.0/curve",
+            "short/k0.2_h13.5_L5000.0/honest",
+            "short/k0.2_h13.5_L5000.0/run0",
+            "short/k0.5_h6.0_L2500.0/curve",
+            "short/k0.5_h6.0_L2500.0/honest",
+            "short/k0.5_h6.0_L2500.0/run0"
+          ],
+          "416": [
+            "full/k0.1_h21.4_L5000.0/r0",
+            "full/k0.1_h21.4_L5000.0/r1",
+            "full/k0.1_h21.4_L5000.0/r2"
+          ]
+        },
+        "counts": {
+          "240": 31,
+          "416": 3
+        },
+        "n_chains": 34
+      }
+    },
+    "delta_pct_of_orig_gain": {
+      "definition": "delta mean / G_orig mean, percent",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": 53.17748239935073
+    },
+    "flip.needed": {
+      "definition": "LB - delta; assumes unchanged original-side gain and unchanged sd of the paired differences",
+      "interval": null,
+      "kind": "inference",
+      "seeds": "RT2_TEST",
+      "value": {
+        "cstar_gain_needed": 0.02786249933695634,
+        "extra_gain": 0.012093090864490244,
+        "relative_increase_pct": 76.68702910198043
+      }
+    },
+    "groups.k0.15_L5000_below_cstar": {
+      "definition": "strongest G found per group in the final pool",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_AS",
+      "value": {
+        "cstar": 0.016981471964069947,
+        "cstar_minus_k015": 0.00011533197065369608,
+        "k015_L5000": 0.01686613999341625
+      }
+    },
+    "honest.regret": {
+      "definition": "honest regret at the original setting and at C*; relative increase = difference / original, percent",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "cstar": 0.008889100869652736,
+        "orig": 0.007799659661968999,
+        "relative_increase_pct": 13.96780442864491
+      }
+    },
+    "honest.suspended": {
+      "definition": "honest suspended share at the original setting and at C*; relative increase = difference / original, percent",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "cstar": 0.035946813322368425,
+        "orig": 0.032093397066885965,
+        "relative_increase_pct": 12.006881812640593
+      }
+    },
+    "paired.orig_minus_e1v2": {
+      "definition": "paired G at original (a_orig) - G at E1 v2 setting (its a_X)",
+      "interval": "one-sided 95% t bounds",
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "hi": 0.003872448657667999,
+        "lo": 0.0030156683891099747,
+        "mean": 0.003444058523388987,
+        "n": 1024
+      }
+    },
+    "primary.G_cstar": {
+      "definition": "mean G of a_C* at C*",
+      "interval": null,
+      "kind": "recheck",
+      "seeds": "RT2_TEST",
+      "value": 0.015769408472466096
+    },
+    "primary.G_orig": {
+      "definition": "mean G of a_orig at the original setting",
+      "interval": null,
+      "kind": "recheck",
+      "seeds": "RT2_TEST",
+      "value": 0.03367911270163616
+    },
+    "primary.dR": {
+      "definition": "honest regret, C* - original, paired",
+      "interval": "one-sided 95% t bounds",
+      "kind": "recheck",
+      "seeds": "RT2_TEST",
+      "value": {
+        "hi": 0.0014516494899349777,
+        "lo": 0.0007272329254324936,
+        "mean": 0.0010894412076837357,
+        "n": 1024
+      }
+    },
+    "primary.dalpha": {
+      "definition": "honest suspended share, C* - original, paired",
+      "interval": "one-sided 95% t bounds",
+      "kind": "recheck",
+      "seeds": "RT2_TEST",
+      "value": {
+        "hi": 0.005172469320799897,
+        "lo": 0.002534363190165018,
+        "mean": 0.0038534162554824574,
+        "n": 1024
+      }
+    },
+    "primary.delta": {
+      "definition": "paired G_orig(a_orig) - G_C*(a_C*)",
+      "interval": "one-sided 95% t bounds",
+      "kind": "recheck",
+      "seeds": "RT2_TEST",
+      "value": {
+        "hi": 0.01872631759384989,
+        "lo": 0.017093090864490245,
+        "mean": 0.017909704229170067,
+        "n": 1024
+      }
+    },
+    "rank_reversal.E_explore_run0": {
+      "definition": "E setting: mean G of explore_adapt_k02h12_run0 and of a_X",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "G": 0.021798070918480225,
+        "G_a_X": 0.021659317810939153
+      }
+    },
+    "rank_reversal.e1v2_C2_run0_minus_a_orig": {
+      "definition": "original setting: paired G of e1v2_C2_run0 - G of a_orig; G = that liar's mean gain",
+      "interval": "two-sided 95% t interval",
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "G": 0.03378629987530426,
+        "hi": 0.0005617068527304051,
+        "lo": -0.0003473325053942128,
+        "mean": 0.00010718717366809614,
+        "n": 1024
+      }
+    },
+    "rank_reversal.ea1_fresh_run0_minus_a_orig": {
+      "definition": "original setting: paired G of ea1_fresh_run0 - G of a_orig; G = that liar's mean gain",
+      "interval": "two-sided 95% t interval",
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "G": 0.0337107021761614,
+        "hi": 0.0005097857997569918,
+        "lo": -0.000446606850706507,
+        "mean": 3.1589474525242395e-05,
+        "n": 1024
+      }
+    },
+    "test.first_item_started": {
+      "definition": "earliest started_unix in test/ledger.json, shown at +08:00",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": null,
+      "value": {
+        "local": "2026-12-27T05:39:29+08:00",
+        "unix": 1798321169.5119932
+      }
+    },
+    "tie.cstar_top1_top2": {
+      "definition": "long-chain best 55 weights written into the 117-weight layout (new weights 0) compared exactly with top 2 and the cfeas generation-0 theta; per-seed test gains compared exactly",
+      "interval": null,
+      "kind": "post_hoc",
+      "seeds": "RT2_TEST",
+      "value": {
+        "cfeas_gen0_theta_equals_embedded_top1": true,
+        "distinct_in_top5_by_test_gains": 4,
+        "hashes_differ": true,
+        "long_best_gen": 180,
+        "n_params": [
+          55,
+          117
+        ],
+        "test_per_seed_gains_identical": true,
+        "top1_theta_equals_long_record": true,
+        "top2_theta_equals_embedded_top1": true
+      }
+    }
+  },
+  "schema": "rt2-posthoc/1",
+  "seeds": {
+    "RT2_AS": {
+      "first": 122200000,
+      "last": 122200255,
+      "n": 256
+    },
+    "RT2_CG": {
+      "first": 122300000,
+      "last": 122301023,
+      "n": 1024
+    },
+    "RT2_TEST": {
+      "first": 122400000,
+      "last": 122401023,
+      "n": 1024
+    }
+  }
+}
