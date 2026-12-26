@@ -1,0 +1,14 @@
+{
+  "k0.5_h6.0_L2500.0": {
+    "status": "completed",
+    "contract_sha256": "09281c1f24270ea47f299369268c5ae4732fbfb2da9bc761328450f59cee25cd",
+    "started_unix": 1798286114.289039,
+    "raw_sha256": "685cf457df96ba2265d3e0540b80c2feaa8421baeb093403ba11515edf02e581"
+  },
+  "k0.1_h21.4_L5000.0": {
+    "status": "completed",
+    "contract_sha256": "e25ac3c64451a6641ac129089956b967daca1cd7d8f9fa6dbb0f9471fe7afc01",
+    "started_unix": 1798286325.5987177,
+    "raw_sha256": "7923240e96df0c57fc6ffd6e06d63f7a0d550cd13182276d4960e192f5dae80f"
+  }
+}
