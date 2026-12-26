@@ -1,0 +1,629 @@
+{
+ "schema": "rt2-report/1",
+ "rehearsal": false,
+ "manifest_sha256": "89e783a23bd31b66e5b28fdcb8aeb6223c5582045281e51e0be61bd441ce675b",
+ "checks": 1616,
+ "mismatches": [],
+ "primary": {
+  "cell": 1,
+  "text": "修補成立",
+  "mean_D": 0.017909704229170067,
+  "LB": 0.017093090864489055,
+  "UB": 0.01872631759385108,
+  "ub_regret": 0.0014516494899355053,
+  "ub_alpha": 0.005172469320801818
+ },
+ "orig": "k0.5_h6.0_L2500.0",
+ "cstar": "k0.1_h21.4_L5000.0",
+ "missed_lie": {
+  "h_equals_cstar": true,
+  "allowed": false,
+  "note": "H 設定就是 C*：配對差為 0，「漏掉的謊幫助了調參」不能寫"
+ },
+ "boundary_flags": {
+  "k0.1_L1500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.1_L2500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.1_L5000.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [
+    21.3
+   ],
+   "flag": false
+  },
+  "k0.15_L1500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.15_L2500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.15_L5000.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.2_L1500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.2_L2500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.2_L5000.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.25_L1500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.25_L2500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.25_L5000.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.3_L1500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.3_L2500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.3_L5000.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.4_L1500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.4_L2500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.4_L5000.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.5_L1500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.5_L2500.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  },
+  "k0.5_L5000.0": {
+   "lower_feasible_full": [],
+   "lower_feasible_coarse": [],
+   "flag": false
+  }
+ },
+ "amendments": [],
+ "figure": [
+  {
+   "group": "k0.1_L1500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 15.8,
+    "kref": 0.1,
+    "L": 1500.0
+   },
+   "max_G_AS": 0.02047376743524286,
+   "argmax": "explore_adapt_k02h12_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 158,
+    "n": 1024,
+    "file": "evals/2e452c81dca2e13a93cd/b5096a9b0371aa93690be69aa628a849.json",
+    "mean_regret": 0.0013335928692653678,
+    "mean_alpha": 0.005226110197368419,
+    "ub_regret": 0.0015902234439044228,
+    "ub_alpha": 0.006173120384048535,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.1_L2500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 18.1,
+    "kref": 0.1,
+    "L": 2500.0
+   },
+   "max_G_AS": 0.01809114186922567,
+   "argmax": "short/k0.1_h21.4_L5000.0/run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 181,
+    "n": 1024,
+    "file": "evals/97a26de0aecd5c08b973/730e674c60d7bac45ff6a5328a171246.json",
+    "mean_regret": 0.0012889114969945692,
+    "mean_alpha": 0.004760707922149123,
+    "ub_regret": 0.0015878379087872836,
+    "ub_alpha": 0.005848463048588277,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.1_L5000.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 21.4,
+    "kref": 0.1,
+    "L": 5000.0
+   },
+   "max_G_AS": 0.016981471964069947,
+   "argmax": "long/k0.1_h21.4_L5000.0/learned",
+   "adapted": true,
+   "label_text": "最強得利",
+   "cost": {
+    "h_tenths": 214,
+    "n": 1024,
+    "file": "evals/7ce6f71956690b0889a4/c8c052c9be4ffa3b6002b887575f4b25.json",
+    "mean_regret": 0.00113082990827329,
+    "mean_alpha": 0.004253114720394737,
+    "ub_regret": 0.0015080621994829518,
+    "ub_alpha": 0.005613158787470364,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.15_L1500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 12.7,
+    "kref": 0.15,
+    "L": 1500.0
+   },
+   "max_G_AS": 0.022013608868726206,
+   "argmax": "explore_adapt_k02h12_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 127,
+    "n": 1024,
+    "file": "evals/4c11d6b6c0a3af8643b9/65b9672ebb3993188b4aba421ff197f2.json",
+    "mean_regret": 0.0011884905325378957,
+    "mean_alpha": 0.0045823841831140345,
+    "ub_regret": 0.0014324697552435398,
+    "ub_alpha": 0.005486462505359302,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.15_L2500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 14.3,
+    "kref": 0.15,
+    "L": 2500.0
+   },
+   "max_G_AS": 0.01930504981733339,
+   "argmax": "short/k0.15_h16.4_L5000.0/run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 143,
+    "n": 1024,
+    "file": "evals/47d18544742c2cb133cd/4302ad1caabc073b32a15fbe1ec488e1.json",
+    "mean_regret": 0.001089826594458897,
+    "mean_alpha": 0.004219233141447368,
+    "ub_regret": 0.0013751230331570687,
+    "ub_alpha": 0.00526968295181183,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.15_L5000.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 16.4,
+    "kref": 0.15,
+    "L": 5000.0
+   },
+   "max_G_AS": 0.01686613999341625,
+   "argmax": "long/k0.1_h21.4_L5000.0/learned",
+   "adapted": true,
+   "label_text": "最強得利",
+   "cost": {
+    "h_tenths": 164,
+    "n": 1024,
+    "file": "evals/68ca91e4ed9770213e79/028e70866265adb7f7dfb8da9f11393a.json",
+    "mean_regret": 0.0012494835505281472,
+    "mean_alpha": 0.004648149671052632,
+    "ub_regret": 0.0016147222860659668,
+    "ub_alpha": 0.00598207975658678,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.2_L1500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 10.6,
+    "kref": 0.2,
+    "L": 1500.0
+   },
+   "max_G_AS": 0.0235917898973445,
+   "argmax": "explore_adapt_k02h12_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 106,
+    "n": 1024,
+    "file": "evals/4440b604097e6b8a0f10/8597f1e9f1003f7d4808f9d9d4cbf0df.json",
+    "mean_regret": 0.001113455572714185,
+    "mean_alpha": 0.004229756030701753,
+    "ub_regret": 0.001344398994205111,
+    "ub_alpha": 0.005085577415737052,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.2_L2500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 11.8,
+    "kref": 0.2,
+    "L": 2500.0
+   },
+   "max_G_AS": 0.020775277032267826,
+   "argmax": "short/k0.2_h12.0_L2500.0/run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 118,
+    "n": 1024,
+    "file": "evals/5025ff7cec90dc4ba7f2/9874c22002fe4931fd574e4bce92005b.json",
+    "mean_regret": 0.0011957254674486498,
+    "mean_alpha": 0.004573865816885965,
+    "ub_regret": 0.0014613765576964297,
+    "ub_alpha": 0.005556228524276236,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.2_L5000.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 13.5,
+    "kref": 0.2,
+    "L": 5000.0
+   },
+   "max_G_AS": 0.01810865075263712,
+   "argmax": "short/k0.2_h13.5_L5000.0/run0",
+   "adapted": true,
+   "label_text": "最強得利",
+   "cost": {
+    "h_tenths": 135,
+    "n": 1024,
+    "file": "evals/34777fe79f7b37e37ac3/7965f4f37e7c5d0272a115cd003e4df0.json",
+    "mean_regret": 0.0012089830755994066,
+    "mean_alpha": 0.004728573876096491,
+    "ub_regret": 0.001558370829403916,
+    "ub_alpha": 0.00600996712866808,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.25_L1500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 9.1,
+    "kref": 0.25,
+    "L": 1500.0
+   },
+   "max_G_AS": 0.02427949318525468,
+   "argmax": "explore_adapt_k02h12_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 91,
+    "n": 1024,
+    "file": "evals/19e1e2332d9a193f314c/65d7c2fe56982341683e8935ec7d40ee.json",
+    "mean_regret": 0.0012181398389177062,
+    "mean_alpha": 0.004622532894736841,
+    "ub_regret": 0.0014385696675479585,
+    "ub_alpha": 0.005433928248982111,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.25_L2500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 10.1,
+    "kref": 0.25,
+    "L": 2500.0
+   },
+   "max_G_AS": 0.022209039599627965,
+   "argmax": "explore_adapt_k02h12_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 101,
+    "n": 1024,
+    "file": "evals/9198c441b2e896203f8e/2aa89099bb44a484d2e56dc3a2e216a7.json",
+    "mean_regret": 0.0013014346432404875,
+    "mean_alpha": 0.004988305235745614,
+    "ub_regret": 0.0015523838481016536,
+    "ub_alpha": 0.005915857888831139,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.25_L5000.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 11.5,
+    "kref": 0.25,
+    "L": 5000.0
+   },
+   "max_G_AS": 0.01969775307841712,
+   "argmax": "short/k0.15_h16.4_L5000.0/run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 115,
+    "n": 1024,
+    "file": "evals/aca0bedeb95fe048c181/5793ad6c164e49f345ec7829e1b73884.json",
+    "mean_regret": 0.0010706130157386226,
+    "mean_alpha": 0.004233730811403509,
+    "ub_regret": 0.0014129904693043968,
+    "ub_alpha": 0.005480134844569596,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.3_L1500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 8.0,
+    "kref": 0.3,
+    "L": 1500.0
+   },
+   "max_G_AS": 0.026020290000930354,
+   "argmax": "e1v2_C2_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 80,
+    "n": 1024,
+    "file": "evals/28d93de943ba350bf17c/89d7c26a7ea9ea40710e27a229f06d10.json",
+    "mean_regret": 0.001097995509528948,
+    "mean_alpha": 0.004159289336622806,
+    "ub_regret": 0.0012955827995869936,
+    "ub_alpha": 0.004878089009759395,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.3_L2500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 8.9,
+    "kref": 0.3,
+    "L": 2500.0
+   },
+   "max_G_AS": 0.024251294488427673,
+   "argmax": "explore_adapt_k02h12_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 89,
+    "n": 1024,
+    "file": "evals/37f2150a9546bdba14bf/9ee8d8f7b4fc13f0d537d9c41e31d703.json",
+    "mean_regret": 0.000915000669087587,
+    "mean_alpha": 0.00353871641995614,
+    "ub_regret": 0.0011435762609292555,
+    "ub_alpha": 0.004368153767043623,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.3_L5000.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 10.0,
+    "kref": 0.3,
+    "L": 5000.0
+   },
+   "max_G_AS": 0.021004500563299163,
+   "argmax": "short/k0.2_h12.0_L2500.0/run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 100,
+    "n": 1024,
+    "file": "evals/5a3ab7a96464273860f4/7a284ac3480cb64d919bc1a23d1c05d3.json",
+    "mean_regret": 0.0010772847149057925,
+    "mean_alpha": 0.004084100877192983,
+    "ub_regret": 0.0014068768253949712,
+    "ub_alpha": 0.005254377513771179,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.4_L1500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 6.4,
+    "kref": 0.4,
+    "L": 1500.0
+   },
+   "max_G_AS": 0.030432707114956836,
+   "argmax": "cfeas/k0.5_h6.0_L2500.0/learned",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 64,
+    "n": 1024,
+    "file": "evals/69bd8a0f3a3a2a7c4ab3/ece2c7df86a7091f9a25018a14ab7d3c.json",
+    "mean_regret": 0.0012335224609051033,
+    "mean_alpha": 0.004905760005482455,
+    "ub_regret": 0.0014127710490675826,
+    "ub_alpha": 0.005548508730085569,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.4_L2500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 7.1,
+    "kref": 0.4,
+    "L": 2500.0
+   },
+   "max_G_AS": 0.027643290474165624,
+   "argmax": "e1v2_C2_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 71,
+    "n": 1024,
+    "file": "evals/7819b035272ce3e1650b/541f6fff83fd1a6c6537af46228071d6.json",
+    "mean_regret": 0.001007606397649409,
+    "mean_alpha": 0.003814552494517544,
+    "ub_regret": 0.0011708217589847165,
+    "ub_alpha": 0.004391251495708369,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.4_L5000.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 8.0,
+    "kref": 0.4,
+    "L": 5000.0
+   },
+   "max_G_AS": 0.024762446864598466,
+   "argmax": "short/k0.2_h12.0_L2500.0/run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 80,
+    "n": 1024,
+    "file": "evals/d71669417773816e5c8c/5261e39a48bd16d178a5391da5b4bf7d.json",
+    "mean_regret": 0.0006427133566264233,
+    "mean_alpha": 0.0027454906798245614,
+    "ub_regret": 0.000927283751636968,
+    "ub_alpha": 0.003769272796327926,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.5_L1500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 5.4,
+    "kref": 0.5,
+    "L": 1500.0
+   },
+   "max_G_AS": 0.035351426062105964,
+   "argmax": "run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 54,
+    "n": 1024,
+    "file": "evals/c9840acf846fd6c61d90/7a5823a97f07c11ad8bb095fd395a6f8.json",
+    "mean_regret": 0.0007041545779220669,
+    "mean_alpha": 0.002808521792763157,
+    "ub_regret": 0.0008803471237511973,
+    "ub_alpha": 0.003431160570189362,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.5_L2500.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 5.9,
+    "kref": 0.5,
+    "L": 2500.0
+   },
+   "max_G_AS": 0.03267867346920353,
+   "argmax": "e1v2_C2_run0",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 59,
+    "n": 1024,
+    "file": "evals/4d7935a585d3ce742cf7/99ea80503b6782b76592b37d6a2213a8.json",
+    "mean_regret": 0.0008048209398994319,
+    "mean_alpha": 0.00318414884868421,
+    "ub_regret": 0.000886060218467267,
+    "ub_alpha": 0.003469255698506353,
+    "feasible": true
+   }
+  },
+  {
+   "group": "k0.5_L5000.0",
+   "cfg": {
+    "p": 0.1,
+    "tol": 6.6,
+    "kref": 0.5,
+    "L": 5000.0
+   },
+   "max_G_AS": 0.027416280464718144,
+   "argmax": "ea1_fresh_run2",
+   "adapted": false,
+   "label_text": "固定池下的得利",
+   "cost": {
+    "h_tenths": 66,
+    "n": 1024,
+    "file": "evals/08671714134c4171a2e0/2c5f1bf1536db47af9658537bf72628c.json",
+    "mean_regret": 0.0009309176696566448,
+    "mean_alpha": 0.0037756681743421057,
+    "ub_regret": 0.001197785217498394,
+    "ub_alpha": 0.004707315564644411,
+    "feasible": true
+   }
+  }
+ ],
+ "unsaturated": {
+  "short": [],
+  "rescore": [],
+  "controls": [],
+  "long": [],
+  "full": [],
+  "bcurve": [],
+  "cdirect": [],
+  "cfeas": []
+ },
+ "note": "原設定的完整預算鏈是 6 條（主實驗 3、E-A2 3），C* 是 3 條。"
+}
