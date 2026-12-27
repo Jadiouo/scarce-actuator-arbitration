@@ -62,7 +62,7 @@ Every stage, with numbers, corrections and withdrawn claims: **[detailed results
 
 ```bash
 pip install -r requirements.txt -r requirements-gpu.txt   # the second file is PyTorch
-make test-cpu                      # tests that do not need a CUDA GPU (make test runs all)
+make test-cpu                      # tests that need no CUDA GPU, about 15 minutes; the Makefile lists 4 known exceptions
 python3 scripts/make_story_fig.py  # redraw the figure above from saved results
 make quick                         # small CPU run of the stage 1 simulator
 cd docs && python3 -m http.server 8000   # project page and demos on localhost:8000
