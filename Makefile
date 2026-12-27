@@ -4,6 +4,11 @@ PY ?= python3
 test:
 	PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 $(PY) -m pytest -q
 
+# Tests that need no CUDA GPU (PyTorch itself is still required).
+.PHONY: test-cpu
+test-cpu:
+	PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 $(PY) -m pytest -q -m "not gpu"
+
 quick:
 	$(PY) -m arbitration.experiments --quick
 

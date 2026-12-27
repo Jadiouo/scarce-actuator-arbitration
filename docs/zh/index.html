@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>稀缺致動器仲裁：研究作品集</title>
-<meta name="description" content="當稀缺的共用資源可以免費宣稱需求時，稽核能抓到謊言嗎？一個四段式研究，包含負面結果。">
+<title>說謊不用成本時，稽核抓得到嗎？</title>
+<meta name="description" content="我先用一份事先設計的說謊清單測試一種稽核，再訓練一個小型神經網路來騙它。清單漏掉了說謊者能賺到的一大塊。">
 <link rel="alternate" hreflang="en" href="../">
 <style>
 :root{--bg:#f6f7f9;--panel:#fff;--fg:#1b2330;--muted:#556071;--line:#d9dee6;--accent:#1f5fbf;--accent-fg:#fff;--warn:#9a4b00;--warnbg:#fff4e5;--ok:#17603a}
@@ -53,58 +53,92 @@ details.nope summary::marker{color:var(--warn)}
 details.nope[open] summary{margin-bottom:.6em}
 .howto{border-color:var(--accent)}
 .howto li{margin-bottom:.35em}
+.scale{color:var(--muted);font-size:.95rem}
+ol.steps{padding-left:0;list-style:none;counter-reset:s}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 0 46px;margin:0 0 1.3em}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-fg);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.95rem}
+ol.steps strong:first-child{display:block;font-size:1.06rem}
+details.stage{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px 18px;margin:14px 0}
+details.stage>summary{cursor:pointer;font-weight:600;padding:10px 0}
+details.stage>summary span{font-weight:400;color:var(--muted)}
+details.stage h3{display:none}
+details.stage .card,details.stage .nope{background:var(--bg)}
 </style>
 </head>
 <body>
 <main>
-<div class="top"><span>研究作品集，2026 年 10 月</span><a href="../" hreflang="en" lang="en">English</a></div>
+<div class="top"><span>研究作品集，2026 年 12 月</span><a href="../" hreflang="en" lang="en">English</a></div>
 
-<h1>稀缺資源可以免費宣稱時，稽核抓得到謊言嗎？</h1>
-<p class="lead">一個共用的服務者，幾個可以免費自報緊急度的代理人，其中有些會誇大。我研究的是：精確資訊值多少、稽核什麼時候有用，以及<em>學習型</em>的說謊者能不能勝過手寫的說謊策略。結論先講：精確資訊只值一點（約 0.02，量尺是 0 到 1 的機器人平均健康度），遠小於相信免費回報的代價；抵達時與派遣時的稽核都會被手寫說謊者擊敗，而隨機突擊稽核（raids，連得標者也可能被抽查的突擊檢查）在我試過的 45 種策略下撐住了；學習型說謊者在一個固定機制裡找到了可量測的額外好處；而我想針對它修補稽核的嘗試，<strong>效果不夠</strong>。</p>
-<p class="byline">Hao-Ting (Lex) Ho，2026。這是抽象模擬研究；論文都是工作草稿，未經同儕審查。</p>
+<h1>說謊不用成本時，稽核抓得到嗎？</h1>
+<p class="lead">幾個參與者共用一個稀缺資源，各自回報自己有多急。誇大不用付出代價，所以系統會抽查，把看起來灌水的人停權一陣子。我先用一份事先設計好的說謊清單測試這種稽核，再訓練一個小型神經網路來騙它。結果是：清單漏掉了說謊者能賺到的一大塊，而且在我把稽核調得更好之後，漏掉的比例更大。</p>
+<p class="byline">Hao-Ting (Lex) Ho，2026。這是模擬研究；文件都是草稿，未經同儕審查。</p>
 <div class="links">
-<a class="primary" href="../demo/">Demo 1：派遣與資訊</a>
-<a class="primary" href="../demo2/">Demo 2：稽核時機</a>
-<a href="../paper/paper.pdf">論文 1（草稿，未經同儕審查）</a>
-<a href="../direction1-paper/paper.pdf">論文 2：稽核時機（草稿，未經同儕審查）</a>
-<a href="https://github.com/Jadiouo/scarce-actuator-arbitration">GitHub repo</a>
+<a class="primary" href="../direction2-paper/paper.pdf">技術報告（英文 PDF）</a>
+<a href="../demo/">Demo 1：派遣</a>
+<a href="../demo2/">Demo 2：稽核時機</a>
+<a href="https://github.com/Jadiouo/scarce-actuator-arbitration">程式與資料</a>
 </div>
+<figure>
+<a href="../figures/portfolio/lies-missed-zh.png"><img src="../figures/portfolio/lies-missed-zh.png" alt="左圖：四類謊在原本和調過的稽核下每輪的得利。36 種清單上的謊裡最好的，在原本稽核下是找到的最強說謊者的 66%，調過之後只剩 21%。右圖：畫出來的兩條簡單曲線在不急時多報，在急迫度接近 1 時少報。" width="1560" height="637"></a>
+<figcaption>模擬結果，1,024 個隨機種子，95% 區間。「簡單曲線」是只看當下急迫度來決定加多少的固定規則，形狀取自訓練出來的說謊者。如果找到更強的說謊者，每個百分比都會下降。數值和下面第 4 點略有不同，因為用的是不同種子。由 <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/scripts/make_story_fig.py"><code>scripts/make_story_fig.py</code></a> 從<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2_lr1/result.json">已存的結果</a>畫出。</figcaption>
+</figure>
 
-<div class="card">
-<h4>兩分鐘看懂</h4>
+<h2 id="problem">問題是什麼</h2>
+<p>想像幾台機器人共用一個充電站。每一輪，每台都回報自己有多急（0 到 1），報最高的那台拿到使用權。把數字報大一點不用任何成本。</p>
+<p>系統可以查得標的那台有沒有說實話，但只能晚一點查，那時它的急迫度已經變了。所以連誠實的回報也不會剛好對上，單單一次對不上不能證明什麼。這裡研究的稽核因此替每台機器人記一個<strong>可疑分數</strong>：查到的回報看起來灌水，分數就上升；看起來保守，分數就下降。分數超過門檻，就停權一段時間。</p>
+<p>要怎麼知道這種稽核有效？常見做法是寫下幾種謊，看它們划不划算。但這只能說明你想得到的那些謊。</p>
+<h2 id="findings">做了什麼、發現什麼</h2>
+<p>三個參與者競爭 100,000 輪，其中一個可能說謊，得標之後大約每十次抽查一次。「得利」是說謊者每輪比誠實時多拿多少。對照一下：它誠實時每輪大約拿 0.19，所以下面最強的說謊者一開始大約多拿 18%，稽核改善後大約多拿 8%。</p>
+<ol class="steps">
+<li><strong>訓練出來的說謊者贏過清單。</strong> 清單有 36 種事先設計好的謊。訓練出來的說謊者是一個很小的網路（55 個參數），只看得到自己的資訊，看不到稽核的分數。它每輪比清單裡最好的多賺 0.0108（95% 區間 0.0074 到 0.0142，用 64 個沒用過的隨機種子）。</li>
+<li><strong>這個差距大半是因為清單太弱。</strong> 其中一部分是程式設定寫錯：36 種裡有 4 種本來該在可疑分數高時收手，卻從來沒有收手。我修好它，加入形狀像訓練結果的曲線，再搜尋一遍。訓練出來的仍然領先，但只多 0.00345（0.00295 到 0.00396），小於我事先寫下、認為實際上算得上有差的 0.005。</li>
+<li><strong>第一次改善稽核，效果不夠。</strong> 我在較窄的範圍裡重新調整三個參數（可疑分數消退多快、門檻、停權多久），說謊者的得利只降 0.0042。我事先承諾至少要降 0.005，所以照實報告為效果不足。</li>
+<li><strong>範圍放寬後好很多，但沒有讓說謊消失。</strong> 這次的判定標準是在測試之前定好的，但當時探索結果已經顯示它可能有效。我能找到的最強說謊者，每輪得利從 0.0337 降到 0.0158；誠實的人付出一點代價，仍在事先訂的上限內。</li>
+<li><strong>稽核調好之後，原本的清單更看不出問題。</strong> 在調過的稽核下，36 種謊裡最好的只賺到最強說謊者的 21%，原本是 66%。如果只用這份清單測試，會以為剩下的得利是 0.0033，實際上至少有 0.0157。這些比例描述的是我手上的說謊者，我沒有檢定「變化」本身。在原本的稽核下，第 2 點那份修好的清單接近得多，但我沒有在調過的稽核下重新搜尋它。</li>
+</ol>
+<h3>清單缺了什麼</h3>
+<p>缺兩樣。清單裡沒有一種謊是「不急時固定多加一點、越急加得越少」，也沒有一種會<em>少報</em>。在原本的稽核下，前者影響最大；在調過的稽核下，後者影響最大。</p>
+<p>少報聽起來不像作弊。但急迫度接近最高時，機器人本來就很可能拿到，報低一點損失不大，看起來卻能壓低可疑分數，留下之後誇大的空間。我另外訓練了一個只看當下急迫度、能找到最好的謊（不是上圖畫的那兩條）。把它在接近最高時的少報拿掉，它在調過的稽核下的得利就從 0.0141 掉到大約零。這個原因是我從這個結果和一個粗略計算推論的，沒有證明。</p>
+<h2 id="limits">這不能說明什麼</h2>
 <ul>
-<li><strong>第一部分。</strong>在 8 台機器人的模型裡，總是先服務最緊急的那台（即使用真實緊急度），在每一種測過的負載下都輸給單純輪流，因為它忽略了路程。相信免費回報的代價，遠大於精確知識的價值。</li>
-<li><strong>方向一。</strong>在服務者抵達時才稽核，擋不住說謊。在派遣時稽核成本低，但只對看不到別人出價的說謊者穩健。原本計畫的通用理論被否證，已放棄。</li>
-<li><strong>方向二。</strong>一個小型神經網路學會說謊，在固定的稽核機制下勝過最好的手寫說謊策略；另一組獨立、全新的 64 個種子（門檻在第一次測試之後、holdout 執行之前訂定）再次看到這個優勢。</li>
-<li><strong>E1。</strong>針對這個攻擊者重新調整稽核，只讓它的收益降低 0.0042，沒達到我事先承諾的 0.005。結論：效果不足。</li>
+<li><strong>這是我自己搭的一個模擬環境。</strong> 只有一種稽核、三個參與者、一種急迫度變化的速度。換個環境，百分比就會變；我也沒有一般性的證明。</li>
+<li><strong>大方向的道理不是新的。</strong> 資安和機器學習早就說過，防守要用會針對它調整的攻擊者來測。這裡多做的，是在一個案例裡仔細量出差多少，並說明固定清單缺了什麼。</li>
+<li><strong>「最強」是指我找到的最強。</strong> 可能有更厲害的說謊者，尤其是在調過的稽核下，訓練可能不夠久。</li>
+<li><strong>說謊者知道的很少，也沒有人對它做出反應。</strong> 它看不到自己的可疑分數，也看不到別人的回報；直接給它其中一樣，就賺得多很多。另外兩個參與者永遠誠實，也不會調整做法。</li>
+<li><strong>這不代表真實的機器人會說謊。</strong> 這裡的「說謊」是任何對回報者有利的偏差，包括沒校準好的估計器。</li>
 </ul>
-</div>
+<p>因為前兩點，我決定停在這裡。</p>
 
+<h2 id="why">為什麼對這個題目有興趣</h2>
+
+<p>我是從做多機器人探索系統時走到這個題目的：一支隊伍共用一個致動器，同一時間只能服務一台機器人。每台機器人回報自己私有、無法驗證的緊急度，而且求助不用付代價。大家都寫「先服務最緊急的」，但緊急度可以免費宣稱，我沒辦法為這條規則辯護。所以我先建了一個小型的抽象模擬來檢查它。第一個意外是：在 8 台機器人的模型裡，總是先服務最緊急的那台——即使用的是真實的緊急度——在每一種測過的負載下都輸給單純的輪流，因為它忽略了服務者要走多遠。這讓我接著問：回報帶有策略時會怎樣、事後稽核何時有用、學習型的說謊者能不能勝過手寫策略。在這之前我大約三年都在做系統，沒有做過理論；這個專案是我學著把這類問題問清楚、驗證清楚的過程。這個 repo 就是從這些問題長出來的抽象研究，並不主張真實機隊會這樣行為。</p>
+<p>機器為什麼會虛報？這裡的「說謊」指的是對回報者有利的系統性偏差。來源可能是不同業主的機器人共用充電站或電梯、學習型的回報策略自己發現誇大有好處，或是估計器本身有偏差，在派遣者看來和說謊一模一樣。</p>
+
+
+
+<h2 id="journey">這個專案怎麼走到這裡</h2>
+<p>每個階段帶出下一個問題。點開可以看做法、數字和限制。</p>
+
+<p class="scale">舊文件用的是別的名稱：第一部分＝階段 1，方向一＝階段 2，方向二＝階段 3（HW2 是其中的重比），E1＝階段 4，RT2 與 LR1＝階段 5。「手寫」指事先設計的清單。</p>
+
+<details class="stage"><summary>下面會用到的名詞與符號</summary>
 <div class="card howto">
-<h4>讀法與符號</h4>
 <ul>
 <li><strong>隊伍健康度</strong>：機器人的平均健康度，0（死亡）到 1（完全健康）。<strong>輪流（round-robin）</strong>：單純按順序輪流服務。</li>
 <li><strong>r</strong>：第一部分指負載（機器人衰退的快慢）；方向一、二指宣稱與稽核之間真實狀態漂移得多慢（越接近 1 漂移越慢）。</li>
-<li><strong>G</strong>：說謊者相對於誠實時的平均收益。<strong>D</strong>：學習型說謊者的 G 減去最佳手寫說謊者的 G。</li>
+<li><strong>G</strong>：說謊者相對於誠實時的平均收益。<strong>D</strong>：學習型說謊者的 G 減去選定手寫說謊者的 G（主測試與 holdout 取自原清單，HW2 取自改良清單）。</li>
 <li><strong>後悔值（regret）</strong>：誠實代理人每輪平均吃的虧。<strong>不合格比例（ineligible share）</strong>：代理人被標記後遭停權的輪數比例。</li>
 <li><strong>M3C</strong>：方向一、二使用的固定稽核機制。它在派遣時檢查宣稱、跨多輪累積證據、對可疑者暫時停權，之後再寬恕。E1 重新調整的就是它的三個可調參數。</li>
 <li><strong>holdout</strong>：用全新隨機種子做的獨立複測。<strong>95% 與 90% 區間</strong>：95% 雙側區間是一般的信賴區間；90% 雙側區間由兩個單側 95% 界組成。每次我都標明是哪一種。</li>
 </ul>
 </div>
+</details>
 
-<h2 id="why">為什麼對這個題目有興趣</h2>
-<!-- src: .scratch/portfolio/motivation.md（中文段落，使用者 2026-10-19 已確認） -->
-<p>我是從做多機器人探索系統時走到這個題目的：一支隊伍共用一個致動器，同一時間只能服務一台機器人。每台機器人回報自己私有、無法驗證的緊急度，而且求助不用付代價。大家都寫「先服務最緊急的」，但緊急度可以免費宣稱，我沒辦法為這條規則辯護。所以我先建了一個小型的抽象模擬來檢查它。第一個意外是：在 8 台機器人的模型裡，總是先服務最緊急的那台——即使用的是真實的緊急度——在每一種測過的負載下都輸給單純的輪流，因為它忽略了服務者要走多遠。這讓我接著問：回報帶有策略時會怎樣、事後稽核何時有用、學習型的說謊者能不能勝過手寫策略。在這之前我大約三年都在做系統，沒有做過理論；這個專案是我學著把這類問題問清楚、驗證清楚的過程。這個 repo 就是從這些問題長出來的抽象研究，並不主張真實機隊會這樣行為。</p>
-<p>機器為什麼會虛報？這裡的「說謊」指的是對回報者有利的系統性偏差。來源可能是不同業主的機器人共用充電站或電梯、學習型的回報策略自己發現誇大有好處，或是估計器本身有偏差，在派遣者看來和說謊一模一樣。 <!-- src: facts.md 第1節；README.md:89 --></p>
-
-<h2 id="journey">研究歷程</h2>
-<p>共四段，每段都寫出什麼站得住、什麼沒有。每個區間都標明種子數與信賴水準（95% 或 90%）。所有結果都來自簡化模型的模擬。</p>
-
-<h3 id="part1">第一部分：派遣與資訊的價值 <span class="status">定稿</span></h3>
+<details class="stage" id="part1"><summary>階段 1：先服務最急的機器人最好嗎？ <span>如果只看急迫度、不管路程，就不是。相信免費回報的損失，遠大於完美資訊的價值。</span></summary>
 <div class="qa">
 <b>問題</b><div>一個流動的服務者要修復幾台逐漸衰退的機器人（健康度會衰退，部分來自隱藏的衝擊）。機器人免費回報緊急度，每次移動都要花時間。精確知識值多少？相信免費回報的代價又是多少？</div>
-<b>做了什麼</b><div>小規模隊伍用精確動態規劃當基準，搭配 GPU 模擬器；回報行為建成一個賽局，在有限的誇大策略族裡用近似最佳回應求解，再加上各種稽核機制。</div>
-<b>發現</b><div>真實健康度的精確知識價值很小；相信免費回報代價很高；抵達時稽核會被繞過，派遣時稽核的損失較小，但不是零，且「小多少」有但書（見限制）。我第一版說「資訊沒有價值」，主要是因為忽略了路程。</div>
+<b>做了什麼</b><div>小規模隊伍用精確動態規劃當基準，搭配 GPU 模擬器；回報行為建成一個賽局，讓機器人一次一台在有限的誇大策略族裡換策略、反覆搜尋（不主張找到均衡），再加上各種稽核機制。</div>
+<b>發現</b><div>真實健康度的精確知識價值很小；相信免費回報代價很高；抵達稽核會被繞過，派遣稽核的損失較小，但不是零，且「小多少」有但書（見限制）。這不代表聽回報划算：不加懲罰時，派遣稽核在主搜尋中只在兩個高衝擊格顯著勝過忽略回報，而且那兩格的搜尋策略集有裁剪。我第一版說「資訊沒有價值」，部分是因為忽略了路程，但不是全部。</div>
 </div>
 <figure>
 <img src="../figures/portfolio/fig7_v2_load_sweep.png" alt="左：8 台機器人下 15 種派遣策略的隊伍平均健康度隨負載變化，負載越高越低。右：各策略相對於盲目輪流的配對差與 95% 區間；只看真實緊急度的短視優先策略在每個負載都低於零，會考慮距離的策略則接近或高於零。" width="1200" height="488" loading="lazy">
@@ -113,76 +147,84 @@ details.nope[open] summary{margin-bottom:.6em}
 <div class="card">
 <h4>關鍵數字（32 個種子，95% t 區間）</h4>
 <ul>
-<li>精確資訊的價值，3 台機器人、衝擊比例 0.5：<strong>0.019 [0.017, 0.021]</strong>（隊伍健康度）<!-- src: facts.md 第2節第3項；claims.md:18 (VoI_step 0.0188 [0.0170,0.0206], r=.004) --></li>
-<li>相信回報（fused index，直接依自述派遣的派遣者）的損失：3 台 <strong>0.247 [0.223, 0.272]</strong>；8 台 <strong>0.40 [0.36, 0.44]</strong> <!-- src: facts.md 第2節；README.md:24 --></li>
-<li>抵達時稽核（服務者到了才檢查）的損失 0.024 [0.010, 0.038]（3 台）；派遣時稽核 0.0027 [0.0001, 0.0052]，約為前者的 1/9（偏樂觀：最佳回應搜尋未收斂，收斂率 3 台 0.25、8 台 0.00，10 格中 5 格區間含 0） <!-- src: facts.md 第2節第3項 (C5,C6)；number_audit.md:40 --></li>
-<li>8 台機器人時，緊急度優先的派遣在所有測試負載下都輸給輪流 <!-- src: claims.md:10-12 --></li>
+<li>精確資訊的價值，3 台機器人、衝擊比例 0.5、負載 r = 0.004：<strong>0.019 [0.017, 0.021]</strong>（隊伍健康度）</li>
+<li>相信回報（fused index，直接依自述派遣的派遣者）的損失：3 台 <strong>0.247 [0.223, 0.272]</strong>；8 台 <strong>0.40 [0.36, 0.44]</strong></li>
+<li>抵達稽核的損失 0.024 [0.010, 0.037]（3 台）；派遣稽核 0.0027 [0.0001, 0.0052]，約為前者的 1/9（偏樂觀：最佳回應搜尋未收斂，收斂率 3 台 0.25、8 台 0.00，10 格中 5 格區間含 0）</li>
+<li>8 台機器人時，緊急度優先的派遣在所有測試負載下都輸給輪流</li>
 </ul>
 </div>
 <details class="nope">
 <summary>沒成功的地方與限制：我自己提出的「派遣稽核損失為零」被推翻；預定的 27 個設定格只跑了 10 個。</summary>
 <ul>
-<li>我自己事先提出的假設「派遣稽核的損失為零」被推翻並撤回。我也不主張「資訊價值小於 0.02」：統計上和這個門檻分不開。 <!-- src: claims.md:23-26,53-62 --></li>
-<li>派遣稽核的損失及其與抵達稽核的比值偏樂觀：未收斂的搜尋可能漏掉有利可圖的謊。 <!-- src: number_audit.md:46；claims.md:55-59 --></li>
+<li>我自己事先提出的假設「派遣稽核的損失為零」被推翻並撤回。我也不主張「資訊價值小於 0.02」：統計上和這個門檻分不開。</li>
+<li>派遣稽核的損失及其與抵達稽核的比值偏樂觀：未收斂的搜尋可能漏掉有利可圖的謊。</li>
+<li>以上判定來自「從誠實回報出發」的搜尋。改從誇大 0.6 出發時，8 台機器人那一格的派遣稽核顯著比忽略回報差（&minus;0.0063 [&minus;0.0113, &minus;0.0013]）。</li>
 <li>有幾項發現（距離感知規則、廉價談話崩潰、定價）只是對已知理論的量化檢查，不是新現象。</li>
-<li>預定的 27 個設定格只跑了 10 個；精確基準只做到 3–4 台；策略集有限；協定是專案中途才寫的，不是嚴格的預先登記。 <!-- src: README.md:58,64 --></li>
+<li>預定的 27 個設定格只跑了 10 個；精確基準只做到 3–4 台；策略集有限；協定是專案中途才寫的，不是嚴格的預先登記。</li>
 </ul>
 </details>
 <p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/dispatch/claims.md">宣稱與證據</a> · <a href="../paper/paper.pdf">論文</a> · <a href="../demo/">Demo 1</a></p>
+</details>
 
-<h3 id="dir1">方向一：何時稽核 <span class="status">已結案</span></h3>
+<details class="stage" id="dir1"><summary>階段 2：回報該什麼時候查？ <span>到了才查很容易躲掉；查「得標的那次回報」比較好，但還是會漏。原本計畫的理論失敗，已放棄。</span></summary>
 <div class="qa">
 <b>問題</b><div>稀缺的服務者每輪服務三個代理人之一，其中一個可能說謊。要稽核一項宣稱得先等待，這段時間真實狀態會漂移，連誠實的代理人也會對不上。什麼時候、怎麼稽核，才不會懲罰誠實的人？</div>
-<b>做了什麼</b><div>比較了：相信回報、輪流、抵達時稽核、派遣時稽核（搭配累積式統計檢定）、配額機制，以及低機率、連得標者也可能被抽查的隨機突擊；對手是一組手寫的 45 種說謊策略。</div>
-<b>發現</b><div>抵達時稽核和單純相信回報一樣被擊敗。派遣時稽核成本低，但只對看不到別人出價的說謊者穩健。隨機突擊稽核（raids）在這組策略中最穩健。</div>
+<b>做了什麼</b><div>比較了：相信回報、輪流、抵達稽核、派遣稽核（搭配累積式統計檢定）、配額機制，以及低機率、連得標者也可能被抽查的隨機突擊；對手是手寫的 44 種偏離誠實的策略（配額以外的機制適用 36 種；抵達稽核另用一組 34 種）。</div>
+<b>發現</b><div>抵達稽核和單純相信回報一樣被擊敗。派遣稽核成本低，但看得到別人出價的說謊者能多拿很多（r=0.5 時每輪最多 0.0870，看不到的是 0.0213）。在隨機突擊稽核（raids）下，這組裡的每一種說謊策略跑完全程都是虧的，但這不代表任何謊都不划算：接近結尾才開始說謊仍有得利。突擊是當場、無雜訊地查證，所以並沒有解決延遲驗證的問題。</div>
 </div>
 <div class="card">
 <h4>關鍵數字（3 個代理人、100,000 輪、32 個評估種子；± 約為 1.96 個標準誤）</h4>
 <ul>
-<li>r=0.5 時說謊者的最大收益 G：抵達稽核 <strong>0.2795 ± 0.0004</strong>，單純相信 0.2793 ± 0.0004 <!-- src: summary.md:56,48 --></li>
-<li>派遣稽核，看得到別人出價的說謊者（oracle edge）：r=0.9 時 <strong>0.0211 ± 0.0033</strong>；r=0.5 時 0.0870 ± 0.0053 <!-- src: summary.md:60,62 --></li>
-<li>隨機突擊稽核：對 45 種策略 G = <strong>0.0000 ± 0.0000</strong>，誠實代理人每輪後悔值 0.0162 ± 0.0001 <!-- src: summary.md:64-67 --></li>
+<li>r=0.5 時說謊者的最大收益 G：抵達稽核 <strong>0.2795 ± 0.0004</strong>，單純相信 0.2793 ± 0.0004</li>
+<li>派遣稽核，看得到別人出價的說謊者（oracle edge）：r=0.9 時 <strong>0.0211 ± 0.0033</strong>；r=0.5 時 0.0870 ± 0.0053</li>
+<li>隨機突擊稽核：組裡最好的說謊策略仍然是虧的，G = <strong>−0.0406 ± 0.0033</strong>（r=0.5）到 −0.0369 ± 0.0041（r=0.99），誠實代理人每輪後悔值 0.0162 ± 0.0001。前面都誠實、最後 150 輪才說謊，總得利 18.94 ± 0.84（r=0.5，事後另寫的獨立模擬）</li>
 </ul>
 </div>
 <details class="nope">
-<summary>沒成功的地方與限制：原本計畫的通用理論失敗；突擊稽核的「G = 0」只代表在 45 種手寫策略內沒找到收益。</summary>
+<summary>沒成功的地方與限制：原本計畫的通用理論失敗；突擊稽核的結果只涵蓋手寫策略、且以全程計算。</summary>
 <ul>
-<li>原本期待的通用縮放定律與定理<strong>失敗</strong>：指數在一個誤罰目標下是 1.26 [1.13, 1.39]，在另一個下是 2.18 [1.77, 2.63]。我在跑實驗前寫下的否證條件讓我停止了這條理論路線；貢獻因此變成一張經驗地圖。我沒有證明任何定理。 <!-- src: summary.md:38；README.md:81-83 --></li>
-<li>早先「派遣稽核能嚇阻說謊」的說法，在紅隊加入 oracle-edge 說謊者後撤回。第一版突擊設計從不稽核得標者，在 r=1 時留下 0.1811 ± 0.0721 的收益。 <!-- src: summary.md:34,36 --></li>
-<li>突擊的 G = 0 是下限（最大值本來就包含誠實策略），意思是「在 45 種手寫策略內找不到收益」，不是「不可能有收益」。只有 3 個代理人；突擊的成本還沒換算成實際路程；事先寫下的四個否證條件中有一個無法判定；不是正式的預先登記。 <!-- src: summary.md:91,101；direction1-paper abstract --></li>
+<li>原本期待的通用縮放定律與定理<strong>失敗</strong>：指數在一個誤罰目標下是 1.26 [1.13, 1.39]，在另一個下是 2.18 [1.77, 2.63]。白隊 agent 在跑實驗前寫進筆記的否證條件讓我停止了這條理論路線；貢獻因此變成一張經驗地圖。我沒有證明任何定理。</li>
+<li>早先「派遣稽核能嚇阻說謊」的說法，在紅隊加入 oracle-edge 說謊者後撤回。第一版突擊設計從不稽核得標者，在 r=1 時留下 0.1811 ± 0.0721 的收益。兩件事都記在<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction1/results/summary.md">結果總表</a>。</li>
+<li>突擊的結果只涵蓋 36 種手寫說謊策略跑完全程的情形，不代表沒有任何謊能獲利。先前顯示的 G = 0.0000 來自配額專用策略（在突擊機制下行為和誠實完全相同），已更正。只有 3 個代理人；突擊的成本還沒換算成實際路程；事先寫下的四個否證條件（由白隊 agent 撰寫）中有一個無法判定；不是正式的預先登記。</li>
 </ul>
 </details>
-<p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction1/results/summary.md">結果總表</a> · <a href="../direction1-paper/paper.pdf">論文</a> · <a href="../demo2/">Demo 2</a></p>
+<p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction1/results/summary.md">結果總表</a> · <a href="../direction1-paper/paper.pdf">背景報告</a> · <a href="../demo2/">Demo 2</a></p>
+</details>
 
-<h3 id="dir2">方向二：學習型說謊者 vs. 手寫說謊者 <span class="status">已結案</span></h3>
+<details class="stage" id="dir2"><summary>階段 3：清單上的謊真的測得夠嗎？ <span>不夠。上面第 1、2 點的完整版。</span></summary>
 <div class="qa">
 <b>問題</b><div>手寫的說謊者限制了測試能證明的穩健程度。在固定的派遣稽核下，一個小型神經網路學習說謊，能不能找到超過最佳手寫策略的額外私人收益？</div>
 <b>做了什麼</b><div>訓練前先登記規格並凍結。一個 55 個參數的網路只看公開資訊，用演化策略訓練。檢查點與基準在驗證集上選定，之後只測一次（run 0 的策略先前在 S1 階段（用植入已知弱點來檢驗偵測力的校準階段）已在同一組測試種子上評估過，所以才加做 holdout）。接著我另跑一組獨立的 64 個全新種子 holdout（獨立複測），門檻 0.005 是在第一次測試之後、holdout 執行之前訂定的。</div>
-<b>發現</b><div>在這個固定機制下，是的。學習型說謊者相對最佳手寫說謊者的優勢 D，在三次訓練、兩次測試中都為正。</div>
+<b>發現</b><div>在這個固定機制下是的，但差距比一開始看到的小。對原本的手寫清單，D 在三次訓練、兩次測試中都為正（run 0：主測試 0.01366，holdout 0.010778）。原清單低估了手寫說謊者能做到的程度。HW2 把它修好，加上一條「急迫度低時多加一點、接近最高急迫度時收回」的曲線，搜尋過後在 1,024 個全新種子上比一次。<strong>這條曲線的形狀取自學習策略，是看過之後才加的。</strong>run 0 的 D = <strong>0.00345</strong>，95% 區間 [0.00295, 0.00396]：<strong>學習策略仍較高，但優勢小於登記的實質門檻 0.005</strong>。這個結論只限 run 0、r=0.5、本稽核規則與本手寫清單。</div>
 </div>
 <figure>
-<img src="../figures/portfolio/direction2-e1-summary.png" alt="三個小圖。A：學習型說謊者相對最佳手寫說謊者的優勢 D，主測試三次訓練與 holdout 三次訓練，95% 區間全部大於零，holdout 的區間也高於 0.005 門檻（此門檻只適用於 holdout）。B：E1 對攻擊者收益的降幅，v1 探索性試跑約 0.0086，v2 預先登記為 0.0042，90% 區間很窄（0.00388 到 0.00459），低於 0.005 目標。C：誠實代價的上界佔上限的比例，v2 在上限內，v1 試跑超出上限。" width="1300" height="460">
-<figcaption>方向二（A 圖）與 E1（B、C 圖）總結。區間：A 為 95% 雙側；B 的 v1 為 95% 雙側，v2 為 90% 雙側（兩個單側 95% 界）。A 圖的 0.005 線是 holdout 的門檻（主測試之後才登記），所以只畫在 holdout 列旁。C 圖的 v1 長條是 95% 雙側區間的上端，v2 是單側 95% 上界，兩者不宜直接比較。由 <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/scripts/portfolio_figures.py"><code>scripts/portfolio_figures.py</code></a> 從原始結果檔繪製；向量版：<a href="../figures/portfolio/direction2-e1-summary.svg">SVG</a>。</figcaption>
+<img src="../figures/portfolio/direction2-e1-summary.png" alt="三個小圖。A：學習型說謊者相對原手寫清單中最佳說謊者的優勢 D，主測試三次訓練與 holdout 三次訓練，95% 區間全部大於零，holdout 的區間也高於 0.005 門檻（此門檻只適用於 holdout）。圖中沒有畫 HW2：對修好並搜尋過的清單，D = 0.00345，95% 區間 [0.00295, 0.00396]，學習策略仍較高，但優勢小於登記的 0.005。B：E1 對攻擊者收益的降幅，v1 探索性試跑約 0.0086，v2 預先登記為 0.0042，90% 區間很窄（0.00388 到 0.00459），低於 0.005 目標。C：誠實代價的上界佔上限的比例，v2 在上限內，v1 試跑超出上限。" width="1300" height="460">
+<figcaption>方向二（A 圖）與 E1（B、C 圖）總結。A 圖比的是原手寫清單，不含 HW2；對 HW2 的清單，run 0 的 D = 0.00345 [0.00295, 0.00396]（95%），學習策略仍較高，但優勢小於登記的實質門檻 0.005。區間：A 為 95% 雙側；B 的 v1 為 95% 雙側，v2 為 90% 雙側（兩個單側 95% 界）。A 圖的 0.005 線是 holdout 的門檻（主測試之後才登記），所以只畫在 holdout 列旁。C 圖的 v1 長條是 95% 雙側區間的上端，v2 是單側 95% 上界，兩者不宜直接比較。由 <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/scripts/portfolio_figures.py"><code>scripts/portfolio_figures.py</code></a> 從原始結果檔繪製；向量版：<a href="../figures/portfolio/direction2-e1-summary.svg">SVG</a>。</figcaption>
 </figure>
 <div class="card">
-<h4>關鍵數字（95% 雙側配對 t 區間；主測試 32 個種子，holdout 64 個種子）</h4>
+<h4>關鍵數字（95% 雙側配對 t 區間；主測試 32 個種子，holdout 64 個種子，HW2 1,024 個種子）</h4>
 <ul>
-<li>主測試 run 0：學習型收益 0.03452，手寫 0.02087；D = <strong>+0.01366 [+0.00932, +0.01800]</strong>；3 次訓練的下界全部大於 0 <!-- src: results/direction2/main.json cells[r=0.5].runs[0].D；main.md:3,7,11-13 --></li>
-<li>獨立 holdout run 0：D = <strong>+0.010778 [+0.007362, +0.014194]</strong>，高於 0.005 門檻（主測試之後、holdout 之前登記）；run 1、2：+0.009158、+0.010068 <!-- src: results/direction2/holdout/result.json runs[0].D；conclusion.md:5-7 --></li>
-<li>誠實代理人每輪後悔值：沒有說謊者時 0.00686，有學習型說謊者時 0.01957。（run 0、r=0.5 的平均；後悔值差異沒做顯著性檢定。）攻擊沒有改善系統效率。 <!-- src: main.md:33,36,44 --></li>
+<li>HW2，run 0 對修好並搜尋過的手寫清單：學習型收益 0.03443，手寫 0.03098；D = <strong>0.00345 [0.00295, 0.00396]</strong>。學習策略仍較高，但優勢小於登記的實質門檻 0.005。手寫曲線的形狀取自學習策略。</li>
+<li>HW2，run 1、2：D = 0.00207 [0.00149, 0.00265]、0.00202 [0.00142, 0.00262]（三個 run 同時的 95% 區間）</li>
+<li>在 HW2 的種子上，新曲線補上了 run 0 與原手寫選擇之間差距的約 71%（95% bootstrap 區間 68% 到 75%）</li>
+<li>主測試 run 0：學習型收益 0.03452，手寫 0.02087；D = <strong>+0.01366 [+0.00932, +0.01800]</strong>；3 次訓練的下界全部大於 0。這是對原清單；對 HW2 清單 D = 0.00345 [0.00295, 0.00396]，仍較高但小於 0.005。</li>
+<li>獨立 holdout run 0：D = <strong>+0.010778 [+0.007362, +0.014194]</strong>，高於 0.005 門檻（主測試之後、holdout 之前登記）；run 1、2：+0.009158、+0.010068。這是對原清單；對 HW2 清單 run 0 的 D = 0.00345 [0.00295, 0.00396]，仍較高但小於 0.005。</li>
+<li>誠實代理人每輪後悔值：沒有說謊者時 0.00686，有學習型說謊者時 0.01957。（run 0、r=0.5 的平均；後悔值差異沒做顯著性檢定。）攻擊沒有改善系統效率。</li>
 </ul>
 </div>
 <details class="nope">
 <summary>沒成功的地方與限制：只是單一固定機制的下界，不是安全結論，也不是最佳攻擊；第一次測試對 run 0 並不獨立。</summary>
 <ul>
-<li>原本的測試對 run 0 並沒有提供獨立證據（同一個策略先前在校準步驟中已在那些種子上評估過）。所以才有 holdout；門檻是在我看過主測試之後、holdout 執行之前登記的。 <!-- src: main.md:46；independent-holdout.md --></li>
-<li>偵測力的校準被削弱：樣本外的三個弱點中，只有 2 個有利用證據，不是 3 個。 <!-- src: conclusion.md:28 --></li>
-<li>這是<strong>可利用性的下界</strong>，只針對一個固定機制、一種策略類型、一個訓練預算。它不是最佳攻擊、不是安全結論，也沒有涵蓋突擊機制或其他手寫策略。區間反映的是種子變異，不是重新訓練的不確定性。holdout 的區間比預期寬（半寬 0.003416，計畫為 0.002352）。 <!-- src: main.md:48；independent-holdout.md --></li>
+<li>原本的測試對 run 0 並沒有提供獨立證據（同一個策略先前在校準步驟中已在那些種子上評估過）。所以才有 holdout；門檻是在我看過主測試之後、holdout 執行之前登記的。</li>
+<li>偵測力的校準被削弱：樣本外的三個弱點中，只有 2 個有利用證據，不是 3 個。</li>
+<li>這是<strong>可利用性的下界</strong>，只針對一個固定機制、一種策略類型、一個訓練預算。它不是最佳攻擊、不是安全結論，也沒有涵蓋突擊機制或其他手寫策略。區間反映的是種子變異，不是重新訓練的不確定性。holdout 的區間比預期寬（半寬 0.003416，計畫為 0.002352）。</li>
+<li>HW2 讓手寫端做了搜尋（約 1,000 個候選），但回合數仍比訓練少一個數量級以上。它沒有把曲線和收手組合起來，也沒有依自己歷史做調整。曲線形狀來自學習策略，所以這是對學習策略較嚴格的比較，不是「人事前能寫出什麼」的估計。</li>
 </ul>
 </details>
-<p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/conclusion.md">結論</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/independent-holdout.md">holdout</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/main.md">主測試</a></p>
+<p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/conclusion.md">結論</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/independent-holdout.md">holdout</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/main.md">主測試</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/hw2.md">HW2 結果</a></p>
+</details>
 
-<h3 id="e1">E1：防守方能修補嗎？ <span class="status">定稿、預先登記、負面結果</span></h3>
+<details class="stage" id="e1"><summary>階段 4：第一次重新調整稽核 <span>效果不足。上面第 3 點的完整版。</span></summary>
 <div class="qa">
 <b>問題</b><div>如果防守方針對學習型攻擊者重新調整稽核的三個參數，能不能讓攻擊者的收益至少降低 0.005，同時對誠實代理人的傷害不超過 0.002 後悔值或 0.01 不合格比例？</div>
 <b>做了什麼</b><div>先做探索性試跑（v1），再做預先登記的 v2，訓練、選擇、測試的種子互不重疊。被選定的設定在測試前凍結；1,024 個全新測試種子只用一次，並留有紀錄。</div>
@@ -191,59 +233,85 @@ details.nope[open] summary{margin-bottom:.6em}
 <div class="card">
 <h4>關鍵數字（v2 測試，1,024 個種子；區間為 90% 雙側，即兩個單側 95% 界）</h4>
 <ul>
-<li>攻擊者收益：原本 0.034755，修補後 0.030519。降幅 <strong>0.004236 [0.003883, 0.004589]</strong>，約 12%；區間不含 0.005 <!-- src: results/direction2/e1v2/result.json mean_D, LB, UB_D, G_orig_mean, G_cand_mean；e1-v2.md:3,5 --></li>
-<li>誠實代價，點估計（95% 上界，上限）：後悔值 +0.001173（0.001283，0.002）；不合格比例 +0.004628（0.005032，0.01）。在上限內，但為正，所以不是免費。 <!-- src: e1-v2.md:78-81；e1v2/result.json honest --></li>
-<li>探索性的 v1 試跑報告降幅 0.0086 [0.0047, 0.0125]（95%），但誠實代價的上界超過上限（0.0033 與 0.0118）。 <!-- src: e1-pilot.md:54,63-66 --></li>
+<li>攻擊者收益：原本 0.034755，修補後 0.030519。降幅 <strong>0.004236 [0.003883, 0.004589]</strong>，約 12%；區間不含 0.005</li>
+<li>誠實代價，點估計（95% 上界，上限）：後悔值 +0.001173（0.001283，0.002）；不合格比例 +0.004628（0.005032，0.01）。在上限內，但為正，所以不是免費。</li>
+<li>探索性的 v1 試跑報告降幅 0.0086 [0.0047, 0.0125]（95%），但誠實代價的上界超過上限（0.0033 與 0.0118）。</li>
 </ul>
 </div>
 <details class="nope">
 <summary>沒成功的地方與限制：試跑中看似有希望的結果沒能通過預先登記；這不是「修補有效」的宣稱。</summary>
 <ul>
-<li>看起來有希望的 v1 試跑，在預先登記的 v2 中<strong>沒有</strong>站住；v1 的選擇與評估用的是同一組 32 個種子，v2 的估計值約為它的一半。兩者是不同的量，我沒有把它們合併。 <!-- src: e1-pilot.md:61-66；e1-v2.md:137 --></li>
-<li>這不是「修補有效」的宣稱，也不是均衡（只做了兩輪防守與攻擊）；攻擊者是選擇集上 12 個條目（9 組相異攻擊者）中最強的，且都源自原始機制。攻擊者對修補後的稽核可能偏弱，真實降幅可能更小。殘餘收益是 0.030519，離零很遠。 <!-- src: e1-v2.md:175-192 --></li>
-<li>尚未解釋：選擇集上的降幅（0.002631）與測試（0.004236）相差約 2.4 個標準誤。針對改動後的稽核，沒有重新檢查植入式弱點的偵測力。次要結果（12 個條目、9 組相異攻擊者：0.0033 到 0.0043）沒有改變結論。 <!-- src: e1-v2.md:131,158 --></li>
+<li>看起來有希望的 v1 試跑，在預先登記的 v2 中<strong>沒有</strong>站住；v1 的選擇與評估用的是同一組 32 個種子，v2 的估計值約為它的一半。兩者是不同的量，我沒有把它們合併。</li>
+<li>這不是「修補有效」的宣稱，也不是均衡（只做了兩輪防守與攻擊）；攻擊者是選擇集上 12 個條目（9 組相異攻擊者）中最強的，且都源自原始機制。攻擊者對修補後的稽核可能偏弱，真實降幅可能更小。殘餘收益是 0.030519，離零很遠。</li>
+<li>兩個預先登記的後續實驗，各測了一個新攻擊者：從三個新訓練的攻擊者中選出，未再做適應。兩個都沒有比上面用的攻擊者高出 0.001 以上：對修補後的稽核是 +0.000333 [-0.000120, 0.000786]（1,024 個種子），對原本的稽核是 -0.001526 [-0.001854, -0.001197]（2,048 個種子；區間皆為 90% 雙側）。這是補查缺口，不能證明原本的搜尋夠強。第二個檢查偏弱：上面用的攻擊者本來就在原本的稽核上訓練、適應和挑選，而且在原本的稽核上，三個新攻擊者都輸給另外三個針對修補後稽核訓練的攻擊者。在修補後的稽核上，另一個先前就有的攻擊者其實比上面用的高約 0.0006（非登記比較）。</li>
+<li>尚未解釋：選擇集上的降幅（0.002631）與測試（0.004236）相差約 2.4 個標準誤。針對改動後的稽核，沒有重新檢查植入式弱點的偵測力。次要結果（12 個條目、9 組相異攻擊者：0.0033 到 0.0043）沒有改變結論。</li>
 </ul>
 </details>
-<p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-v2.md">E1 v2 結果</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-pilot.md">v1 試跑</a></p>
+<p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-v2.md">E1 v2 結果</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-pilot.md">v1 試跑</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/ea1.md">新攻擊者對修補後的稽核</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/ea2.md">新攻擊者對原本的稽核</a></p>
+</details>
+
+<details class="stage" id="retune2"><summary>階段 5：第二次調整，與重複量測 <span>說謊的得利大約少一半，而清單看到的比例更低。上面第 4、5 點的完整版。</span></summary>
+<div class="qa">
+<b>問題</b><div>同一種稽核換成別的設定，能不能明顯壓低得利？到那時，原本的清單還看得到多少？</div>
+<b>做了什麼</b><div>探索時已經看到，第一次範圍以外的設定會讓說謊者賺得更少。知道這點之後，我登記了第二次搜尋：21 組「容許量 × 停權長度」，對最有希望的幾組重新訓練說謊者，再用 1,024 個全新種子測一次。之後把所有策略固定，在另外 1,024 個種子上重新量每一類謊。最後這步是重複量測已經在別的種子上看過的量，不是新的檢定。</div>
+<b>發現</b><div>登記的判準通過。說謊者每輪仍賺 0.0158。</div>
+</div>
+<div class="card">
+<h4>關鍵數字（r = 0.5、三個參與者、稽核機率 0.1、我的說謊者池與訓練預算）</h4>
+<ul>
+<li>我找到的最強說謊者：原本 0.0337，調整後 0.0158。降幅 <strong>0.0179</strong>，單側 95% 下界 0.0171（要求：大於 0.005）</li>
+<li>誠實代價，點估計（單側 95% 上界，上限）：後悔值 +0.0011（0.0015，0.002）；停權比例 +0.0039（0.0052，0.01）</li>
+<li>調整後的設定：容許量 0.1、門檻 21.4、停權 5,000 輪（原本是 0.5、6、2,500）</li>
+<li>原本 36 種謊裡最好的，占我找到最強說謊者的比例：原本 66%（64 到 68），調整後 21%（17 到 24）；bootstrap 95% 區間。在原本的稽核下，學習型說謊者對修好的清單只領先 0.00345 [0.00295, 0.00396]，小於登記的 0.005。</li>
+<li>為原本稽核挑的五個說謊者，到了調整後的稽核全部倒賠（每輪 &minus;0.0178 到 &minus;0.0446）</li>
+</ul>
+</div>
+<details class="nope">
+<summary>限制：選中的設定在搜尋範圍的角落，而且那裡的最強說謊者可能練得不夠。</summary>
+<ul>
+<li>範圍以外的設定這一輪沒有搜尋。21 組裡只有 3 組重新訓練過說謊者。</li>
+<li>訓練時每個種子跑 20,000 或 40,000 輪，少於評估時的 100,000 輪，而一次停權就長達 5,000 輪。</li>
+<li>如果直接讓說謊者看到自己的可疑分數，它在原本稽核下賺 0.0622，調整後賺 0.0379（事後檢查，用的是別的種子）。</li>
+</ul>
+</details>
+<p>深入：<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/rt2.md">第二次調整</a> · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/lr1.md">重複量測</a> · <a href="../direction2-paper/paper.pdf">技術報告（英文）</a></p>
+</details>
 
 <h2 id="built">我做了什麼（工程面）</h2>
 <ul>
-<li>小規模隊伍的精確動態規劃基準，以及一個 float64 的 GPU 模擬器，能逐個種子重現 CPU 參考實作（已存檔的檢查中最大差異約 1e-15）。 <!-- src: paper.tex:58 --></li>
-<li>方向二的環境用 CUDA Graph 加速，並在讀取測試種子之前，與一般（eager）版本逐位元比對過。 <!-- src: e1-v2.md:212 --></li>
-<li>用演化策略（sep-CMA-ES）訓練的 55 參數神經策略，以及帶帳本的凍結評估協定，讓每組測試種子只用一次。 <!-- src: direction2/README.md；e1-v2.md:213 --></li>
+<li>小規模隊伍的精確動態規劃基準，以及一個 float64 的 GPU 模擬器，能逐個種子重現 CPU 參考實作（已存檔的檢查中最大差異約 1e-15）。</li>
+<li>階段 3 的環境用 CUDA Graph 加速，並在讀取測試種子之前，與一般（eager）版本逐位元比對過。</li>
+<li>用演化策略（sep-CMA-ES）訓練的 55 參數神經策略，以及帶帳本的凍結評估協定，記錄測試種子的使用（早期有一次重複使用，在階段 3 說明）。</li>
 <li><code>tests/</code> 下的 pytest 測試套件，以及把每個報告數字對應到 JSON 欄位的數字稽核。</li>
 </ul>
-<p>重現方式（取自 repo 的 README 與 Makefile）：<code>make quick</code>（小型 CPU 冒煙測試）、<code>make replot</code>（用已存的 JSON 重畫第一部分所有圖）、<code>make test</code>，以及 <code>cd docs &amp;&amp; python3 -m http.server 8000</code> 在本機執行 demo。</p>
+<p>重現方式（取自 repo 的 README 與 Makefile）：<code>make quick</code>（小型 CPU 冒煙測試）、<code>make replot</code>（用已存的 JSON 重畫階段 1 所有圖）、<code>make test</code>，以及 <code>cd docs &amp;&amp; python3 -m http.server 8000</code> 在本機執行 demo。</p>
+
+
 
 <h2 id="learned">我學到什麼</h2>
 <ul>
-<li><strong>先寫下失敗條件。</strong>事先寫好的條件，讓我能停掉走不通的理論（方向一），也讓 E1 的負面結果照事先約定的門檻報告，而不是回頭調整說法。</li>
-<li><strong>攻擊自己的結論。</strong>紅隊審查推翻了「派遣稽核能嚇阻說謊」的說法，也找出從不檢查得標者的突擊設計。精確基準則顯示，我第一版「資訊沒有價值」主要是忽略路程造成的假象。</li>
-<li><strong>把已看過的證據和新證據分開。</strong>發現第一次測試不獨立時，我是加做一組有登記門檻的 holdout，而不是移動門檻。E1 的測試種子只用一次。</li>
-<li><strong>報告區間，也報告它的信賴水準。</strong>同一個效果在不同測試中數字不同（D = 0.01366、0.010778），每一個都標明它的角色。</li>
+<li><strong>先寫下失敗條件。</strong>這讓我能停掉走不通的理論（階段 2），也能照實報告效果不足的修補（階段 4），而不是回頭調整說法。</li>
+<li><strong>高興之前，先把比較對象做到最強。</strong>修好用來比較的清單之後，我最初的主要結果少了三分之二。</li>
+<li><strong>測試通過，也可能只是測試太弱。</strong>照清單看，調過的稽核幾乎解決了問題；其實剩下的大部分，清單都沒看到。</li>
+<li><strong>知道什麼時候該停。</strong>在同一個環境裡多跑幾次，只會讓數字更精確，不會讓結論更普遍。</li>
 </ul>
 
-<h2 id="limits">誠實的限制與開放問題</h2>
-<ul>
-<li>全部是少數代理人的抽象模擬。這裡沒有任何東西顯示真實機隊會虛報。</li>
-<li>學習型與手寫的攻擊者都只給出下界。更強的攻擊者能做到多糟？如果防守方與攻擊者聯合訓練（而不是只做兩輪），會收斂到什麼嗎？</li>
-<li>突擊機制對手寫說謊者很穩健。它對學習型說謊者也穩健嗎？尚未測試。</li>
-<li>改變稽核的結構，會不會比只重新調整三個參數更有效？E1 只測了重新調參。</li>
-<li>抽象的稽核模型還沒有接回空間環形模擬，所以突擊在路程上的實際成本沒有量過。</li>
-</ul>
 
 <h2 id="evidence">證據索引</h2>
 <div class="tablewrap"><table>
 <tr><th>階段</th><th>結論文件</th><th>論文／demo／資料</th></tr>
-<tr><td>第一部分</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/dispatch/claims.md">claims.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/paper/number_audit.md">數字稽核</a></td><td><a href="../paper/paper.pdf">論文</a>、<a href="../demo/">Demo 1</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/tree/master/results">results/</a></td></tr>
-<tr><td>方向一</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction1/results/summary.md">summary.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction1/results/number-audit.md">數字稽核</a></td><td><a href="../direction1-paper/paper.pdf">論文</a>、<a href="../demo2/">Demo 2</a></td></tr>
-<tr><td>方向二</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/conclusion.md">conclusion.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/main.md">main.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/independent-holdout.md">holdout</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/number-audit.md">數字稽核</a></td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/README.md">方向二 README</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2/main.json">main.json</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2/holdout/result.json">holdout 結果</a></td></tr>
-<tr><td>E1</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-v2.md">e1-v2.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-pilot.md">e1-pilot.md</a></td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2/e1v2/result.json">e1v2/result.json</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/design/e1-v2.md">預先登記的設計</a></td></tr>
+<tr><td>階段 1</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/dispatch/claims.md">claims.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/paper/number_audit.md">數字稽核</a></td><td><a href="../paper/paper.pdf">論文</a>、<a href="../demo/">Demo 1</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/tree/master/results">results/</a></td></tr>
+<tr><td>階段 2</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction1/results/summary.md">summary.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction1/results/number-audit.md">數字稽核</a></td><td><a href="../direction1-paper/paper.pdf">背景報告</a>、<a href="../demo2/">Demo 2</a></td></tr>
+<tr><td>階段 3</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/conclusion.md">conclusion.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/main.md">main.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/independent-holdout.md">holdout</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/hw2.md">HW2</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/number-audit.md">數字稽核</a></td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/README.md">方向二 README</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2/main.json">main.json</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2/holdout/result.json">holdout 結果</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/design/hw2.md">HW2 設計</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2_hw2/result.json">HW2 結果檔</a></td></tr>
+<tr><td>階段 4（E1）</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-v2.md">e1-v2.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/e1-pilot.md">e1-pilot.md</a></td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2/e1v2/result.json">e1v2/result.json</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/design/e1-v2.md">預先登記的設計</a></td></tr>
+<tr><td>階段 5（RT2、LR1）</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/rt2.md">rt2.md</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/direction2/results/lr1.md">lr1.md</a></td><td><a href="../direction2-paper/paper.pdf">技術報告</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2_rt2/result.json">第二次調整結果檔</a>、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/results/direction2_lr1/result.json">重複量測結果檔</a></td></tr>
 <tr><td>過程</td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/project/decisions.md">決策紀錄</a>（中文）、<a href="https://github.com/Jadiouo/scarce-actuator-arbitration/blob/master/docs/README.md">文件導覽</a></td><td><a href="https://github.com/Jadiouo/scarce-actuator-arbitration">repo 與 README</a></td></tr>
 </table></div>
 
+
+
 <h2 id="how">研究是怎麼做的</h2>
-<p>研究是和 AI agent 一起做的：主 agent 規劃與審查、子 agent 跑實驗、紅隊攻擊結論、白隊檢查有沒有過度樂觀。主題與方向由我選定，最後判斷也由我做。</p>
+<p>研究是和 AI agent 一起做的：主 agent 規劃與審查、其他 agent 寫程式（包括那份說謊清單）、跑實驗，另外有獨立的 AI 審查者專門攻擊結論。主題與方向由我選定，最後判斷也由我做。</p>
 
 <footer>Hao-Ting (Lex) Ho，2026 · 工作草稿，未經同儕審查 · <a href="https://github.com/Jadiouo/scarce-actuator-arbitration">GitHub</a> · <a href="../" hreflang="en" lang="en">English</a></footer>
 </main>

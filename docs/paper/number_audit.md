@@ -45,7 +45,7 @@ Cells: `N3_r0.004_f0.5` (57 actions, 4000 steps, 32 seeds) and `N8_r0.002_f0.5` 
 | CI includes 0 "in a minority of cells", e.g. N3 r.008 f.25 | C5 | `GV2[N3_r0.008_f0.25].audit_index.loss` | 0.0110 [-0.0033,0.0253]; the only such cell of 10 | fix: "one of ten" |
 | audit_disp loss CI >0 "at both N" | C6 | `GV2[*].audit_disp_index.loss` | >0 in 5 of 10 cells (N3 r.004 f.5, r.002 f.5, r.004 f.25, r.004 f.75; N8); contains 0 in 5; N3 r.004 f.5 at eps=.005: 0.0018 [-0.0010,0.0045] | caveat added |
 | calibrated variant N=3 | C6 | `GV2[N3...]["audit_disp_index\|cal"].loss` | 0.0041 [0.0016,0.0065] | added |
-| max_gain: in-sample 0.075-0.10, out-of-sample 0.004-0.007 | C6, README | `game_v2.cells.N8_r0.002_f0.5.oos_check.*.{naive_in_sample_gain_mean,max_player_mean_gain}` | audit_disp\|cal 0.0753 / 0.0072; audit_index 0.1002 / 0.0038; penalty variants 0.078-0.097 / 0.0104-0.0178. Only N=8 stored | fix |
+| max_gain: in-sample 0.075-0.10, out-of-sample 0.004-0.007 | C6, README | superseded 2026-12-22 (section G): the two figures were different statistics | | corrected |
 | max_gain in-sample mean (H4 test) | C6 | `.max_gain_mean` | N3 0.0197, N8 0.0769 (> 2 eps=0.004) | yes |
 | false trigger "about 40%" | C6 | `cells[..].truthful_false_flags[*].frac_robots_ever_flagged` | N3 0.61-0.64 raw, 0.35-0.40 cal; N8 0.30-0.34 raw, 0.07-0.11 cal | fix |
 | 10 of 27 cells | abstract, prereg | `game_v2.completed_cells` | 10 (9 at N=3, N8_r0.002_f0.5) | yes |
@@ -91,3 +91,68 @@ Cell: `RES.v2_sweep.configs.v2`, N=8 (`RES.config.n`), 1500 steps (`RES.config.s
 ## F. Still unverifiable from JSON
 
 Strategy-family definitions (code), Sec. 2 literature statements (docs/project/literature.md; only abstract-level checks), the claim that no published index exists for decaying arms with travel (negative search), pre-registration dates.
+
+## G. Revision 2026-12-22 (claims corrected, no new runs)
+
+All values read from `results/game.json` -> `game_v2` by script. `G(cell, mech)` = `cells[cell].mech[mech].games["full|truth|eps=0.002"]`; all ten cells have this key. Earlier sections keep their record of the previous text ("equilibrium", "approximate best response" now read "searched deviation profile").
+
+| value | where | JSON key path / code | JSON value | ok |
+|---|---|---|---|---|
+| profile - learned_index, two Table 1 cells | Table 1 | `G(..).eq_minus_learned` | fused -0.2437 / -0.3959; audit_index -0.0194 / -0.0372; audit_disp_index +0.00004 / -0.0016 | added |
+| fused nine N=3 cells, profile - learned | Table 1 | same | -0.258 ... -0.112 | added |
+| all ten cells x three mechanisms, and convergence | Table 2 | `.eq_minus_learned`, `.frac_converged` | checked row by row against JSON (rounding and CI-excludes-0 stars) | added |
+| arrival audit worse in 8 of 10, never better | abstract, C5 | `G(*, audit_index).eq_minus_learned` | hi<0 in 8 (not N3 r.008 f.5, r.008 f.25); lo>0 in 0 | added |
+| dispatch audit: no significant difference in 7 cells f<=.5; better in 2 of 3 at f=.75 | abstract, C6 | `G(*, audit_disp_index).eq_minus_learned` | r.002 +0.0050 [0.0017,0.0083]; r.004 +0.0075 [0.0031,0.0120]; r.008 +0.0039 [-0.0014,0.0093] | added |
+| penalty variants sometimes better / worse | C6 | `G(*, audit_disp_penalty_index*)` | at N=3 f=.5 only demote variants are significantly better (e.g. demote\|cal+tuned r.004 +0.0049 [0.0020,0.0077]); N=8 demote\|cal -0.0071 [-0.0118,-0.0024] | added |
+| f=.75 dispatch search families; constants often chosen at f=.5 | C6 | `cells[*].reduced_family_set`; `G(*, audit_disp_index).families` | [taulow, dist30, dist10]; const 31/96, 40/96, 28/96 (N=3), 114/256 (N=8) | added |
+| fresh-noise check, same statistic (mean over seeds of largest per-robot gain) | Sec. 6 | `cells[N8..].oos_check.*.{naive_in_sample_gain_mean, mean_over_seeds_of_max_player_gain}` | audit_index 0.100 -> 0.062; audit_disp\|cal 0.075 -> 0.042 | **fix**: old text compared 0.075/0.100 with `max_player_mean_gain` |
+| largest per-robot mean out-of-sample gain | Sec. 6 | `.max_player_mean_gain` | 0.0038; 0.0072; penalty variants up to 0.0178 | yes |
+| family used most / largest single-family loss, arrival audit | C5 | `G(..).families`, `games["fam\|*"].loss` | chosen: timing 52, dist10 41 (N=3); 137, 105 (N=8). Largest single family: dist10 0.030 / 0.056 | **fix**: old text named distance only |
+| truthful mean residual 0.015-0.019 (arrival), 0.031-0.048 (dispatch) | Model | `game_v2.calibration[cell].info[mech].mean_sample_truthful` (seeds 0-15) | 0.0152/0.0186; 0.0309/0.0478 | added |
+| 57 actions plus 3 adaptive | Sec. 6 | `scripts/run_game_gpu.py` `run_cell2` (adapt=(.2,.4,.8)) | code | added |
+| audit equations, penalty rule, simplifications | Model | `arbitration/gpu/sim_torch.py` `_GameFused.decide/on_arrival`, `age_prior_t`, `fused_tau_t`; `arbitration/gpu/ref_cpu.py` | code | added |
+
+Not checked here: `README.md` (edited separately); `paper.pdf` in the repository has not been rebuilt. The row of section G on the fresh-noise check is extended in section H (it is stored for 9 cells, not only N=8).
+
+## H. Revision 2026-12-22, second pass (independent audit, items A1-A9 and options 1-9)
+
+`G(cell, key)` = `game_v2.cells[cell].mech.audit_disp_index.games[key]`. Main search = `full|truth|eps=0.002`. Figures, and the rows of Tables 3 and 4 (`tables` argument), come from `scripts/make_paper_figs.py`.
+
+| value | where | JSON key path / code | JSON value | ok |
+|---|---|---|---|---|
+| N8 dispatch from b=0.6 worse than ignoring: -0.0063 [-0.0113,-0.0013] | C6, Table 4 | `G(N8, full/const0.6/eps=0.002).eq_minus_learned` | same | added (A1) |
+| N8 dist30 / taulow only: -0.0103 [-0.0155,-0.0051], -0.0058 [-0.0105,-0.0011] | C6 | `G(N8, fam/dist30, fam/taulow).eq_minus_learned` | same | added |
+| N3 r.004 loss CI contains 0: b=0.6 (3 eps), eps=.005 truth 0.0018 [-0.0010,0.0045]; max gain 0.013-0.023 | C6 | `.loss`, `.max_gain_mean` | 0.0134-0.0227 | added |
+| N8 loss CI > 0 in every all-family setting | C6 | `G(N8, full/*).loss.lo` | 4 of 4 | added |
+| favourable: const in all four f=.5 cells; N8 timing +0.0083 [0.0043,0.0122]; coalition cal +0.0031 [0.0005,0.0056] (N3), -0.0018 [-0.0065,0.0030] (N8) | C6 | `fam/*`; `audit_disp_index/cal`.games.coll | same | added |
+| N8 dist30-only loss 0.014 > all-family 0.006 | C6, limitations | `.loss` | 0.0144; 0.0058 | added |
+| demote cal r.008 +0.0094 [0.0045,0.0144]; f.25 r.002 demote -0.0017 [-0.0033,-0.0001] | C6 | `audit_disp_penalty_index/demote` (and `/cal`), main | same | added |
+| tuning rule: max searched-profile team health, seeds 0-15, families without dist10 | C6 | `scripts/run_game_gpu.py` `run_tuning2` | code | added |
+| arrival audit better under const only: +0.0040 [0.0014,0.0066], +0.0066 [0.0031,0.0100] | C5 | `audit_index.games["fam/const"]` | same | added |
+| 15 (fused) / 10 (audits) actions in f=.25/.75 cells | Sec. 6, Table 1 | `run_cell2` action filter + `cells[*].reduced_family_set` (`n_actions`=24 is before filtering) | 1+8+3+3; 1+3x3 | fix |
+| split-sample check: 9 of 10 cells (not N3 r.004 f.5), no uncalibrated audit_disp | Sec. 6, limitations | `cells[*].oos_check` | 9 cells; 5 mechanisms | **fix**: old text said none for the N=3 cells |
+| audit_index 0.006-0.100 in, 0.003-0.062 out; audit_disp cal 0.007-0.075 in, 0.004-0.042 out; 20-80% lower for all four audit variants in 9/9 | Sec. 6 | `.naive_in_sample_gain_mean`, `.mean_over_seeds_of_max_player_gain` | ratio out/in 0.19-0.80 | added |
+| fused lower in 8 of 9 (N3 r.008 f.5: 0.053 in, 0.065 out) | Sec. 6 | same | 0.0529; 0.0645 | added |
+| other statistic at most 0.018 (audit variants) | Sec. 6 | `.max_player_mean_gain` | max 0.0178 | added |
+| VoI 0.012-0.023 and naive-trust loss 0.19-0.25 (f=.5) | abstract, conclusion | `DP.gap_table.v2`; `GV2[N3_r*_f0.5].fused_index.loss` | loss 0.208/0.247/0.192 | fix (A2) |
+| dispatch rules (honest, honest_index, priced, index_true, greedy_true; thresholds 0.3, 0.05) | Model | `arbitration/model.py` `run`; `arbitration/gpu/sim_torch.py` | code | fix (A4, A5) |
+| logit 0.77 on 7,101 non-trivial decisions; nearest 0.77; tau/(d+5) 0.75; argmax 0.51; exponent 1.13 [1.06,1.21]; linear rate 0.0052 [0.0042,0.0064] | C7 | `CP.c2.dp_logit_logindex_nontrivial`, `.reference_rules_same_states`, `.dp_logit_lin_nontrivial` | 0.772/0.770/0.751/0.506 | fix (A6) |
+| VoI_step_final 0.0121/0.0189/0.0233/0.0184; H1 cell [0.0171,0.0207]; legacy -0.0004 to +0.0006 | H1 | `DP.gap_table.{v2,legacy}[r].VoI_step_final` | same | added |
+| adding back the negative service-5 bias: 0.021-0.022, lower end below 0.02 | H1 | 0.0188+0.0025/0.0027; 0.0170+0.0025/0.0027 | 0.0213-0.0215; 0.0195-0.0197 | rough, stated as such |
+| region figure plots raw VoI_step (as in the text) | Fig. 1 | `DP.region.cells[*].VoI_step` | - | fix (A7) |
+| index_true without preemption does not significantly beat round-robin at 6 of 8 loads | C1 | `RES.v2_sweep` `index_true/nopre` | wins at .02, .04 only | fix |
+| roundings -0.077, -0.139, +0.009, [0.003,0.027]; arrival CI [0.010,0.037] | C1, Table 1 | `RES`; `GV2` | -0.07735, -0.13948, 0.009474, 0.02748, 0.03749 | fix (A9) |
+| Prendergast pages 1993-2017; Dai et al. arXiv v3, 2026 | refs.bib | Crossref 10.1086/720332; arxiv.org/abs/2502.08412 | checked online | fix |
+
+Figures: `docs/paper/figs/paper_*.pdf`. The strategy-family heat map (old fig13) is now Table 3; the implied-exchange-rate bars (old fig14b) are now one sentence in C7; of old fig15a/15b only the policy-health panel is drawn (both load calibrations), the rest is in the text.
+
+
+## 2026-12-22 第二輪複審後新增
+
+| value | where | JSON key path | JSON value | ok |
+|---|---|---|---|---|
+| 0.019 at f=.5 (was 0.020) | C2 region sentence | `DP.region.cells[rate=.004,f=.5,spread=.6,service=5].VoI_step.mean` | 0.01948 | fix |
+| +0.0023 at service=1, f=0 after correction | H1, bias correction | `DP.region.cells[f=0,spread=.6,service=1].VoI_step_final` | 0.00225 [0.00046, 0.00404] | added |
+| family counts now cited from `results/game.json` | C5 | `G(audit_index).families` | N=3 timing 52, dist10 41 of 96; N=8 137, 105 of 256 | fix: Table tab:fam has no counts |
+| README audit-on-arrival sentence limited to the main search | README | `audit_index.games["fam\|const"].eq_minus_learned` | +0.0040, +0.0066 under const only | fix |
+| loss / VoI_step 8-34 (docs/dispatch/claims.md, was 8-25) | claims.md C4 | `fused_index.loss.mean / VoI_step` | 17.4, 13.2, 8.3 (f=.5); 33.6, 7.7 (r=.004, f=.25/.75, region map) | fix |

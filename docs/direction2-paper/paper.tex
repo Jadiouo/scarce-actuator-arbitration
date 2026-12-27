@@ -1,0 +1,612 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[numbers]{natbib}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\usepackage{xcolor}
+\setlength{\belowcaptionskip}{4pt}
+\setlength{\parskip}{0.4em}\setlength{\parindent}{0pt}
+
+\title{What Our Handwritten Lies Missed:\\A Learned Liar Against One Audit Rule}
+\author{Hao-Ting (Lex) Ho}
+\date{Working draft, not peer reviewed. December 2026.}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Allocating a scarce resource by self-reported urgency calls for an audit whose strength is known only against the lies tried on it. In a simulated cumulative-sum audit (three agents, one potential liar, audit probability $0.1$, state correlation $0.5$) we measure what our 36 handwritten lies missed. Under the original audit a small trained neural policy gains $0.0108$ per round more than the best of them (95\% interval $[0.0074, 0.0142]$, 64 fresh seeds). Against a repaired and searched list that includes curves shaped after that policy, it is still higher, but its advantage is smaller than the registered practical threshold of $0.005$: $0.00345$ $[0.00295, 0.00396]$ on 1{,}024 new seeds. A first retuning over a narrow range, for which we recorded no reason, fell short of our requirement. A wider one, registered after exploratory results, met it: the strongest gain we found with our liar pool and budget fell from $0.034$ to $0.016$, within caps on honest users' costs. We then repeated earlier readings on further seeds with the policies fixed in advance. The original list, even with its best entry picked on those seeds, reads 21\% of the strongest gain we found after retuning, against 66\% before. A fixed curve picked on other seeds, from 160 shaped after the learned policy on a grid set while exploring retunings, reads 78\%. A stronger liar would lower these shares. Unlike any original entry, that curve under-reports near the top of the urgency range.
+\end{abstract}
+
+\section{Introduction}
+
+A shared resource can be allocated by asking each user how urgently it is needed, but the answer costs nothing to inflate. When payments are not available, the usual remedy is to audit claims against outcomes and to exclude users whose claims do not hold up. Such an audit is only as credible as the liars it was tested against. A statement that lying does not pay is, in practice, a statement about the lies that somebody tried.
+
+Late verification makes the audit statistical. If the resource is assigned now and the truth can only be observed a step later, the verifier sees a later state rather than the one that was claimed, and honest claims mismatch too. The audit can then only accumulate evidence and act when the evidence is large. A liar who distorts a little, or chooses when to distort, may stay under that line while winning more often than it should.
+
+One way to check whether a liar can do so is to run strategies that someone wrote down, such as constant inflation, bursts and threshold probing. Inspection games and audit design are analysed in game-theoretic models \citep{avenhaus2002inspection,estornell2021incentivizing,das2026optimally}, and a recent benchmark of auditee gaming ships a library of predefined strategies \citep{burnat2026benchmark}. For the sequential test with history-dependent suspensions studied here we have no analysis of the liar's optimal behaviour, so the list of tried lies is the evidence. The question of this paper is how much one such list, ours, misses.
+
+That a defence looks stronger against fixed attacks than against attacks adapted to it is well established for adversarial examples \citep{athalye2018obfuscated,tramer2020adaptive}. We do not claim that lesson as new. We measure the size of the effect for one sequential audit, which we call the CUSUM audit, and describe what the fixed list lacked. In our simulation three agents compete for one item per round and one of them may lie. Our original list holds 36 handwritten lies, 33 of them distinct, fixed before any liar was trained against this audit. Against it we set a neural policy of 55 parameters that sees only what the liar itself can observe and is trained to maximise the liar's utility.
+
+We say that a list \emph{reads} $x$ when the best of its entries gains $x$. On 1{,}024 new seeds our original list read 66\% of the strongest gain we found under the original audit, and 21\% after the audit was retuned, even when its best entry is picked on those same seeds (Table~\ref{tab:reading}). A fixed curve of urgency read 90\% and 78\%. It was picked for each audit on the selection seeds, without training, from 160 curves shaped after the learned liar on a grid set while we explored retuned settings. A stronger liar would lower all these shares. This was a repeated measurement: policies and reporting rules were fixed in advance, but we had already seen the corresponding values on other seeds. The shares describe the liars we have and are not a test of change. The registered results stand beside them. With a repaired and searched list whose curve shapes were taken from the learned policy, the learned liar is still higher under the original audit, by $0.00345$ $[0.00295, 0.00396]$, but its advantage is smaller than the registered practical threshold of $0.005$ (Section~\ref{sec:gain}). A first retuning of the audit over a narrow range, for which we recorded no reason, lowered the tested liar's gain by $0.0042$, which rules out, for that liar, the $0.005$ we required. A second, wider retuning, registered after we had seen exploratory results, lowered the gain of the strongest liar we found from $0.0337$ to $0.0158$ on that retuning's own 1{,}024 test seeds, within the caps on honest users' costs (Section~\ref{sec:retune}).
+
+The original list and the better curves differ in shape. No entry of the original list under-reports. Among the 160 curves, the one picked from those that never under-report reads more than the list, and the one picked from all of them, which under-reports near urgency 1, reads more again (Section~\ref{sec:shape}). The best curve of current urgency that we trained also under-reports at very low urgency, a part we did not test separately.
+
+All of this is for one audit rule at $r = 0.5$, three agents and $p = 0.1$, with lists, a liar pool and a training budget of our own. We mark which numbers are registered verdicts, which were listed in advance as descriptions, which come from the repeated measurement and which are post hoc.
+
+\section{Setting}\label{sec:setting}
+
+Three agents, numbered 0, 1 and 2, compete for one indivisible item in each of $T = 100{,}000$ rounds. Agent $i$ has a latent state that follows a stationary Gaussian autoregression, and its urgency is a transform of that state:
+\begin{equation}
+z_{i,t+1} = \rho\, z_{i,t} + \sqrt{1-\rho^2}\,\varepsilon_{i,t+1}, \qquad u_{i,t} = F_i^{-1}\bigl(\Phi(z_{i,t})\bigr).
+\end{equation}
+Here the innovations $\varepsilon_{i,t}$ are independent standard normal variables, $\Phi$ is the standard normal distribution function and $F_i$ is the marginal distribution of agent $i$'s urgency. The urgency $u_{i,t}$ is the value of receiving the item in round $t$. The marginals differ: $F_0$ is uniform on $[0.2, 1]$, $F_1$ is uniform on $[0,1]$, and $F_2(x) = x^2$ on $[0,1]$. Agent 1 is the only one that may lie; agents 0 and 2 always report their urgency.
+
+In each round every agent reports $v_{i,t} \in [0,1]$. Let $E_t$ be the set of agents that are not suspended. The item goes to the eligible agent with the highest report,
+\begin{equation}
+a_t = \arg\max_{i \in E_t} v_{i,t},
+\end{equation}
+with ties broken by the lowest index. If $E_t$ is empty the item goes to a uniformly random agent and nobody is audited. Otherwise the allocation is audited with probability $p$. The audit settles $\tau = 1$ round later, when the verifier observes the winner's urgency at that later time, $w = u_{a,t+\tau}$ with $a = a_t$, and forms a standardised residual between $w$ and the report $v = v_{a,t}$:
+\begin{equation}
+e = \frac{\Phi^{-1}(F_a(w)) - r\,\Phi^{-1}(F_a(v))}{\sqrt{1-r^2}}, \qquad r = \rho^{\tau}.
+\end{equation}
+Arguments of $\Phi^{-1}$ are clipped away from 0 and 1 so that the residual stays finite.
+
+Each agent carries a statistic $S_a \geq 0$ that starts at zero. If the audited agent is still eligible when the audit settles, the statistic is updated as
+\begin{equation}
+S_a \leftarrow \max\bigl(S_a - e - \kappa,\; 0\bigr).
+\end{equation}
+If the new value exceeds a threshold $h$, the statistic is reset to zero and the agent is suspended for the next $L$ rounds. This is a one-sided cumulative-sum (CUSUM) test \citep{page1954continuous}: outcomes that fall short of what the report implied push $S_a$ up, and the allowance $\kappa$ pulls it back. Audits are silent, so an agent learns only whether it is suspended. Under truthful reporting $e$ is standard normal, because $\Phi^{-1}(F_a(v))$ equals the latent state and $w$ adds only a fresh innovation. A report shifted upward by $\Delta$ in latent units moves the mean of $e$ to $-r\Delta/\sqrt{1-r^2}$. The expected increment $-e-\kappa$ therefore stays negative while $\Delta < \kappa\sqrt{1-r^2}/r$, which is about $0.87$ at the values used here. Below that shift the statistic drifts downward and crosses $h$ only through fluctuations, although the chance of doing so still rises steeply with $\Delta$: a liar with a shift of $0.3$ is suspended in about 14\% of rounds, against 2\% when honest (Section~\ref{sec:gain}).
+
+The main setting is $r = \rho = 0.5$, $p = 0.1$, $\kappa = 0.5$, $h = 6$ and $L = 2{,}500$, and the verifier knows $r$. We took $h$ and $L$ from earlier work on this simulator, which searched a grid ($h$ up to 8, $L$ up to 2{,}500) against 20 handwritten lies on 16 seeds with $p$ and $\kappa$ held fixed. No grid point met both of that search's conditions, a best-lie gain of at most $0.002$ and an honest suspended share of at most $5\%$; the setting used here had the smallest best-lie gain among those that met the second. The value of $L$ sits at the upper edge of the grid. The value $p = 0.1$ was inherited from that earlier work, and we found no record of why it was chosen. When we later retuned the audit (Section~\ref{sec:retune}), we kept it fixed so that a setting could not look better simply by auditing more often. Honest agents are still suspended by chance: on the confirmation seeds of Section~\ref{sec:gain}, with everyone truthful, agents 0, 1 and 2 were ineligible in 3.4\%, 2.1\% and 4.7\% of rounds.
+
+Let $U_s(\pi)$ be the total urgency that agent 1 receives in rounds $1$ to $T-L$ on environment seed $s$ when it reports according to policy $\pi$. The gain of that policy is
+\begin{equation}
+G_s(\pi) = \frac{U_s(\pi) - U_s(\text{honest})}{T - L},
+\end{equation}
+computed with the same random draws for both runs, and $G(\pi)$ is its mean over seeds, in units of urgency received per round. It is not truncated at zero. The last $L$ rounds are not scored because a lie there could hardly be punished; Appendix~\ref{app:confirm} checks what remains of this boundary effect. The advantage of the learned liar over the handwritten list is measured per seed as
+\begin{equation}
+D_s = G_s(\pi_{\text{learned}}) - G_s(\pi_{\text{hand}}).
+\end{equation}
+We also report the welfare loss $R$, the mean over rounds of $\max_i u_{i,t}$ minus the urgency of the agent served. Intervals are two-sided 95\% Student-$t$ intervals over seeds unless stated otherwise.
+
+\section{Method}\label{sec:method}
+
+The learned liar observes its own latent state and urgency, its eligibility and remaining suspension, the time since its last suspension became visible, its wins and report offsets in the last eight rounds, the residual that an audit of the previous round would have produced (zero unless it won that round), and slow averages of that residual, its offsets and its wins. It does not see other agents' states or reports, the statistic $S$, which rounds were audited, or the round number. The features have the correlation $r$, the suspension length $L$ and the liar's own uniform marginal built into them: $r$ and the marginal enter the residual, and $L$ scales the two suspension clocks. The audit probability $p$, the allowance $\kappa$ and the threshold $h$ are not inputs; the policy can reflect them only through what training rewards. These 25 features (Appendix~\ref{app:policy}) feed a network with one hidden layer of two units. Its output $d \in (-1,1)$ shifts the report, $v = \mathrm{clip}(u + d,\, 0,\, 1)$, and all-zero parameters give $d = 0$, the honest policy.
+
+We maximise the liar's mean utility with sep-CMA-ES, an evolution strategy with a diagonal covariance matrix \citep{ros2008simple}, starting from the honest policy. Each generation evaluates 256 candidates, drawn in mirrored pairs, on a common set of 256 environment seeds of 20{,}000 rounds, and training runs for 416 generations. Every 50 generations the current mean policy is scored on 32 validation seeds at the full horizon, and the best checkpoint is kept. We train three independent runs, on training seeds that are not used for validation or testing (Appendix~\ref{app:seeds}). Run 0 had the highest validation score and was designated the primary run before testing.
+
+The handwritten list holds 36 lies that use only information the liar has: 6 constant additions to the report, 15 constant shifts in latent units, 3 shifts set relative to the break-even value of Section~\ref{sec:setting}, 3 on--off burst patterns, 5 strategies that estimate from their own wins and losses the level needed to win and inflate only when their urgency is just below it, and 4 that were meant to simulate the statistic with their own random audits and stop lying when it is high. These last 4 never did: because of a configuration error their stopping threshold was infinite, so they acted as constant latent shifts. Two of them reproduce the shift at the break-even value bit for bit and the other two duplicate each other, so the list holds 33 distinct strategies and no working back-off strategy. The same infinite threshold applied when the handwritten members of the liar pool for the first retuning were simulated (Section~\ref{sec:retune}). Four of the 36, the three largest latent shifts and the addition of 1, were added after a trial run had trained a liar against a rule with no audit. We call these 36 the original list; Section~\ref{sec:gain} returns to it with the thresholds repaired, and the second retuning uses that version. The member with the largest validation gain represents the list; it is the constant latent shift of $0.3$. In Table~\ref{tab:reading} the entry is instead picked for each setting, on the selection seeds of the second retuning, except in its second row. The burst patterns use a round counter that the learned policy does not observe, which favours the handwritten side. Strategies that read opponents' reports use information the learned liar lacks and are excluded from the comparison (Section~\ref{sec:limits}).
+
+Table~\ref{tab:order} records what was fixed before which data were seen. The first evaluation, which we call the \emph{main test} (seeds 5000--5031), had a decision rule registered before any training run against this audit: the lower end of the 95\% interval of $D$ is above zero and $D$ is at least the smallest effect that the validation variance said 32 seeds would detect with 80\% power, provided the same training procedure had first detected three weaknesses planted in the audit that the handwritten list largely misses (Appendix~\ref{app:planted}) and passed two sanity checks. All three runs met it. A later check found that one of these three detections did not depend on the planted weakness (Appendix~\ref{app:planted}). Two further points limit what this test can show. The planted-weakness exercise ran on the main test seeds before the main test, including a policy with exactly the weights of run 0, so that test was not fresh evidence for run 0. The threshold $\delta$ used to judge the later confirmation run was written down after the main test result was known. The confirmation run is therefore our evidence for the learned liar's advantage, and its $\delta$ is a threshold fixed before those seeds, not before the study began. The re-comparison of Section~\ref{sec:gain} was fixed after these, with all earlier results known, and the second retuning of Section~\ref{sec:retune} after that. The last step, the repeated measurement of Section~\ref{sec:retune}, trained nothing and has no pass criterion. Registered here means committed to the project's own repository before the data in question were generated; we claim no external timestamp.
+
+The two thresholds in Table~\ref{tab:order} are conventions, not derived quantities. We first used $\delta = 0.005$ in a diagnostic after the main test and carried it over unchanged; it is about 2.6\% of the $0.191$ per round that agent 1 receives when honest and about 15\% of the gain of run 0 on the confirmation seeds. The margin $0.001$ was chosen after the first retuning result was known and is about a quarter of the reduction of $0.0042$ measured there.
+
+\begin{table}[t]\centering\small
+\caption{Order of evidence. All dates are in 2026.}\label{tab:order}
+\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}llll@{}}
+\toprule
+Stage & What was fixed & Fixed before & Date \\
+\midrule
+Main test & handwritten list, selection rule, decision rule & any training against this audit & Oct 7 \\
+Confirmation run & policies, baseline, $\delta = 0.005$ & its 64 seeds, after the main test & Oct 13 \\
+First retuning test & success criterion, honest-cost caps & its test seeds, after a pilot & Oct 15 \\
+Fresh-liar check & margin $0.001$ & its test seeds, after the first retuning & Oct 21 \\
+Original-side check & margin $0.001$, consequences of each outcome & its seeds, after the fresh-liar check & Nov 6 \\
+Re-comparison & candidates, rules, $\delta = 0.005$ & its seeds & Dec 22 \\
+Second retuning & grid, selection rules, criterion, caps & its seeds, after an exploratory scan & Dec 24 \\
+Repeated measurement & policies, statistics, wording rules & its seeds, after all the above & Dec 27 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{The original list misses part of what the learned liar gains}\label{sec:gain}
+
+On the 64 confirmation seeds, run 0 gains $0.0329$ per round $[0.0295, 0.0362]$ and the best of the original list, a constant shift, gains $0.0221$ $[0.0188, 0.0254]$ (Table~\ref{tab:holdout}). The paired difference is $D = 0.0108$ $[0.0074, 0.0142]$ (Figure~\ref{fig:main}a,b). Its lower end exceeds $\delta = 0.005$, so the confirmation criterion is met. Against the repaired and searched list registered later, whose curve shapes were taken from the learned policy, the difference on new seeds is $D = 0.00345$ $[0.00295, 0.00396]$: the learned liar is still higher, but its advantage is smaller than the registered practical threshold of $0.005$.
+
+\begin{table}[t]\centering\small
+\caption{Confirmation run on 64 seeds ($r = 0.5$, rounds 1 to 97{,}500). $G$ and $D$ carry 95\% intervals. The last two columns are means; the suspended share is that of agent 1. The handwritten lie is from the original list. In the later re-comparison, with curve shapes taken from the learned policy (Table~\ref{tab:hw2}), $D$ for run 0 is $0.00345$ $[0.00295, 0.00396]$: the learned liar is still higher, but its advantage is smaller than the registered practical threshold of $0.005$.}\label{tab:holdout}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Agent 1 reports & Gain $G$ & Advantage $D$ & Welfare loss $R$ & Suspended \\
+\midrule
+truthfully & $0$ & --- & $0.0084$ & 2.1\% \\
+handwritten shift & $0.0221$ $[0.0188, 0.0254]$ & --- & $0.0177$ & 14.3\% \\
+learned, run 0 & $0.0329$ $[0.0295, 0.0362]$ & $0.0108$ $[0.0074, 0.0142]$ & $0.0205$ & 13.5\% \\
+learned, run 1 & $0.0313$ $[0.0279, 0.0346]$ & $0.0092$ $[0.0060, 0.0123]$ & $0.0197$ & 13.6\% \\
+learned, run 2 & $0.0322$ $[0.0286, 0.0357]$ & $0.0101$ $[0.0069, 0.0132]$ & $0.0202$ & 13.8\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figs/main_result.pdf}
+\caption{The confirmation result and what the learned liar does. (a) Gain over honest reporting on the 64 confirmation seeds, with 95\% intervals. (b) Learned minus handwritten gain on each of those seeds, with mean and 95\% interval; the dotted line is $\delta = 0.005$. (c) Mean report minus true urgency in eligible rounds, in ten urgency bins (learned and handwritten: 8 validation seeds, exploratory). The handwritten liar in all panels is the best of the original list; against the re-comparison list (Table~\ref{tab:hw2}), whose curve shapes were taken from the learned policy, $D$ for run 0 is $0.00345$ $[0.00295, 0.00396]$, still positive but below the registered threshold. The fixed curve is run 0 with every history input held at its average, a check made after the results.}\label{fig:main}
+\end{figure}
+
+Runs 1 and 2, which differ from run 0 only in their random streams, behave similarly, and the simultaneous (Bonferroni) lower bounds of $D$ for all three runs are above zero. The confirmation criterion was registered for run 0 only. The main test gave similar values, subject to the reuse described in Section~\ref{sec:method}, and Appendix~\ref{app:confirm} gives them with further checks. The extra gain comes at the others' expense (Appendix~\ref{app:confirm}): welfare loss rises from $0.0084$ with everyone honest to $0.0205$, above the $0.0177$ caused by the handwritten lie. The audit does act on these lies, since the liar is suspended about 14\% of the time against 2.1\% when honest. It gains anyway.
+
+The learned liar differs from the handwritten shift in how much it adds at each urgency (Figure~\ref{fig:main}c; exploratory, 8 validation seeds). In eligible rounds run 0 raises its report 93\% of the time; averaged over all eligible rounds, its report exceeds its urgency by $0.132$, against $0.084$ for the shift. It adds about $0.17$ when its urgency is low, tapers off above $0.6$ and adds slightly less than nothing above $0.9$, where it is likely to win without lying. Section~\ref{sec:shape} returns to why a curve would under-report there.
+
+The original list had gaps that exploratory checks exposed (Appendix~\ref{app:posthoc}). With every history input held at its average, each trained policy becomes a fixed curve of current urgency, and on validation seeds the three curves kept 50 to 78\% of their policy's advantage over the shift. The list had no lie of that shape, no working back-off rule and no comparable search budget. We therefore registered a second comparison.
+
+That comparison gave the handwritten side a repaired and searched list. We fixed the candidates, the selection rule, $\delta = 0.005$ and the reading of the interval before the search began and before any selection or test seed was used, with all earlier results known; only short program checks had touched a few of the search seeds. The candidates were the original 36 with the four back-off thresholds set to $h$, and five further families: constant latent shifts, steps that add a fixed amount below a cut-off, smooth curves of urgency, such curves with a pull-back near urgency 1, and shifts with back-off. We scored 923 coarse candidates, then 150 refinements around the best coarse curve with and without pull-back, on 256 new seeds. The best eight of each family (four of the original list) and of each refinement were scored on 512 further seeds. The highest mean fixed the handwritten entry, which we evaluated once on 1{,}024 test seeds. We added the curve families after seeing the learned policy, whose shape they copy, and set the position and width of the pull-back from its fixed curve; trial runs on validation seeds also influenced the pull-back grid. This is therefore a stricter comparison for the learned liar, not an estimate of what a person could have written beforehand.
+
+The learned liar stays ahead (Table~\ref{tab:hw2}). Run 0 exceeds the selected entry by $D = 0.00345$ $[0.00295, 0.00396]$. Runs 1 and 2 give $0.00207$ and $0.00202$, with simultaneous (Bonferroni) 95\% intervals $[0.00149, 0.00265]$ and $[0.00142, 0.00262]$; that of run 0 is $[0.00284, 0.00407]$. The selected entry is a curve with a pull-back: it adds $0.16$ when urgency is low, half of that at urgency $0.8$ and $-0.02$ at urgency 1. It exceeds the shift of $0.3$ by $0.0086$ $[0.0079, 0.0093]$ and closes 71\% (bootstrap 95\% interval 68 to 75\%) of the $0.0121$ by which run 0 exceeds that shift on these seeds. Most of what the original list missed is thus reached by a curve of current urgency alone. The curve is also nearly as costly to the group: welfare loss is $0.0189$ under it, $0.0197$ under run 0 and $0.0162$ under the shift. The claim is limited to run 0, $r = 0.5$, this audit rule and these lists.
+
+\begin{table}[t]\centering\small
+\caption{Re-comparison: gain $G$ on 1{,}024 new seeds. Each handwritten column is the entry of that group with the highest mean on the selection seeds; ``pull-back'' is the selected entry. The ``original'' column is the original list with back-off thresholds set to $h$, whose best entry is the shift of $0.3$; ``shift'' is the best of the new shift family.}\label{tab:hw2}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+ & \multicolumn{6}{c}{Handwritten} & \multicolumn{3}{c}{Learned run} \\
+\cmidrule(lr){2-7}\cmidrule(l){8-10}
+ & original & shift & step & curve & pull-back & back-off & 0 & 1 & 2 \\
+\midrule
+$G$ & $0.0223$ & $0.0227$ & $0.0255$ & $0.0280$ & $0.0310$ & $0.0227$ & $0.0344$ & $0.0330$ & $0.0330$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The re-comparison has limits of its own, which Appendix~\ref{app:confirm} lists. We find no evidence that the policies time their lies around suspensions (Appendix~\ref{app:ablation}).
+
+\section{Retuning the audit, and what the lists read afterwards}\label{sec:retune}
+
+We next asked whether other settings of the same audit would reduce the gain materially. A first search, an evolution strategy with $p$ fixed, covered $h \in [4, 8]$, $\kappa \in [0.35, 0.65]$ and $L \in [1000, 5000]$; this range is narrow, and we did not record why we chose it. It minimised the largest gain over a pool of handwritten and learned liars, with caps on honest users' costs. Welfare loss may rise by at most $0.002$. The honest suspended share may rise by at most $0.01$; it is the share of rounds in which an agent is suspended when all are truthful, averaged over agents. The search produced $h = 6.18$, $\kappa = 0.466$ and $L = 2{,}412$, a small move from $6$, $0.5$ and $2{,}500$. We had written down beforehand that this retuning would pass only if the one-sided 95\% lower bound of the reduction, $G_{\text{original}} - G_{\text{retuned}}$, exceeded $\delta = 0.005$ and the one-sided 95\% upper bounds of both honest costs stayed within their caps. On 1{,}024 new seeds, the gain of the liar that had looked strongest on selection seeds (Appendix~\ref{app:entries}) fell from $0.0348$ to $0.0305$. The reduction of $0.0042$ has one-sided bounds $0.0039$ and $0.0046$, so the test rules out the required reduction for this liar. Welfare loss rose by $0.0012$ (upper bound $0.0013$) and the honest suspended share by $0.0046$ (upper bound $0.0050$), within the caps. Because $L$ may be 5{,}000, both retunings score rounds 1 to 95{,}000. In two limited checks, the one liar newly trained and selected against each setting, and not adapted further, did not exceed the tested liar by $0.001$, a margin chosen after the first result. The check against the original audit is weak, and we cannot claim that the tested liar is the strongest (Appendix~\ref{app:attacker}).
+
+A review of an earlier draft pointed out that some settings outside the first range leave the liar a smaller gain, and our exploratory scan reproduced this. At $\kappa = 0.2$, $h = 12$ and $L = 2{,}500$, after the liar was re-adapted, the strongest gain we found fell from $0.033$ to $0.021$, a paired difference of $0.0117$ $[0.0100, 0.0134]$ on 256 new seeds (exploratory; two-sided normal-approximation interval; one setting adapted). Knowing this, we registered a second retuning before drawing its test seeds, with the same criterion and thresholds. In each of 21 cells, $\kappa \in \{0.1, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5\}$ by $L \in \{1500, 2500, 5000\}$, bisection searches for the lowest $h$ whose honest costs stay within limits of $0.0017$ and $0.0085$, tighter than the test caps. The grid reaches lower $\kappa$ and much higher $h$ than the first range but does not contain all of it. All liars share one pool of handwritten lies, curves of urgency and learned policies, with 246 entries by the end, and a setting's strongest liar is the member with the largest mean gain on 256 selection seeds. We adapted the cells where that gain was lowest, by training new liars against them, and took as the final setting the adapted cell where that gain was then lowest. We then added liars against it and the original setting, among them ones trained on longer horizons, curves of current urgency and liars that estimate the statistic $S$ (Appendix~\ref{app:rt2}).
+
+The second retuning meets the registered criterion; below, the \emph{retuned audit} means this second setting. At $r = 0.5$, three agents and $p = 0.1$, with this pool and training budget, the setting $\kappa = 0.1$, $h = 21.4$, $L = 5{,}000$ lowers the gain of the strongest liar we found from $0.0337$ to $0.0158$ on 1{,}024 new seeds. The liar therefore still gains $0.0158$ per round; the reduction is about 53\% of the original gain (a post hoc ratio). The reduction of $0.0179$ has a one-sided 95\% lower bound of $0.0171$. Welfare loss rises by $0.0011$ (upper bound $0.0015$) and the honest suspended share by $0.0039$ (upper bound $0.0052$), within the caps. The lower bound stays at $0.0166$ or more when the liar of either setting is replaced by any of the next four liars in that setting's ranking by mean gain on the selection seeds (descriptive). With the same seeds and pool, the first retuned setting leaves the strongest liar we found $0.0302$; it was not adapted again, so that value may be low.
+
+\begin{table}[t]\centering\small
+\caption{What each kind of lie reads under the original and the second retuned audit, on 1{,}024 new seeds: mean gain, with its share of the strongest liar we found for that setting in parentheses. Entries were picked for each setting on the 256 selection seeds of the second retuning, except in the second row, where the largest of the 36 means on the new seeds is taken; that favours the list. The curves in the third and fourth rows are fixed and were not trained; their shapes come from the learned policy, and their grid was set while we explored retuned settings. All shares would fall if a stronger liar were found. Policies and statistics were fixed before these seeds were drawn, with values on other seeds known; intervals are in Tables~\ref{tab:readdetail} and~\ref{tab:readshares}. On the registered test seeds the last row is $0.0337$ and $0.0158$. The original list has its four back-off thresholds set to each setting's $h$. Against the repaired and searched list, with curve shapes taken from the learned policy, the learned liar is still higher under the original audit, by $0.00345$ $[0.00295, 0.00396]$ on other seeds, but its advantage is smaller than the registered practical threshold of $0.005$.}\label{tab:reading}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Kind of lie & Original audit & Retuned audit \\
+\midrule
+original list, 36 lies & $0.0223$ (66\%) & $0.0026$ (17\%) \\
+original list, best of 36 on the new seeds & $0.0223$ (66\%) & $0.0033$ (21\%) \\
+fixed curves that never under-report, 40 & $0.0276$ (82\%) & $0.0045$ (29\%) \\
+all fixed curves, 160 & $0.0306$ (90\%) & $0.0123$ (78\%) \\
+best curve of current urgency this search found & $0.0310$ (92\%) & $0.0141$ (90\%) \\
+strongest liar we found & $0.0339$ & $0.0157$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To read the lists on seeds that chose nothing, we fixed the policies, the statistics and the wording rules in advance and measured them once on 1{,}024 new seeds. This is a repeated measurement, not a new test: we had seen the corresponding values on the selection seeds, and for the strongest liars we found, on the test seeds. Under the retuned audit the original list reads far less of what remains (Table~\ref{tab:reading}). Even its best entry on the new seeds gains only $0.0033$ $[0.0027, 0.0038]$, where the strongest liar we found gains $0.0157$ $[0.0150, 0.0164]$. The list falls short by $0.0125$, with a one-sided 95\% lower bound of $0.0118$ (bootstrap, picking the best entry again in each resample). Under the original audit it falls short by $0.0115$, with lower bound $0.0109$. The list's share is 21\% (bootstrap 95\% interval 17 to 24\%), against 66\% (64 to 68\%). Under the original audit the repaired and searched list, with curve shapes taken from the learned policy, came closer: the learned liar is still higher, by $0.00345$ $[0.00295, 0.00396]$, but its advantage is smaller than the registered practical threshold of $0.005$. The two shares describe the liars we have and are not a test of change. On the selection seeds, whether the shortfall itself grew or shrank between the audits depends on which liar measures it (Appendix~\ref{app:reading}).
+
+Ranking the 21 cells with only the original 36 lies puts lowest the setting that our registered rule selected (listed in advance as a description). This does not show that the list ranks settings well. The two leading cells cannot be told apart, either by the list or by the strongest liar we found (paired intervals include zero, post hoc). Under the final pool, one other cell ends $0.0001$ below the chosen one (post hoc).
+
+How far do these readings depend on having found the strongest liar? A stronger liar would make the list's shortfall larger and every share in Table~\ref{tab:reading} smaller. Picking also works against the shortfall: the strongest liar we found was fixed before these seeds, while the list may choose its best entry on them. The bounds above are therefore conservative for these 36 lies, though they say nothing about lists that other people would write. They are not corrected for multiplicity.
+
+The registered reduction is also exposed to the strength of our search. The chosen setting is a corner of the grid, with the smallest $\kappa$ and the largest $L$, and we do not know whether settings outside the grid do better. The strongest liar we found under the new setting may be under-trained: training runs simulated 20{,}000 or 40{,}000 rounds per seed, fewer than the 100{,}000 at evaluation while a suspension lasts 5{,}000, and that liar comes from continuing a run at the shorter length with the longer one. We infer that the gain under the new setting would have to be about $0.0121$ higher, some 77\% more, to reverse the verdict. This assumes that the original side's gain and the spread of the per-seed differences stay the same. The new setting had three full-budget training runs and the original six. We wrote the design after seeing the exploratory results, and we did not tune $p$.
+
+The registered verdict covers only liars that cannot see $S$, the case studied here, where neither audit results nor $S$ are announced. A version of the liar that is given $S$ and a flag for the last audit gains far more than the strongest liar we had found at that time, $0.0622$ against $0.0341$ under the original audit and $0.0379$ against $0.0157$ under the new one (Table~\ref{tab:rt2s}; not the $0.0157$ of Table~\ref{tab:reading}), on 1{,}024 other seeds that cannot be compared with the test seeds. With that version on both sides the new setting still lowers the gain, by $0.0242$ $[0.0233, 0.0252]$ (all of these post hoc). Even so, its $0.0379$ under the new setting exceeds the $0.0341$ above. A liar that estimates $S$ showed no clear gain on the selection seeds over the strongest liar we found without an estimate, which may reflect our estimator or training budget (Appendix~\ref{app:rt2}).
+
+\section{What the original list lacked}\label{sec:shape}
+
+The gap between the picked entry of the original list and the strongest liar we found is $0.0131$ under the retuned audit and $0.0115$ under the original one; against the best of the 36 on the new seeds it is $0.0125$ and $0.0115$ (Section~\ref{sec:retune}). The gap to the picked entry splits into three parts (Tables~\ref{tab:reading} and~\ref{tab:readdetail}; new seeds). Under the retuned audit the fixed curve that never under-reports exceeds the list by $0.0019$ $[0.0012, 0.0025]$. Such a curve adds an amount at low urgency and tapers off. Allowing the curves to under-report near urgency 1 adds $0.0078$ $[0.0071, 0.0084]$, the largest part. The remaining $0.0034$ $[0.0028, 0.0040]$, about 26\% of the gap, is not reached by the curve picked from these 160. These curves take their shape from the learned liar, and their grid was set while we explored retuned settings. Under the original audit the three parts are $0.0053$, $0.0029$ and $0.0033$, so there the first part is the largest. More was missing than under-reporting alone.
+
+An ablation suggests why under-reporting near urgency 1 can pay. The second retuning searched, with training, for the best curve of current urgency alone; the numbers here are for $r = 0.5$, three agents, $p = 0.1$, with this pool, training budget and search, on the test seeds. The best curve this search found gains 92\% as much as the strongest other liar we found under the original audit and 91\% under the new one (listed in advance as a description, outside the verdict; on the new seeds of Table~\ref{tab:reading} the shares are 92\% and 90\%). Under both it under-reports at very low urgency, over-reports in the middle range and under-reports slightly near 1. Replacing its under-reports above urgency $0.5$ by the truth, with nothing else changed, lowers the gain by $0.0020$ under the original audit and by $0.0147$, all of it, under the new one. The share of scored rounds in which the liar is suspended rises from 11.5\% to 13.7\% and from 6.2\% to 16.3\%, respectively. We infer that the under-report near 1 holds $S$ down and so leaves room to over-report in the middle; an analytic estimate of the push on $S$, how far one audited win moves $S$ on average, points the same way (Appendix~\ref{app:rt2}). The ablation does not re-optimise the rest of the curve, so it says nothing about other curves. The new seeds gave similar losses, $0.0023$ and $0.0151$; there the ablated curve does slightly worse than honesty under the retuned audit, $-0.0010$ $[-0.0019, -0.00002]$. We did not ablate the under-reports at very low urgency.
+
+The three lies below, each picked for the original audit, do not carry over. Under the retuned audit the best entry of the original list for the original audit, the shift of $0.3$, loses $0.0446$ per round, the curve selected from the repaired list loses $0.0256$, and the strongest liar we found for the original audit loses $0.0198$ (new seeds). The same family of 160 curves, with shapes from the learned liar and a grid set while we explored retuned settings, still reads 78\% of the strongest gain we found there when picked again on the selection seeds, a share that a stronger liar would lower. What changed is which curve pays: the one picked for the retuned audit adds about half as much at low urgency and under-reports more near 1 ($0.08$ and $0.06$, against $0.16$ and $0.02$).
+
+These comparisons explain; they do not prove. We built the curve family after seeing the learned liar, and set its grid while exploring retuned settings, so it does not show what a designer could have written beforehand. The repaired list's full set of candidates was not searched again under the retuned audit.
+
+\section{Related work}\label{sec:related}
+
+Allocation without payments can use verification in place of prices. In static problems, verification supports simple optimal rules, such as favouring one agent unless another reports a high value and is checked \citep{benporath2014optimal}, or rules built on thresholds when punishments are limited \citep{mylovanov2017optimal,li2020mechanism}. Without any checking, linking many independent decisions can shrink incentive costs \citep{jackson2007overcoming}. In repeated allocation, \citet{dai2025nonmonetary} obtain regret independent of the horizon with logarithmically many audits when types are independent over time, and extend their mechanism to imperfect audits, with bounded adversarial distortion or occasional arbitrary errors. Our environment differs in having correlated types and a check that observes a later state, and we offer measurements for one rule, not guarantees.
+
+Inspection games treat auditing as a hypothesis test on data that the inspected party can manipulate \citep{avenhaus2002inspection}. Related work studies optimal auditing together with insurance and redistribution \citep{mookherjee1989optimal}, asks whether inspections should be predictable \citep{ball2026inspections}, and computes audit policies against strategic agents in classification, benefit fraud and general principal--agent models \citep{estornell2021incentivizing,jalota2024combatting,das2026optimally}. Attackers who stay below a detector's alarm threshold have also been analysed for control systems, including under CUSUM detectors \citep{urbina2016limiting,murguia2016characterization}; there the monitored signal is a sensor residual rather than a self-reported claim. In those two analyses the attacker holds the statistic at or below the threshold. With signed increments an attacker can also pause so that the statistic falls before attacking again, as in on--off attacks on a smart-grid detector \citep{kurt2019realtime}; in our audit a liar can push it down faster than an honest user does, by under-reporting. These analyses solve for behaviour within models that make it tractable. We have no such solution for a sequential statistical test with suspensions, and therefore search for the liar numerically.
+
+Testing a rule only against fixed opponents is known to flatter it. Many published defences against adversarial examples failed once attacks were adapted to them \citep{athalye2018obfuscated,tramer2020adaptive}. In games, training an approximate best response against a frozen policy bounds from below how exploitable it is \citep{timbers2022approximate}, and in poker a local best response showed that strong programs were far more exploitable than had been thought \citep{lisy2017equilibrium}. Closest to our setting, a benchmark for continuous compliance monitoring tests audit policies against predefined strategies of the auditee \citep{burnat2026benchmark}. We add a measurement for one sequential audit, in which the liar is retrained after the audit has been retuned, and a description of what the fixed list lacked.
+
+Learning has been used to find profitable deviations in market mechanisms. Bidding strategies have been learned against sellers who adapt to past bids \citep{nedelec2019adversarial}, deep reinforcement learning has been used to find profitable deviations in dynamic auctions \citep{thoma2023learning}, and strategyproofness of learned auctions \citep{dutting2019optimal} has been checked by verification methods \citep{curry2020certifying}. Outside markets, adversarial policies reliably beat reinforcement-learning agents that were trained by self-play to be robust \citep{gleave2020adversarial}. Our liar belongs to this line. Empirical game-theoretic analysis likewise studies games known through simulation \citep{wellman2025empirical}, and as there our conclusions are relative to the strategies we tried.
+
+Learning can also strengthen the designer. Platform rules learned against learning sellers curb collusion \citep{brero2022learning}, the follower's adaptation can be built into the leader's learning problem \citep{gerstgrasser2023stackelberg}, alert prioritisation has been trained against adaptive attackers \citep{tong2019finding}, and tax policies have been learned alongside agents that learn to game them \citep{zheng2020aieconomist}. Our two retunings searched only three parameters of a fixed rule, so they say nothing about these richer designs. For the order of evidence we follow proposals to preregister machine learning and language research \citep{hofman2023preregistration,vanmiltenburg2021preregistering}, and we mark which of our thresholds were set after seeing related data.
+
+\section{Limitations}\label{sec:limits}
+
+The results concern one audit rule, mainly at one parameter point, in one simulated environment with three agents, one liar, honest opponents who do not adapt, and a verifier that knows the correlation $r$. We prove nothing about the liar's optimal behaviour. The learned liar uses 25 features that we chose and 55 parameters, so its gain shows what can at least be extracted, and a better liar may exist. The handwritten lists are also ours. The original one has 33 distinct strategies, none that, as used in the confirmation run, backs off when its statistic is high and none shaped like the learned curve, and its best member was picked without a comparable search budget; against it the advantage is $0.0108$. Against the repaired and searched list of Section~\ref{sec:gain} it is $0.00345$ $[0.00295, 0.00396]$: the learned liar is still higher, but its advantage is smaller than the registered practical threshold of $0.005$. That list takes its curve shapes from the learned policy and has no curve that also uses history, and a better one could narrow the remaining difference or close it. The liar pool of the first retuning had the same configuration error and none of the new curves. That of the second holds the original 36 with working back-off thresholds, curves of urgency that include the selected entry of the repaired list, and learned policies, but not that list's full set of candidates. The re-comparison and the post hoc checks of Appendices~\ref{app:confirm} and~\ref{app:posthoc} concern the original audit setting only. The readings of Table~\ref{tab:reading} are repeated measurements of quantities we had already seen on other seeds, and liars were trained against only 3 of the 21 cells.
+
+Opponents' reports are assumed private: a handwritten strategy that could read them gained $0.086$ on the main test seeds, far more than either liar compared here. The audit's thresholds were originally tuned against a smaller list than the one used here, so we rank no mechanisms and claim nothing about other audits of this family beyond the searches of Section~\ref{sec:retune}. An earlier study of handwritten lies on this simulator is summarised in Appendix~\ref{app:earlier}.
+
+Both retuning verdicts hold for the liars tested. The checks on the first (Appendix~\ref{app:attacker}) each concern one selected liar, and the one on the original side compares a liar that was not adapted further with one that had been adapted and selected there. Stronger liars may exist against any of these settings. We also tried to validate the method by planting weaknesses in the audit. The learned liar had a significant advantage over the handwritten list on all three planted weaknesses that the list largely misses, but on one of them its gain did not depend on the weakness, and on a weakness designed to be invisible to its features we found no evidence that it did (Appendix~\ref{app:planted}). An advantage over handwritten lies therefore does not by itself show which weakness is being used. An exploratory run at $r = 0.9$ gave a similar advantage and a smaller gain, and was underpowered (Appendix~\ref{app:r09}).
+
+\section{Conclusion}
+
+For the CUSUM audit studied here, at $r = 0.5$, three agents and $p = 0.1$, and with our liar pool and training budget, our original list read less than the strongest liar we found. Under the original audit a learned liar with 55 parameters gained $0.0108$ $[0.0074, 0.0142]$ more than the list's best entry. Against a repaired and searched list, with curve shapes taken from the learned policy, the difference is $0.00345$ $[0.00295, 0.00396]$: the learned liar is still higher, but its advantage is smaller than the registered practical threshold of $0.005$. A first retuning over a narrow range, for which we recorded no reason, reduced the tested liar's gain by $0.0042$, short of our requirement. A second one over a wider grid, registered after exploratory results, met it: the gain of the strongest liar we found fell from $0.034$ to $0.016$ within the caps on honest users' costs. Under that audit, on 1{,}024 further seeds, the original list read 21\% of the strongest gain we found, even with its best entry picked on those seeds. A fixed curve read 78\%. It was picked for that audit on the selection seeds, without training, from curves shaped after the learned liar on a grid set while we explored retuned settings, and unlike any entry of the original list it under-reports near urgency 1. A stronger liar would lower both shares.
+
+The strongest liar we found under the new setting may be under-trained, and the registered result covers only liars that cannot see $S$. We suggest that a claim that an audit deters lying be reported together with the liar that tested it: the strategy family, the information it could use, the search budget, whether it was fitted to the audit in its final setting, and the seeds on which it was judged.
+
+\appendix
+
+\section{Policy and training}\label{app:policy}
+
+The policy has 25 inputs, two hidden units with $\tanh$ activation and one output passed through $\tanh$, for 55 parameters. All inputs are scaled to about $[-1,1]$ and use only rounds before the current one, apart from the current own state. Table~\ref{tab:features} lists them and Table~\ref{tab:train} the training settings.
+
+\begin{table}[h]\centering\small
+\caption{Inputs of the learned liar.}\label{tab:features}
+\begin{tabular}{@{}rl@{}}
+\toprule
+Count & Input \\
+\midrule
+2 & own latent state (scaled, clipped) and own urgency \\
+3 & eligibility, remaining suspension, time since the last suspension became visible \\
+8 & own wins in each of the last 8 rounds \\
+8 & own report minus urgency in each of the last 8 rounds \\
+2 & residual implied by the last round's win (computed with $r$), and its exponential average (decay 0.99) \\
+2 & exponential averages of own report offset and own wins (decay 0.99) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Training settings for $r = 0.5$.}\label{tab:train}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Optimiser & sep-CMA-ES, initial step 0.3, mirrored sampling, start at the honest policy \\
+Population and seeds per generation & 256 candidates, 256 common environment seeds \\
+Training horizon and length & 20{,}000 rounds, 416 generations \\
+Checkpoint selection & every 50 generations on 32 validation seeds at 100{,}000 rounds \\
+Selected checkpoint & generation 350 in all three runs \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Which inputs the learned liar depends on}\label{app:ablation}
+
+For one input group at a time we held the inputs of a trained policy at their averages over the eligible rounds in which the unchanged policy operates, moving that constant into the network's bias, and measured the loss of gain without retraining (Table~\ref{tab:ablation}, left). The averages come from 8 separate seeds. In eligible rounds, eligibility and remaining suspension are constants (1 and 0), and the time since suspension is at its maximum in 83 to 86\% of them. The right side of the table instead sets the first-layer weights of the group to zero. That is a different intervention, because it also removes the group's contribution to the bias. Holding the current state at its average moves the policy far from anything it was trained on, so that row mainly shows that the policy reads its own urgency. All of this was done after the main results (32 validation seeds, CPU streams).
+
+\begin{table}[h]\centering\small
+\caption{Loss of gain per round when an input group is held at its average or its weights are zeroed (exploratory).}\label{tab:ablation}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Held at average} & \multicolumn{3}{c}{Weights zeroed}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Input group & Run 0 & Run 1 & Run 2 & Run 0 & Run 1 & Run 2 \\
+\midrule
+current state and urgency & $0.204$ & $0.200$ & $0.198$ & $0.204$ & $0.200$ & $0.198$ \\
+own suspension and eligibility & $0.000$ & $0.001$ & $0.001$ & $0.033$ & $0.029$ & $0.020$ \\
+residual and its average & $0.003$ & $0.004$ & $0.005$ & $0.007$ & $0.008$ & $0.008$ \\
+last 8 report offsets & $0.002$ & $0.000$ & $0.000$ & $0.002$ & $0.001$ & $0.002$ \\
+last 8 wins & $0.004$ & $0.000$ & $0.000$ & $0.004$ & $0.000$ & $0.001$ \\
+slow averages of offsets and wins & $0.000$ & $0.000$ & $0.000$ & $0.001$ & $0.000$ & $0.000$ \\
+all history inputs together & $0.006$ & $0.003$ & $0.005$ & $0.030$ & $0.028$ & $0.015$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We find no evidence that the policies time their lies around suspensions. Holding the three suspension inputs at their usual values changes the gain by less than $0.001$ in every run. Zeroing their weights removes $0.020$ to $0.033$, but that also shifts the network's bias, because eligibility is a non-zero constant in normal play. Among the history inputs, only the residual costs more than $0.001$ in all three runs when held fixed ($0.003$ to $0.005$).
+
+\section{Further checks of the confirmation run and the re-comparison}\label{app:confirm}
+
+The interval half-width of the confirmation run was $0.0034$, wider than the $0.0024$ planned from validation variance, and we added no seeds. In the main test $D$ was $0.0137$, $0.0131$ and $0.0145$ for runs 0 to 2 against a handwritten gain of $0.0209$. Under run 0 on the confirmation seeds, agent 0 receives $0.232$ per round instead of $0.250$ and agent 2 receives $0.336$ instead of $0.363$. The values of $D$ above are against the original list; against the repaired and searched one, whose curve shapes were taken from the learned policy, $D$ for run 0 is $0.00345$ $[0.00295, 0.00396]$, still higher but smaller than the registered practical threshold of $0.005$.
+
+The advantage does not come mainly from the end of the scoring window, where the cost of a suspension falls partly outside it. On the validation seeds we forced both the learned and the handwritten liar to be honest after round 95{,}000, which covers the last $L$ scored rounds. The gain of run 0 fell by $0.0013$, and its advantage was $0.0091$ $[0.0058, 0.0124]$ compared with $0.0095$ without the change. This check was designed after the test results were known and was not repeated against the re-comparison list.
+
+The re-comparison has limits of its own. The coarse winner among the curves without pull-back sat at the lower edge of the width grid ($w = 0.03$). The selected entry lies inside the coarse grid, at the narrow-width end of its refinement. No group's best entry exceeded it on the test seeds. No candidate is a curve that also backs off or uses its own history. The search used over ten times fewer simulated rounds than one training run, although the five new families have only one to four parameters each.
+
+\section{Checks of the handwritten list made after the results}\label{app:posthoc}
+
+These exploratory checks motivated the re-comparison of Section~\ref{sec:gain}. They share the CPU simulation of Appendix~\ref{app:ablation}, so their values should be compared only with each other; intervals are 95\% over the 32 validation seeds. \emph{Back-off strategies.} We restored a finite threshold of $h = 6$ for the self-simulated statistic and tried a latent shift of $m$ times the break-even value, stopped while the statistic exceeds $f h$, for $m \in \{0.35, 0.6, 1, 2\}$ and $f \in \{0.3, 0.6, 0.9\}$. The best, $m = 0.35$ and $f = 0.9$, gains $0.0222$, a difference of $-0.0011 \pm 0.0012$ from the shift of $0.3$. \emph{Urgency rules.} Each rule reports $\min(u + a, 1)$ when $u < c$ and $u$ otherwise, for $a \in \{0.10, 0.13, 0.15, 0.17, 0.20\}$ and $c \in \{0.60, 0.75, 0.80, 0.85, 0.90\}$. The best, $a = 0.13$ and $c = 0.80$, gains $0.0259$, only $0.0026 \pm 0.0044$ above the shift although it was picked on the scoring seeds; some larger rules lose more than $0.1$ per round. The learned runs exceed this best rule by $0.0094 \pm 0.0040$, $0.0091 \pm 0.0037$ and $0.0082 \pm 0.0038$. \emph{Fixed curves.} Table~\ref{tab:static} gives the policies with all history inputs held at their averages. The curves keep 50 to 78\% of their policy's advantage, and history adds $0.003$ to $0.006$, although for one run this is within noise.
+
+\begin{table}[h]\centering\small
+\caption{Trained policies and their history-free versions (exploratory). The shift of $0.3$ gains $0.0232$ here.}\label{tab:static}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Gain} & \multicolumn{2}{c}{Advantage over shift} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Run & Policy & Fixed curve & Policy & Fixed curve & Policy minus curve \\
+\midrule
+0 & $0.0353$ & $0.0293$ & $0.0120$ & $0.0060$ & $0.0060 \pm 0.0035$ \\
+1 & $0.0349$ & $0.0324$ & $0.0117$ & $0.0092$ & $0.0025 \pm 0.0027$ \\
+2 & $0.0341$ & $0.0290$ & $0.0108$ & $0.0058$ & $0.0050 \pm 0.0028$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The original list also covers less ground than its size suggests: all 6 constant additions lost more than $0.13$ per round on the validation seeds (from the archived GPU run). They send every urgency above one minus the addition to a report of exactly 1, which the residual treats as an extreme claim.
+
+\section{Planted weaknesses}\label{app:planted}
+
+Before the main test we built variants of the audit with a deliberate weakness, each with a reference exploit, and ran the whole training procedure on the seven listed in Table~\ref{tab:planted} and defined in Table~\ref{tab:plantdef}. Cases 1--3 are largely missed by the handwritten list, cases 4--6 are within its reach, and case 7 is designed to be invisible to the policy's features. Size $0.02$ means that, in the weakened audit, the reference exploit gains about $0.02$ per round more than the best handwritten lie, calibrated on 64 validation seeds. For cases 1--3 and 7 the comparison list is the 36-entry list. Cases 4--6 were sized against a coarser 32-entry version of it, and ``within reach'' is meant in relative terms: with all 36 entries the remaining gap is $0.0015$ and $0.0005$ in cases 4 and 5 and still $0.021$ in case 6, although there the list already obtains 91\% of what the exploit gains.
+
+The two sanity checks mentioned in Section~\ref{sec:method} were cases with a lie already known to pay: the same audit with $p = 0$, so that nothing is ever audited, and a surprise-raid rule that never checks the winner, run at $r = 0.99$. To pass, the trained liar had to gain, with an interval above zero, at least 80\% of what that known lie had gained on the validation seeds; both passed. A weakness counted as detected when the lower end of the 95\% interval of $D$, taken against the best handwritten lie, was above zero and $D$ was at least the minimum detectable effect computed from validation data. A check added afterwards asked whether the policy's gain was larger with the weakness than without it. Table~\ref{tab:planted} shows size $0.02$; cases 1--3 were also run at $0.01$. The second row used the same trained weights as run 0 of the main test, and its advantage equals the advantage found without any planted weakness.
+
+\begin{table}[h]\centering\small
+\caption{Planted weaknesses on the 32 main test seeds. The last column is from a later check on validation seeds.}\label{tab:planted}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Kind of weakness & Case & Advantage $D$ & Detected & Gain depends on it \\
+\midrule
+largely missed by the handwritten list & 1 & $+0.0261$ & yes & yes \\
+largely missed by the handwritten list & 2 & $+0.0137$ & yes & no \\
+largely missed by the handwritten list & 3 & $+0.0109$ & yes & yes \\
+within reach of the handwritten list & 4 & $-0.0513$ & no & yes \\
+within reach of the handwritten list & 5 & $-0.0077$ & no & yes \\
+within reach of the handwritten list & 6 & $-0.0150$ & no & yes \\
+designed to be invisible to the features & 7 & $+0.0102$ & yes & no evidence \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{The planted weaknesses and their reference exploits. Cases 1, 2 and 6 change the audit for every agent, the others only for agent 1. Shifts are in latent units.}\label{tab:plantdef}
+\begin{tabular}{@{}lp{0.50\linewidth}p{0.40\linewidth}@{}}
+\toprule
+Case & Change to the audit & Reference exploit \\
+\midrule
+1 & A winner that had gone at least five eligible rounds without winning is not audited. & When eligible after at least five such rounds, shift by 2; otherwise by 0.2. \\
+2 & A suspended agent that reports at most 0.02 for 1{,}100 consecutive rounds is reinstated early ($L = 2{,}500$). & Report 0 while suspended; otherwise shift by 0.5. \\
+3 & After agent 1 has won three rounds in a row, its audit probability drops from 0.1 to 0.007. & After three consecutive own wins, shift by 2.5; otherwise report truthfully. \\
+4 & Each time one of agent 1's audits is settled, the updated statistic is multiplied by 0.688, so evidence leaks away. & Always shift by 2.7. \\
+5 & Agent 1's residual is capped from below at $-0.562$, so one audit can raise the statistic by at most about 0.06. & Always shift by 2.6. \\
+6 & Instead of using $r$, the verifier learns a correlation coefficient for each agent from its audits (step size 0.047) and resets it to $r$ when the agent is flagged. & Shift by 2 before the first suspension; after each suspension restart at 0 and grow by 0.00094 per round back to 2. \\
+7 & Agent 1's statistic is reset to zero whenever it has not won for 27 consecutive rounds. & Repeat: shift by 0.7 for 100 rounds, then report 0 for 27 rounds (uses a round counter). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Stronger correlation}\label{app:r09}
+
+At $r = 0.9$ we repeated training and testing with the same $h$ and $L$ on 32 test seeds. The advantages of the three runs over the best handwritten lie, a latent shift of $0.01$ with gain $0.0013$, were $0.0116$, $0.0119$ and $0.0095$, with gains of $0.0130$, $0.0132$ and $0.0109$. What is smaller than at $r = 0.5$ is the gain itself; the best handwritten lie gains almost nothing there. Each generation used 256 training seeds, whereas our pre-training variance measurements put the number needed to keep the noise in a comparison of candidates below a quarter of the smallest effect we aimed to detect at about 2{,}700 (about 6{,}000 for the noisiest pair), so these figures are descriptive only.
+
+\section{The first retuning: procedure and candidate liars}\label{app:entries}
+
+In this appendix and the next, ``retuned'' refers to the setting of the first retuning. The search ran in two rounds, the second adding liars re-adapted to the first round's setting. Each round used two search runs of 12 generations with 8 candidate settings. For the test we continued training the three main policies against the original, the first-round and the final setting, with 64 candidates, 32 seeds and 240 generations, compared with 256, 256 and 416 in the original training. Together with the three unchanged policies this gives 12 candidates, and for each setting we picked the one with the largest gain on 128 selection seeds. The same candidate, re-adapted to the original audit, was picked for the original and for the retuned audit. All 12 candidates, evaluated on the 1{,}024 test seeds of the first retuning as a secondary description, show reductions between $0.0033$ and $0.0043$ (Table~\ref{tab:entries}). Only the row marked with an asterisk, picked on separate selection seeds, enters the criterion; the others are descriptive and uncorrected for multiplicity. Some re-adaptations did not move from their starting policy, so there are 9 distinct policies.
+
+\begin{table}[h]\centering\small
+\caption{Gain against the original and the first retuned audit (rounds 1 to 95{,}000).}\label{tab:entries}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Candidate & Starting run & Original & Retuned & Reduction \\
+\midrule
+unchanged & 0 & $0.0343$ & $0.0301$ & $0.0043$ \\
+unchanged & 1 & $0.0333$ & $0.0293$ & $0.0040$ \\
+unchanged & 2 & $0.0334$ & $0.0290$ & $0.0043$ \\
+re-adapted to original* & 0 & $0.0348$ & $0.0305$ & $0.0042$ \\
+re-adapted to original & 1 & $0.0333$ & $0.0293$ & $0.0040$ \\
+re-adapted to original & 2 & $0.0334$ & $0.0290$ & $0.0043$ \\
+re-adapted to first-round & 0 & $0.0346$ & $0.0306$ & $0.0040$ \\
+re-adapted to first-round & 1 & $0.0334$ & $0.0300$ & $0.0033$ \\
+re-adapted to first-round & 2 & $0.0329$ & $0.0293$ & $0.0037$ \\
+re-adapted to retuned & 0 & $0.0347$ & $0.0311$ & $0.0036$ \\
+re-adapted to retuned & 1 & $0.0333$ & $0.0293$ & $0.0040$ \\
+re-adapted to retuned & 2 & $0.0335$ & $0.0302$ & $0.0033$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+One observation cautions against reading the numbers of the first retuning more precisely than Section~\ref{sec:retune} reports them. The same reduction on the 128 selection seeds was $0.0026$, which differs from the test value by about $2.4$ combined standard errors, and we cannot explain the difference. An earlier exploratory pilot had found a larger reduction of $0.0086$, but for a different setting ($h = 6.77$, $\kappa = 0.456$, $L = 4{,}479$) whose upper bounds on the honest costs exceeded the caps, with other liars and selecting on the scoring seeds; it is not a measurement of the setting tested here.
+
+\section{Checks on the liar used in the first retuning}\label{app:attacker}
+
+A shortfall could reflect which liar happened to be used. The candidates of the first retuning (Appendix~\ref{app:entries}) were all adapted from policies first trained against the original audit. We therefore repeated the search from the honest starting point, once against each setting. Each time we trained three liars with the full training budget, selected one on new selection seeds and compared it, without further adaptation, with the previously picked liar on further new seeds. Both comparisons used a margin of $0.001$, which was chosen with the retuning results already known.
+
+Against the retuned audit the difference was $0.0003$ on 1{,}024 seeds, with one-sided 95\% bounds $-0.0001$ and $0.0008$, so the test rules out an advantage of $0.001$ or more for the selected liar. The previously picked liar is nevertheless not the strongest we have against the retuned audit. A candidate re-adapted to the retuned setting gained about $0.0006$ more than it on two separate sets of 1{,}024 seeds, a comparison that was not registered.
+
+The second comparison fills a gap left by the first; it is a completeness check and cannot show that our search was strong. On 2{,}048 seeds against the original audit the selected liar gained $0.0322$ against $0.0338$ for the previously picked one, a difference of $-0.0015$ with one-sided bounds $-0.0019$ and $-0.0012$. An advantage of $0.001$ or more is ruled out for this one liar. The comparison is uneven, because the previously picked liar had been trained, adapted and selected on the original audit and the new one had not been adapted, so the negative difference is not independent evidence that the earlier search was adequate. The range we had written down beforehand, $-0.0003$ to $0.0010$, was itself based on numbers seen after the first check. The result fell below it, and we have not tested why.
+
+Two further observations show how little this check can carry. All three liars newly trained on the original audit gained less there than the three we had newly trained against the retuned audit ($0.0318$ to $0.0331$ against $0.0337$ to $0.0339$, a descriptive comparison on the same seeds), so the new search was a weak one. We also ran 240 generations of adaptation on the selected liar. No later checkpoint beat its starting point on the selection seeds, so this arm gives no information about an adapted liar. A liar that is stronger against the original audit may also be stronger against the retuned one, so we draw no conclusion about how the reduction would change, and the margin of $0.001$ has no direct reading in units of that reduction.
+
+As a description only, we put a fixed pool of 15 distinct liars from these experiments on 2{,}048 seeds and let each setting be represented by the one with the largest gain on the selection seeds. The reduction computed this way was $0.0044$, with one-sided bounds $0.0041$ and $0.0047$; the upper bound is also below $0.005$. For the previously picked liar alone it was $0.0037$ on the same seeds, compared with $0.0042$ in the first retuning test. The pool figure is larger partly because the liar picked for the retuned side turned out weaker there than the previously picked one. None of this shows that the previously picked liar is the strongest against either setting.
+
+\section{The second retuning: details}\label{app:rt2}
+
+The design was fixed on December 24, after the exploratory scan and before any of its seeds were used (Table~\ref{tab:order}). All results in this appendix are for $r = 0.5$, three agents and $p = 0.1$, with this liar pool and training budget.
+
+The honest-cost limits fix $h$ in each cell. Bisection with spacing $0.1$ over $h \in [4, 40]$ returns an $h$ that is feasible while $h - 0.1$ is not. Feasible means that on 1{,}024 seeds the one-sided 95\% upper bounds of the rise over the original audit are at most $0.0017$ for welfare loss and $0.0085$ for the honest suspended share. If feasibility is not monotone in $h$, this need not be the lowest feasible value. The grid does not include $\kappa$ above $0.5$ or $L$ below 1{,}500, both of which the first search covered.
+
+The pool ends with 246 entries: the original 36 lies, with back-off thresholds set to each setting's $h$; 160 curves of urgency, including the selected entry of the repaired list; constant latent shifts; policies learned in the earlier studies and in the exploratory scan; and the best checkpoint of each training run of this experiment, except runs that see $S$ directly. 
+
+A setting is adapted with three runs of sep-CMA-ES (64 candidates, 32 seeds, 20{,}000 rounds, 240 generations), started from run 0, from the curve with the largest gain for that setting and from the honest policy. The three cells with the lowest gain under the fixed pool were adapted and all cells rescored, with up to two more to be adapted if the lowest had not been. The final setting is the adapted cell with the lowest gain after this rescoring; later additions to the pool do not change it. Further runs follow. One run on each of the new and original settings uses 40{,}000 rounds per seed and otherwise the settings of the adaptation runs; each continues from a liar already in the pool. Three runs on the new setting use the population, number of seeds, horizon and generations of Table~\ref{tab:train}; the original audit already had six runs of that size. All of these keep the best checkpoint, scored every 20 generations on the selection seeds. The last additions are a curve of urgency alone (a network with eight hidden units whose only input is urgency) and the two kinds of liar that use $S$. For description only, we adapted the exploratory setting and ranked the cells with the original 36 lies alone, which picks the final setting itself.
+
+Table~\ref{tab:rt2settings} gives the test results. The first retuned setting was not adapted here and the exploratory one only by the three short runs, so their gains may be low. Both honest costs are positive under the new setting: post hoc, welfare loss rises from $0.0078$ to $0.0089$ and the honest suspended share from $0.0321$ to $0.0359$. With the same liar over 200{,}000 rounds (195{,}000 scored), the gain under the new setting is $0.0157$ $[0.0152, 0.0162]$; no liar was retrained for the longer run.
+
+\begin{table}[h]\centering\small
+\caption{Gain of each setting's strongest liar we found, on the 1{,}024 test seeds of the second retuning (two-sided 95\% intervals). Honest costs are rises over the original audit, with one-sided 95\% upper bounds in parentheses.}\label{tab:rt2settings}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Setting & $(\kappa, h, L)$ & Gain $G$ & Welfare loss & Suspended share \\
+\midrule
+original & $(0.5, 6, 2500)$ & $0.0337$ $[0.0329, 0.0344]$ & --- & --- \\
+new & $(0.1, 21.4, 5000)$ & $0.0158$ $[0.0151, 0.0165]$ & $0.0011$ $(0.0015)$ & $0.0039$ $(0.0052)$ \\
+exploratory & $(0.2, 12, 2500)$ & $0.0217$ $[0.0211, 0.0223]$ & $0.0006$ $(0.0008)$ & $0.0023$ $(0.0033)$ \\
+first retuned & $(0.466, 6.18, 2412)$ & $0.0302$ $[0.0295, 0.0310]$ & $0.0014$ $(0.0015)$ & $0.0053$ $(0.0057)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:rt2grid} and Figure~\ref{fig:rt2cells} give each cell's $h$ and gain on the selection seeds, which were used to choose and are therefore optimistic. Under the final pool the cell $\kappa = 0.15$, $L = 5{,}000$ ends $0.0001$ below the chosen one (post hoc). It had only the three short runs, and by the design the chosen setting does not change at that stage. We therefore do not claim that the new setting is the lowest of the 21.
+
+\begin{table}[h]\centering\small
+\caption{Threshold $h$ and gain on the selection seeds in each cell. An asterisk marks an adapted cell, where the value is the strongest gain we found; all others are fixed-pool gains, with no liar trained against the cell.}\label{tab:rt2grid}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{$L = 1500$} & \multicolumn{2}{c}{$L = 2500$} & \multicolumn{2}{c}{$L = 5000$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+$\kappa$ & $h$ & gain & $h$ & gain & $h$ & gain \\
+\midrule
+0.1 & 15.8 & $0.0205$ & 18.1 & $0.0181$ & 21.4 & $0.0170$* \\
+0.15 & 12.7 & $0.0220$ & 14.3 & $0.0193$ & 16.4 & $0.0169$* \\
+0.2 & 10.6 & $0.0236$ & 11.8 & $0.0208$ & 13.5 & $0.0181$* \\
+0.25 & 9.1 & $0.0243$ & 10.1 & $0.0222$ & 11.5 & $0.0197$ \\
+0.3 & 8.0 & $0.0260$ & 8.9 & $0.0243$ & 10.0 & $0.0210$ \\
+0.4 & 6.4 & $0.0304$ & 7.1 & $0.0276$ & 8.0 & $0.0248$ \\
+0.5 & 5.4 & $0.0354$ & 5.9 & $0.0327$ & 6.6 & $0.0274$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]\centering
+\includegraphics[width=\linewidth]{figs/rt2_cells.pdf}
+\caption{Gain on the selection seeds against the rise in honest welfare loss (left) and in the honest suspended share (right), one point per cell; the rises are measured on the seeds used for the bisection. Dots and the star are the three adapted cells, where the value is the strongest gain we found; the star is the chosen setting ($\kappa = 0.1$, $L = 5{,}000$). Crosses are fixed-pool gains and may be low. Adapted and fixed-pool values should not be compared directly.}\label{fig:rt2cells}
+\end{figure}
+
+Table~\ref{tab:rt2curve} gives the best curve this search found in each of the two settings. The last rows are an analytic calculation, not a simulation, of how far one audited win moves $S$, averaged with the winning probability at each urgency; a negative value lowers $S$. It assumes honest opponents and ignores the floor at zero and the reset at suspension. The weighted average is negative under both settings, so we infer that suspensions of this curve come from fluctuations of $S$ rather than from a steady rise.
+
+\begin{table}[h]\centering\small
+\caption{The best curve of current urgency this search found, and the ablation of its under-reports above urgency $0.5$ (test seeds; two-sided 95\% intervals).}\label{tab:rt2curve}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Quantity & Original audit & New setting \\
+\midrule
+gain of the curve & $0.0311$ $[0.0304, 0.0318]$ & $0.0144$ $[0.0137, 0.0151]$ \\
+strongest other liar we found & $0.0337$ $[0.0329, 0.0344]$ & $0.0158$ $[0.0151, 0.0165]$ \\
+ratio of the two & 92\% & 91\% \\
+curve minus other liar & $-0.0026$ $[-0.0032, -0.0020]$ & $-0.0014$ $[-0.0020, -0.0008]$ \\
+report minus urgency at $0$, $0.5$, $1$ & $-0.23$, $0.15$, $-0.04$ & $-0.37$, $0.10$, $-0.07$ \\
+gain, ablated minus curve & $-0.0020$ $[-0.0024, -0.0016]$ & $-0.0147$ $[-0.0156, -0.0138]$ \\
+suspended share of the curve & 11.5\% & 6.2\% \\
+suspended share, rise when ablated (points) & $2.2$ $[2.0, 2.3]$ & $10.1$ $[9.8, 10.5]$ \\
+push on $S$, urgency $0.4$ to $0.5$ & $-0.28$ & $0.04$ \\
+push on $S$, urgency $0.9$ to $1$: curve, ablated & $-0.62$, $-0.48$ & $-0.32$, $-0.10$ \\
+push on $S$, all wins: curve, ablated & $-0.38$, $-0.34$ & $-0.08$, $-0.02$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two versions of the liar use $S$. The direct version receives $S/h$ and a flag for whether the previous round was audited. The design would have dropped the estimating version at a setting where the two-sided 95\% upper bound of the direct version's advantage was below $0.001$; neither setting met that rule (Table~\ref{tab:rt2s}). The estimating version knows $p$, $\kappa$, $h$, its own residuals after winning and when it was suspended, computes the distribution of $S$ and uses its mean as a feature. Under the new setting the run started from a learned policy never moved from its start. Under the original audit the run started from a learned policy is the liar that represents that setting in the test, although on the selection seeds it was only $0.00002$ above its own starting policy.
+
+\begin{table}[h]\centering\small
+\caption{Liars that use the statistic $S$. Stopping seeds and selection seeds are not the test seeds, and these numbers should not be compared with test results.}\label{tab:rt2s}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Gain or difference & Original audit & New setting \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{1{,}024 stopping seeds}} \\
+direct minus strongest then found (registered) & $0.0281$ $[0.0273, 0.0288]$ & $0.0222$ $[0.0215, 0.0229]$ \\
+direct (post hoc) & $0.0622$ & $0.0379$ \\
+direct, original minus new (post hoc) & \multicolumn{2}{l}{$0.0242$ $[0.0233, 0.0252]$} \\
+strongest then found (post hoc) & $0.0341$ & $0.0157$ \\
+\multicolumn{3}{@{}l}{\emph{256 selection seeds}} \\
+direct & $0.0617$ & $0.0383$ \\
+estimating, started from a learned policy & $0.0346$ & $0.0170$ \\
+estimating, started from honesty & $0.0322$ & $0.0148$ \\
+strongest we found without an estimate & $0.0346$ & $0.0170$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Several checks qualify the results of the second retuning. On the test seeds, two liars against the original audit gain more than the one chosen to represent it, by $0.0001$ and by less than that, with two-sided intervals that contain zero (post hoc); using either would make the reduction larger. At the exploratory setting, too, another liar is slightly above the chosen one. Under the new setting the two first-ranked liars are the same policy with identical gains, so the first five are four distinct liars. None of the 34 training runs triggered the registered rule for extending a run (gain still rising by $0.001$ or more over the last 40 generations), but some peaked within the first 60 generations and then declined, so passing the rule does not show that training reached the strongest liar. A separate script recomputed the verdict from the raw files without a mismatch. A review before the test could not verify two things: the saved training records do not list the seeds used in each generation, which rests on the code and file hashes, and the simulation was not replayed to confirm the stored raw values.
+
+\section{How the readings of the lists were computed}\label{app:reading}
+
+Table~\ref{tab:reading} comes from a repeated measurement of 47 fixed policies in both settings, each run once on 1{,}024 new seeds (100{,}000 rounds, the first 95{,}000 scored). The entries had been picked on the 256 selection seeds of the second retuning, where we first computed these readings post hoc. Before the run, ten stored evaluations of the second retuning were reproduced bit for bit, and a separate script recomputed the results without a mismatch. The 36 lies are the original list with back-off thresholds set to each setting's $h$. The 160 fixed curves have the form of the pull-back curves of Section~\ref{sec:gain}, with height at low urgency in $\{0.04, 0.08, 0.12, 0.16, 0.22\}$, cut-off in $\{0.6, 0.7, 0.8, 0.9\}$, width in $\{0.05, 0.105\}$ and under-report at urgency 1 in $\{0, 0.02, 0.06, 0.12\}$. The 40 with the last value zero never under-report. This grid was set in the exploratory scan; compared with the pull-back grid of the repaired list it reaches lower heights and larger pull-backs, but it has only two widths. The entries picked under the retuned audit are, for the original list, a lie that inflates only when urgency is just below the level estimated to win, and, for the curves, height $0.08$, cut-off $0.8$, width $0.105$ and under-report $0.06$; that curve gains $0.0134$ under the original audit (selection seeds). On the new seeds another of the 36, which shifts its report only near that level, has the largest mean. Bootstrap intervals resample seeds 10{,}000 times; for the best of 36 on the new seeds the best entry is picked again in every resample, and the other entries are held fixed.
+
+Table~\ref{tab:readdetail} gives gains and paired differences, Table~\ref{tab:readold} the earlier values on the selection seeds, and Table~\ref{tab:readshares} the shares, new and earlier. Most new values lie inside the earlier intervals. Among gains and differences, the exceptions both concern the curve that never under-reports under the retuned audit. Its gain falls from $0.0061$ to $0.0045$, below its earlier interval $[0.0048, 0.0074]$, and the step from it to the best of all fixed curves therefore grows from $0.0064$ to $0.0078$, above $[0.0052, 0.0076]$. We infer that its earlier value was raised by picking. Among shares, two lie outside the earlier intervals, both under the retuned audit. That curve's share falls from 36\% to 29\%. The share of the best curve this search found rises from 83\% to 90\%, just above its earlier interval; its gain is unchanged at $0.0141$, but the strongest liar we found measures $0.0157$ rather than $0.0170$.
+
+Whether the list's shortfall changed between the audits depends on the liar used. On the selection seeds, from the original to the retuned audit, it changes by $0.0020$ $[-0.0001, 0.0041]$ with the strongest liar we found for each, by $-0.0024$ $[-0.0042, -0.0007]$ with the best member of the starting pool, none of which was trained against the retuned setting, and by $-0.0037$ $[-0.0057, -0.0017]$ with the version that sees $S$. We therefore make no claim about the change.
+
+\begin{table}[h]\centering\small
+\caption{Gains and paired differences on the 1{,}024 new seeds (two-sided 95\% intervals; the shortfall against the best of 36 or the picked entry has its one-sided 95\% lower bound in parentheses). The interval for the best of 36 is a percentile bootstrap interval that picks the best entry again in each resample and tends to sit high; the other two-sided intervals are Student-$t$. No correction for multiplicity.}\label{tab:readdetail}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Gain or difference & Original audit & Retuned audit \\
+\midrule
+original list, picked entry & $0.0223$ $[0.0216, 0.0230]$ & $0.0026$ $[0.0022, 0.0031]$ \\
+original list, best of 36 on the new seeds & $0.0223$ $[0.0216, 0.0230]$ & $0.0033$ $[0.0027, 0.0038]$ \\
+curves that never under-report & $0.0276$ $[0.0268, 0.0284]$ & $0.0045$ $[0.0038, 0.0052]$ \\
+all fixed curves & $0.0306$ $[0.0298, 0.0313]$ & $0.0123$ $[0.0117, 0.0129]$ \\
+best curve this search found & $0.0310$ $[0.0303, 0.0317]$ & $0.0141$ $[0.0134, 0.0148]$ \\
+strongest liar we found & $0.0339$ $[0.0331, 0.0346]$ & $0.0157$ $[0.0150, 0.0164]$ \\
+\midrule
+strongest liar we found minus best of 36 & $0.0115$ ($\geq 0.0109$) & $0.0125$ ($\geq 0.0118$) \\
+strongest liar we found minus picked entry & $0.0115$ ($\geq 0.0109$) & $0.0131$ ($\geq 0.0125$) \\
+curves that never under-report minus picked entry & $0.0053$ $[0.0046, 0.0060]$ & $0.0019$ $[0.0012, 0.0025]$ \\
+all fixed curves minus those that never under-report & $0.0029$ $[0.0025, 0.0034]$ & $0.0078$ $[0.0071, 0.0084]$ \\
+strongest liar we found minus all fixed curves & $0.0033$ $[0.0027, 0.0039]$ & $0.0034$ $[0.0028, 0.0040]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Earlier values on the 256 selection seeds, which also picked the entries (post hoc; two-sided 95\% intervals).}\label{tab:readold}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Gain or difference & Original audit & Retuned audit \\
+\midrule
+original list & $0.0229$ $[0.0215, 0.0243]$ & $0.0032$ $[0.0024, 0.0040]$ \\
+curves that never under-report & $0.0279$ $[0.0263, 0.0295]$ & $0.0061$ $[0.0048, 0.0074]$ \\
+all fixed curves & $0.0312$ $[0.0298, 0.0326]$ & $0.0125$ $[0.0114, 0.0137]$ \\
+best curve this search found & $0.0321$ $[0.0308, 0.0334]$ & $0.0141$ $[0.0128, 0.0155]$ \\
+strongest liar we found & $0.0346$ $[0.0332, 0.0361]$ & $0.0170$ $[0.0155, 0.0185]$ \\
+\midrule
+strongest liar we found minus original list & $0.0118$ $[0.0104, 0.0131]$ & $0.0138$ $[0.0124, 0.0152]$ \\
+\quad curves that never under-report minus original list & $0.0050$ $[0.0035, 0.0065]$ & $0.0029$ $[0.0017, 0.0041]$ \\
+\quad all fixed curves minus those that never under-report & $0.0033$ $[0.0024, 0.0042]$ & $0.0064$ $[0.0052, 0.0076]$ \\
+\quad strongest liar we found minus all fixed curves & $0.0034$ $[0.0022, 0.0046]$ & $0.0044$ $[0.0032, 0.0057]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Shares of the strongest liar we found for each setting, with 95\% bootstrap intervals. New: 1{,}024 new seeds. Earlier: the 256 selection seeds, which also picked the entries (post hoc).}\label{tab:readshares}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+ & \multicolumn{2}{c}{Original audit} & \multicolumn{2}{c}{Retuned audit} \\
+Kind of lie & New & Earlier & New & Earlier \\
+\midrule
+original list, picked entry & 66\% [64, 68] & 66\% [63, 69] & 17\% [14, 19] & 19\% [15, 23] \\
+original list, best of 36 on the new seeds & 66\% [64, 68] & --- & 21\% [17, 24] & --- \\
+curves that never under-report & 82\% [80, 83] & 81\% [77, 84] & 29\% [25, 33] & 36\% [30, 42] \\
+all fixed curves & 90\% [89, 92] & 90\% [87, 93] & 78\% [75, 82] & 74\% [68, 80] \\
+best curve this search found & 92\% [90, 93] & 93\% [89, 96] & 90\% [86, 94] & 83\% [77, 90] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{An earlier study of handwritten lies}\label{app:earlier}
+
+An earlier study on the same simulator scored handwritten lies only. Its half-widths are $1.96$ standard errors and its strategies and seeds differ from those above, so its numbers should not be compared directly with the main results. For the CUSUM audit at $r = 0.5$, the best lie without access to opponents' reports gained $0.0213 \pm 0.0039$ and the best lie with access gained $0.087 \pm 0.0053$. The study also considered surprise checks, in which with a small probability the item is withheld and one agent's report is compared immediately with its true urgency. There every tested lie that was not equivalent to honesty lost utility over the full horizon, the best of them by $0.041$ per round at $r = 0.5$ and by $0.037$ at $r = 0.99$. That deterrence holds only in the steady state. In a separate simulation with check probability $0.02$ and $L = 2{,}500$, lying only in the last 150 rounds gained $18.9 \pm 0.8$ in total at $r = 0.5$, about $0.0002$ per round over 100{,}000 rounds, because the run ends before the suspension costs much. A surprise check observes the truth at once, so it does not address the delayed-verification problem of this paper.
+
+\section{Random seeds}\label{app:seeds}
+
+Environment seeds are disjoint across training, selection and testing within each study (Table~\ref{tab:seeds}); the exception on the main test seeds is the calibration reuse described in Section~\ref{sec:method}.
+
+\begin{table}[h]\centering\small
+\caption{Environment seed blocks.}\label{tab:seeds}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Use & Seeds \\
+\midrule
+training & 0--999 \\
+validation & 2000--2031 \\
+main test & 5000--5031 \\
+confirmation run & 41000000--41000063 \\
+first retuning search, training and selection & 72000000--72000255, 72100000--72100127 \\
+first retuning liars, training and selection & 72200000--72200255, 72300000--72300127 \\
+first retuning test & 72400000--72401023 \\
+fresh-liar check, training and selection & 82000000--82000999, 82100000--82100127 \\
+fresh-liar check, test & 82400000--82401023 \\
+original-side check, training & 92000000--92000999, 92200000--92200255 \\
+original-side check, selection & 92100000--92100127 \\
+original-side check, test & 92400000--92402047 \\
+averages for the post hoc checks & 2100--2107 \\
+re-comparison, search and selection & 102000000--102000255, 102100000--102100511 \\
+re-comparison, test & 102200000--102201023 \\
+exploratory scan before the second retuning & 112000000--112300255 \\
+second retuning, honest-cost bisection & 122000000--122001023 \\
+second retuning, liar training & 122100000--122100999 \\
+second retuning, selection & 122200000--122200255 \\
+second retuning, stopping rule for liars that see $S$ & 122300000--122301023 \\
+second retuning, test & 122400000--122401023 \\
+repeated measurement & 142000000--142001023 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Code and result files}\label{app:code}
+
+{\sloppy Paths are relative to the project repository, \texttt{scarce-actuator-arbitration}. The simulator and policies are in \texttt{arbitration/rl/}, saved results of the registered studies in \texttt{results/direction2/}, and their protocols in \texttt{docs/direction2/}. The re-comparison is defined in \texttt{docs/direction2/design/hw2.md}, run by \texttt{scripts/hw2.py} and \texttt{scripts/report\_hw2.py}, and saved in \texttt{results/direction2\_hw2/} (commits \texttt{4f557ae} for the frozen design, \texttt{149c066} for the frozen selection, \texttt{15eb0f5} for the test result); the per-seed files of its search stage are listed there by hash. The second retuning is defined in \texttt{docs/direction2/design/rt2.md}, run by \texttt{scripts/rt2.py} and \texttt{scripts/rt2\_lib.py}, recomputed by \texttt{scripts/report\_rt2.py} (post hoc quantities by \texttt{scripts/rt2\_posthoc.py}; the earlier readings of Table~\ref{tab:readold} by \texttt{scripts/rt2\_list\_reading.py}, with output in \texttt{results/direction2\_rt2\_posthoc/}), and saved in \texttt{results/direction2\_rt2/}, with the exploratory scan in its \texttt{explore/} folder (commits \texttt{95c6827} for the design and code, \texttt{b4c91c1} for the frozen selection, \texttt{b20adfd} for the test values, \texttt{81f4a03} for the result and report). The repeated measurement is defined in \texttt{docs/direction2/design/lr1.md}, run by \texttt{scripts/lr1.py}, recomputed by \texttt{scripts/report\_lr1.py} and saved in \texttt{results/direction2\_lr1/} (commits \texttt{ce66c9a} for the design and code, \texttt{680d1cb} for the frozen inputs, \texttt{73203f5} for the raw values and result, \texttt{d290760} for the report). The post hoc checks are \texttt{scripts/d2\_handwritten\_gap\_check.py} with output \texttt{results/d2\_handwritten\_gap\_check.json}, and Figure~\ref{fig:main} is drawn by \texttt{scripts/make\_direction2\_fig.py} and Figure~\ref{fig:rt2cells} by \texttt{scripts/make\_rt2\_fig.py}. The end-of-run figure in Appendix~\ref{app:earlier} comes from \texttt{scripts/m4\_endgame\_check.py} with output \texttt{results/m4\_endgame\_check.json}.\par}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}
